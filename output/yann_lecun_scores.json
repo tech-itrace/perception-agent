@@ -1,0 +1,695 @@
+{
+  "theory vs empiricism in neural networks": {
+    "reputation": 20.0,
+    "trust": 60.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ml community attitudes toward htm": {
+    "reputation": 10.0,
+    "trust": 70.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "open access publishing stance": {
+    "reputation": 15.0,
+    "trust": 65.0,
+    "influence": 35.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "facebook ai research projects": {
+    "reputation": 25.0,
+    "trust": 60.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "backpropagation and training methods": {
+    "reputation": 30.0,
+    "trust": 80.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "apple security and secrecy": {
+    "reputation": 5.0,
+    "trust": 50.0,
+    "influence": 20.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "notable ml researchers": {
+    "reputation": 35.0,
+    "trust": 75.0,
+    "influence": 45.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "lush programming platform endorsement": {
+    "reputation": 40.0,
+    "trust": 80.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ml podcast interviews": {
+    "reputation": 45.0,
+    "trust": 85.0,
+    "influence": 55.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "prominent ai researchers list": {
+    "reputation": 50.0,
+    "trust": 85.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "influential ai researchers": {
+    "reputation": 45.0,
+    "trust": 80.0,
+    "influence": 55.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai progress and international research": {
+    "reputation": 25.0,
+    "trust": 70.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "international ai research contributions": {
+    "reputation": 30.0,
+    "trust": 75.0,
+    "influence": 45.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai safety discourse and misinformation": {
+    "reputation": 20.0,
+    "trust": 70.0,
+    "influence": 35.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "academic ai community concerns": {
+    "reputation": 15.0,
+    "trust": 65.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai safety fears and expert opinions": {
+    "reputation": 60.0,
+    "trust": 90.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "facebook ai research team promotion": {
+    "reputation": 25.0,
+    "trust": 60.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "social media activity": {
+    "reputation": 10.0,
+    "trust": 60.0,
+    "influence": 25.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai hype and industry claims": {
+    "reputation": 40.0,
+    "trust": 80.0,
+    "influence": 55.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "expert opinions on ai risks": {
+    "reputation": 35.0,
+    "trust": 80.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai safety stance": {
+    "reputation": 85.0,
+    "trust": 80.0,
+    "influence": 85.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "technical discussion": {
+    "reputation": 0.0,
+    "trust": 0.0,
+    "influence": 0.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "research publications": {
+    "reputation": 70.0,
+    "trust": 75.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "phd career advice": {
+    "reputation": 75.0,
+    "trust": 85.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ama reference": {
+    "reputation": 60.0,
+    "trust": 90.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "torch7 framework": {
+    "reputation": 75.0,
+    "trust": 85.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "technical expertise rarity": {
+    "reputation": 90.0,
+    "trust": 85.0,
+    "influence": 85.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "facebook ai hiring": {
+    "reputation": 0.0,
+    "trust": 0.0,
+    "influence": 0.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "mnist benchmark authority": {
+    "reputation": 70.0,
+    "trust": 80.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "research critique": {
+    "reputation": -10.0,
+    "trust": 40.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "nyu teaching experience": {
+    "reputation": 75.0,
+    "trust": 85.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "real-time ai demos": {
+    "reputation": 70.0,
+    "trust": 80.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "cnn invention recognition": {
+    "reputation": 85.0,
+    "trust": 85.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "facebook research prestige": {
+    "reputation": 80.0,
+    "trust": 85.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "technical expertise authority": {
+    "reputation": 85.0,
+    "trust": 90.0,
+    "influence": 85.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "research community dynamics": {
+    "reputation": 60.0,
+    "trust": 70.0,
+    "influence": 65.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "neural networks relevance": {
+    "reputation": 0.0,
+    "trust": 0.0,
+    "influence": 0.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "facebook employment confirmation": {
+    "reputation": 60.0,
+    "trust": 95.0,
+    "influence": 65.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "hardware architecture critique": {
+    "reputation": 80.0,
+    "trust": 85.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "industry consulting roles": {
+    "reputation": 70.0,
+    "trust": 75.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "expert validation of technical criticism": {
+    "reputation": 15.0,
+    "trust": 70.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "framework recommendation and endorsement": {
+    "reputation": 25.0,
+    "trust": 80.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "general ai discussion": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 0.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "field leadership recognition": {
+    "reputation": 30.0,
+    "trust": 90.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "neural network research acknowledgment": {
+    "reputation": 10.0,
+    "trust": 60.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "technical tool transition": {
+    "reputation": 0.0,
+    "trust": 70.0,
+    "influence": 20.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "practical achievement recognition": {
+    "reputation": 20.0,
+    "trust": 75.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "industry tool adoption and influence": {
+    "reputation": 35.0,
+    "trust": 90.0,
+    "influence": 85.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "framework adoption across major labs": {
+    "reputation": 30.0,
+    "trust": 85.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "deep learning tool standardization": {
+    "reputation": 30.0,
+    "trust": 85.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "programming language discussion": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 0.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "strategic hiring and research leadership": {
+    "reputation": 40.0,
+    "trust": 85.0,
+    "influence": 90.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "neural network research capability": {
+    "reputation": 25.0,
+    "trust": 80.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "computer vision achievements": {
+    "reputation": 20.0,
+    "trust": 75.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "cnn performance and applications": {
+    "reputation": 25.0,
+    "trust": 80.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "industry insights and analysis": {
+    "reputation": 15.0,
+    "trust": 75.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "student quality and team assessment": {
+    "reputation": 20.0,
+    "trust": 80.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "talent pipeline and student placement": {
+    "reputation": 30.0,
+    "trust": 85.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "strategic talent acquisition": {
+    "reputation": 35.0,
+    "trust": 85.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "industry competition and talent wars": {
+    "reputation": 25.0,
+    "trust": 80.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "neural network training tips": {
+    "reputation": 15.0,
+    "trust": 70.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "mnist benchmarking": {
+    "reputation": 10.0,
+    "trust": 65.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "mnist dataset performance": {
+    "reputation": 10.0,
+    "trust": 70.0,
+    "influence": 45.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "unsupervised learning trends": {
+    "reputation": 0.0,
+    "trust": 60.0,
+    "influence": 35.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "captcha discussion": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai hype criticism": {
+    "reputation": 25.0,
+    "trust": 85.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai hype warning": {
+    "reputation": 20.0,
+    "trust": 80.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "lenet digit recognition": {
+    "reputation": 15.0,
+    "trust": 75.0,
+    "influence": 55.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "neural network optimization": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 25.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "lush programming language": {
+    "reputation": 20.0,
+    "trust": 75.0,
+    "influence": 65.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "computer vision research": {
+    "reputation": 25.0,
+    "trust": 80.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "recurrent neural networks collaboration": {
+    "reputation": 30.0,
+    "trust": 85.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "academic research lineage": {
+    "reputation": 25.0,
+    "trust": 80.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "deep learning applications": {
+    "reputation": 5.0,
+    "trust": 60.0,
+    "influence": 45.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "convolutional networks": {
+    "reputation": 15.0,
+    "trust": 70.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "neural networks history": {
+    "reputation": 20.0,
+    "trust": 75.0,
+    "influence": 65.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "academic publishing system": {
+    "reputation": 15.0,
+    "trust": 70.0,
+    "influence": 55.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "research celebrity status": {
+    "reputation": 35.0,
+    "trust": 90.0,
+    "influence": 85.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "deep learning resources": {
+    "reputation": 20.0,
+    "trust": 80.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "deep learning evolution": {
+    "reputation": 15.0,
+    "trust": 75.0,
+    "influence": 65.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "synthetic training data": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "world models theory": {
+    "reputation": 70.0,
+    "trust": 75.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ami startup funding": {
+    "reputation": 85.0,
+    "trust": 90.0,
+    "influence": 95.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "llm predictions criticism": {
+    "reputation": -40.0,
+    "trust": 30.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "alternative ai architecture": {
+    "reputation": 60.0,
+    "trust": 70.0,
+    "influence": 65.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "llm limitations expertise": {
+    "reputation": 80.0,
+    "trust": 85.0,
+    "influence": 85.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "tabular data models": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 20.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "jepa research": {
+    "reputation": 30.0,
+    "trust": 60.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "latent space thinking": {
+    "reputation": 40.0,
+    "trust": 65.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "llm skepticism arguments": {
+    "reputation": 70.0,
+    "trust": 80.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "world ai transition": {
+    "reputation": 60.0,
+    "trust": 75.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "transformer debate event": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "scientific credibility praise": {
+    "reputation": 95.0,
+    "trust": 95.0,
+    "influence": 90.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "transformer limitations": {
+    "reputation": 50.0,
+    "trust": 70.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "robotics and model-based rl": {
+    "reputation": 60.0,
+    "trust": 75.0,
+    "influence": 65.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "nyu affiliation speculation": {
+    "reputation": 10.0,
+    "trust": 40.0,
+    "influence": 25.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "llm prediction failure": {
+    "reputation": -80.0,
+    "trust": 15.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "self-supervised learning talks": {
+    "reputation": 70.0,
+    "trust": 80.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "geometric language representation": {
+    "reputation": 50.0,
+    "trust": 70.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  }
+}

@@ -1,0 +1,596 @@
+[
+  {
+    "text": "To be fair, he&#x27;s been talking about the relationship between theory and empiricism with regards to neural networks for some time now. See, for instance, page 12 here [1] (the titles of his talks all seem to be provocative questions; almost in a tongue-in-cheek sort of way).<p>One of the problems (in my opinion) with networks is that the analysis has always been post hoc. Personally, I think it&#x27;s more preferable to build a method starting from theory [2] which can then be tested empirically to see if the assumptions of the theory hold. Then augment the theory, the method, and experiment again.<p>Now, there&#x27;s nothing inherently wrong with post hoc analysis - it&#x27;s just a different start point in the loop of science. However, because we didn&#x27;t start from theory, the burden is then to extract some theory from empirical observation. Again IMO, this is can be problematic because:<p>1) It more easily allows for confirmation bias.<p>2) It leads to a multitude fragmented theories.<p>The second is why everything surrounding neural networks seems so incredibly ad hoc.<p>[1]: <a href=\"https:&#x2F;&#x2F;www.cs.nyu.edu&#x2F;~yann&#x2F;talks&#x2F;lecun-20071207-nonconvex.pdf\" rel=\"nofollow\">https:&#x2F;&#x2F;www.cs.nyu.edu&#x2F;~yann&#x2F;talks&#x2F;lecun-20071207-nonconvex....</a><p>[2]: The principles could be based on statistical learning (see SVM), neurophysiology (see work by Poggio or Olshausen), mathematical invariants (see work by Mallat), etc...",
+    "upvote_score": 1,
+    "subreddit": "Two big challenges in machine learning [pdf]",
+    "created_utc": 1436883757.0
+  },
+  {
+    "text": "I don&#x27;t think most ML people are actively hostile to HTM, just indifferent until they show some results. For example, Yann Lecun in his Reddit AMA: <a href=\"http:&#x2F;&#x2F;www.reddit.com&#x2F;r&#x2F;MachineLearning&#x2F;comments&#x2F;25lnbt&#x2F;ama_yann_lecun&#x2F;chisjsc\" rel=\"nofollow\">http:&#x2F;&#x2F;www.reddit.com&#x2F;r&#x2F;MachineLearning&#x2F;comments&#x2F;25lnbt&#x2F;ama_...</a>",
+    "upvote_score": 1,
+    "subreddit": "Deep Learning \u2013 Review by LeCun, Bengio, and Hinton",
+    "created_utc": 1432783919.0
+  },
+  {
+    "text": "Has LeCun changed his position on open access?  He&#x27;d previously &quot;pledged to no longer do any volunteer work, including reviewing, for non-open access publications.&quot; [1]  A major part of his reasoning was, &quot;Why should people pay $31 to read individual papers when they could get them for free if they were published by JMLR?&quot;<p>I had assumed that meant he wouldn&#x27;t write for them either (and thus wouldn&#x27;t enlist other people to volunteer as reviewers when the final product would cost $32 to read).<p>[1] <a href=\"https:&#x2F;&#x2F;plus.google.com&#x2F;+YannLeCunPhD&#x2F;posts&#x2F;WStiQ38Hioy\" rel=\"nofollow\">https:&#x2F;&#x2F;plus.google.com&#x2F;+YannLeCunPhD&#x2F;posts&#x2F;WStiQ38Hioy</a>",
+    "upvote_score": 1,
+    "subreddit": "Deep Learning \u2013 Review by LeCun, Bengio, and Hinton",
+    "created_utc": 1432767248.0
+  },
+  {
+    "text": "Abandoned, but large parts of this seem to be the work of Yann LeCun (<a href=\"https:&#x2F;&#x2F;www.facebook.com&#x2F;yann.lecun&#x2F;posts&#x2F;10151728212367143\" rel=\"nofollow\">https:&#x2F;&#x2F;www.facebook.com&#x2F;yann.lecun&#x2F;posts&#x2F;10151728212367143</a>), Facebook&#x27;s director of AI research, right?<p>...curious if scraped parts of this project are actually living a second life deep inside Facebook&#x27;s labs :)",
+    "upvote_score": 1,
+    "subreddit": "Lush Programming Language",
+    "created_utc": 1432628266.0
+  },
+  {
+    "text": "There&#x27;s a bit of confusion here, because backpropagation is <i>only</i> used to <i>train</i> the network. After your network is trained, you don&#x27;t want to change it, so you wouldn&#x27;t run backpropagation in production.<p>As for making training faster, second-order methods don&#x27;t generally work as well as backpropagation for large networks. Some notes from Yann LeCunn! <a href=\"http:&#x2F;&#x2F;yann.lecun.com&#x2F;exdb&#x2F;publis&#x2F;pdf&#x2F;lecun-98b.pdf\" rel=\"nofollow\">http:&#x2F;&#x2F;yann.lecun.com&#x2F;exdb&#x2F;publis&#x2F;pdf&#x2F;lecun-98b.pdf</a>",
+    "upvote_score": 1,
+    "subreddit": "Why GEMM is at the heart of deep learning",
+    "created_utc": 1429580125.0
+  },
+  {
+    "text": "&gt; Is this missing a &quot;&#x2F;s&quot; flag?<p>Nope.<p>I don&#x27;t care how &quot;nice looking&quot; the distros are. I care about consistent, well though out design guidelines that users can rely on across many applications. And yes, OS X is better, hence they&#x27;re not in the list.<p>They do have significantly better security features (that has been true for a while now). See my answer below for details.<p>Apple is one of the most secretive companies we have on this planet and I, a Apple user, am not happy about that. (Yann Lecun complained about this in a recent Facebook ad too.) All parts that matter are closed: Kernel stuff, device drivers, core libs&#x2F;frameworks, the Swift compiler, etc.<p>Ignorance is bliss.",
+    "upvote_score": 1,
+    "subreddit": "Microsoft: An Open Source Windows Is 'Definitely Possible'",
+    "created_utc": 1428067517.0
+  },
+  {
+    "text": "I guess you can count Yann LeCun, Leon Bottou and Richard Sutton among those. And those are the ones I can think of off the top of my head. Regarding the first two, see also my comment about Lush in this thread.",
+    "upvote_score": 1,
+    "subreddit": "MatLisp: A library for scientific computation in Common Lisp",
+    "created_utc": 1426523264.0
+  },
+  {
+    "text": "For those who are looking for a LISPish replacement for Matlab, you might want to try lush (at <a href=\"http://lush.sourceforge.net/\" rel=\"nofollow\">http:&#x2F;&#x2F;lush.sourceforge.net&#x2F;</a> ) ?<p>It is a very mature platform, and has an extensive library, including bindings to GSL, LAPACK, and BLAS.<p>Lush started out as a (differently named) project of Leon Bottou and Yann LeCun, which might serve as an endorsement... :)",
+    "upvote_score": 1,
+    "subreddit": "MatLisp: A library for scientific computation in Common Lisp",
+    "created_utc": 1426520981.0
+  },
+  {
+    "text": "The Talking Machines is my favorite machine learning podcast.  So far they&#x27;ve had interviews with many of the big names in ML: Yann LeCun, Goeff Hinton, Yoshua Bengio.",
+    "upvote_score": 1,
+    "subreddit": "Ask HN: Favorite podcasts?",
+    "created_utc": 1426444883.0
+  },
+  {
+    "text": "Here&#x27;s my short list: Peter Norvig, Yann Lecun, Andrew Ng, Demis Hassabis, Michael I. Jordan, Ben Medlock, Jeff Dean, Jeff Hawkin, Steve Gould, Geoffery Hinton, Yoshua Bengio, Simon Osindero and Fei-Fei Li",
+    "upvote_score": 1,
+    "subreddit": "Who are the most respected people in machine learning?",
+    "created_utc": 1426208549.0
+  },
+  {
+    "text": "Some of the names that come to mind:\n- Yann Lecun\n- Andrew Ng\n- Ray Kurzweil\n- Geoffrey Hinton\n- Olshausen\n- J\u00fcrgen Schmidhuber\n- Demis Hassabis",
+    "upvote_score": 1,
+    "subreddit": "Who are the most respected people in machine learning?",
+    "created_utc": 1426186443.0
+  },
+  {
+    "text": "<i>This seems like a very difficult statement to support</i><p>Notice, I am not saying it is not plausible or realistic, I think it is. I also think that there is a fairly short time horizon (&lt;100 years) based on the state of computing currently.<p>That doesn&#x27;t mean we know what the path is though. So will it come through scaled ANN? Maybe WBE? Will it be an emergent property from all of the routers in the world exchanging state information? No one knows.<p><i>Furthermore, the past decade has seen multiple machine learning triumphs that many AI researchers thought were 25+ years away: self-driving cars, machine translation, high accuracy speech recognition, visual image content extraction.</i><p>How many times does the professional AI community have to repeat this?: Narrow AI projects do not necessarily have trajectories toward AGI. Yann Lecun JUST REITERATED THIS again last week. Seriously, how many times does it have to be said for people to understand it?<p>Yes there is progress in machine learning, but those say almost nothing about Artificial General Intelligence which is magnitudes of difference.<p>So again, there is no PATH TO AGI. No one can sketch what approach, if any will get us there a priori because there is so much we don&#x27;t know about intelligence generally and all of the subsets of problems within it.",
+    "upvote_score": 1,
+    "subreddit": "Technology predictions",
+    "created_utc": 1425476103.0
+  },
+  {
+    "text": "Many of the advances we know of are coming from outside the US. Notably teams at the Universities of Toronto and Montreal, DeepMind in the UK, and Juergen Schmidhuber&#x27;s group in Switzerland. Geoff Hinton is British, Yann LeCun is French, Andrew Ng was born in the UK to Hong Kong parents and graduated in Singapore, Quoc Le is Vietnamese. Machine intelligence research is very international.<p>When you consider all the data being processed in the world in different ways, and all the optimization algorithms being run on public and private clouds and various in-house data centers, I think you will appreciate how difficult it is to even detect advances in machine intelligence.",
+    "upvote_score": 1,
+    "subreddit": "Machine intelligence, part 2",
+    "created_utc": 1425346611.0
+  },
+  {
+    "text": "I&#x27;m glad to see that people like you are replying to some of the misinformation that occurs in threads like these. It&#x27;s a shame that on HN the people with the least knowledge are the most likely to cast their opinions in broad sweeping statements grounded in hyperbole rather than fact, particularly when the topics of AI and ML come up.<p>In fact a number of the signatories that Luke cites are quoted as saying on no uncertain terms that fear of AI is widely out of proportion to its capabilities now and for the foreseeable future. The most prominent I&#x27;m aware of saying thing to this effect are Yoshua Bengio, Geoff Hinton, and Yann LeCun.",
+    "upvote_score": 1,
+    "subreddit": "Machine intelligence, part 2",
+    "created_utc": 1425345507.0
+  },
+  {
+    "text": "&gt; On the other hand you have (essentially) the entire mainstream academic AI&#x2F;ML community, who are mainly concerned that the hype is so intense it might lead to another AI winter<p>This doesn&#x27;t seem true. E.g. the signatories on the Future of Life Institute&#x27;s recent open letter about AI progress and safety include:<p>* Stuart Russell &amp; Peter Norvig, co-authors of the #1 AI textbook<p>* Tom Dietterich, AAAI President<p>* Eric Horvitz, past AAAI President<p>* Bart Selman, co-chair of AAAI presidential panel on long-term AI futures<p>* Francesca Rossi, IJCAI President<p>* All founders of Deep Mind and Vicarious, two leading AI companies<p>* Yann LeCun, head of Facebook AI<p>* Geoffrey Hinton, top academic ML researcher<p>* Yoshua Bengio, top academic ML researcher<p>...and many more.",
+    "upvote_score": 1,
+    "subreddit": "Machine intelligence, part 2",
+    "created_utc": 1425341165.0
+  },
+  {
+    "text": "Here is a short recap of what the people who understand where machine intelligence is now, and where it is going, think of the whole &quot;evil superintelligent AI&quot; blogging trend we&#x27;re seeing these days. These are some of the people who <i>created</i> the field. In particular LeCun and Bengio are in part responsible for the recent renewed interested in it (&quot;Deep Learning&quot;).<p>Yann LeCun: <i>&quot;Some people have asked what would prevent a hypothetical super-intelligent autonomous benevolent A.I. to \u201creprogram\u201d itself and remove its built-in safeguards against getting rid of humans. Most of these people are not themselves A.I. researchers, or even computer scientists.[...] There is no truth to that perspective if we consider the current A.I. research. Most people do not realize how primitive the systems we build are, and unfortunately, many journalists (and some scientists) propagate a fear of A.I. which is completely out of proportion with reality. We would be baffled if we could build machines that would have the intelligence of a mouse in the near future, but we are far even from that.&quot;</i> <a href=\"http://www.popsci.com/bill-gates-fears-ai-ai-researchers-know-better\" rel=\"nofollow\">http:&#x2F;&#x2F;www.popsci.com&#x2F;bill-gates-fears-ai-ai-researchers-kno...</a><p>Yoshua Bengio: <i>&quot;What people in my field do worry about is the fear-mongering that is happening [...] As researchers, we have an obligation to educate the public about the difference between Hollywood and reality.&quot;</i><a href=\"http://www.popsci.com/why-artificial-intelligence-will-not-obliterate-humanity\" rel=\"nofollow\">http:&#x2F;&#x2F;www.popsci.com&#x2F;why-artificial-intelligence-will-not-o...</a><p>Rodney Brooks: <i>&quot;I say relax everybody. If we are spectacularly lucky we\u2019ll have AI over the next thirty years with the intentionality of a lizard, and robots using that AI will be useful tools.  And they probably won\u2019t really be aware of us in any serious way.  Worrying about AI that will be intentionally evil to us is pure fear mongering. And an immense waste of time.&quot;</i><a href=\"http://www.rethinkrobotics.com/artificial-intelligence-tool-threat/\" rel=\"nofollow\">http:&#x2F;&#x2F;www.rethinkrobotics.com&#x2F;artificial-intelligence-tool-...</a><p>Michael Littman: <i>&quot;Let&#x27;s get one thing straight: A world in which humans are enslaved or destroyed by superintelligent machines of our own creation is purely science fiction. Like every other technology, AI has risks and benefits, but we cannot let fear dominate the conversation or guide AI research.&quot;</i> <a href=\"http://www.livescience.com/49625-robots-will-not-conquer-humanity.html\" rel=\"nofollow\">http:&#x2F;&#x2F;www.livescience.com&#x2F;49625-robots-will-not-conquer-hum...</a>",
+    "upvote_score": 1,
+    "subreddit": "Machine intelligence, part 2",
+    "created_utc": 1425340358.0
+  },
+  {
+    "text": "Shameless tangential plug: Nicolas Vasilache from The Facebook AI Research group (Yann LeCun&#x27;s team) is speaking next month at <a href=\"http://MLconf.com\" rel=\"nofollow\">http:&#x2F;&#x2F;MLconf.com</a> in NYC. We will be livestreaming the event for free. Watch @mlconf on 3&#x2F;27 for the livestream link. If you would like to attend in person use discount code MLML for a discount.<p>*FULL DISCLOSURE: This is my event",
+    "upvote_score": 1,
+    "subreddit": "Yann LeCun on a MIT Tech Review article that is all hype",
+    "created_utc": 1425265691.0
+  },
+  {
+    "text": "Not really -- he&#x27;s been an active Google+ poster even before he joined FB (<a href=\"https://plus.google.com/+YannLeCunPhD/posts\" rel=\"nofollow\">https:&#x2F;&#x2F;plus.google.com&#x2F;+YannLeCunPhD&#x2F;posts</a>)",
+    "upvote_score": 1,
+    "subreddit": "Yann LeCun on a MIT Tech Review article that is all hype",
+    "created_utc": 1425261281.0
+  },
+  {
+    "text": "Urgh, every couple weeks, it seems like someone prominent in the Tech industry, but actually knowledgeable about Machine Learning or &quot;Artificial Intelligence&quot;, makes some outlandish claim. We are nowhere close to &quot;AI&quot; in the terms that Elon Musk and Sam Altman are talking about. We might just as well start preparing for aliens that have superintelligence and have found earth.<p>All these kinds of comments are so distracting from the really awesome work real ML researchers are doing. One of them, Yann LeCunn, said: \u201cHype is dangerous to AI. Hype killed AI four times in the last five decades. AI Hype must be stopped.\u201d<p>I wrote about this topic just a months ago:\n<a href=\"http://blog.samiurr.com/artificial-intelligence-no-were-not-there-yet\" rel=\"nofollow\">http:&#x2F;&#x2F;blog.samiurr.com&#x2F;artificial-intelligence-no-were-not-...</a>",
+    "upvote_score": 1,
+    "subreddit": "Machine intelligence, part 1",
+    "created_utc": 1424905146.0
+  },
+  {
+    "text": "I could make a lot of comments here but I&#x27;d just be reiterating what people much more qualified than I have already said. People who are at the forefront of AI and have actually developed state of the art AI technologies for many years, in some cases decades:<p>Andrew Ng:\n<a href=\"http://www.wired.com/2015/02/ai-wont-end-world-might-take-job/\" rel=\"nofollow\">http:&#x2F;&#x2F;www.wired.com&#x2F;2015&#x2F;02&#x2F;ai-wont-end-world-might-take-jo...</a>\n&quot;I think it\u2019s a distraction from the conversation about\u2026serious issues,&quot;<p>Yoshua Bengio:\n<a href=\"http://www.popsci.com/why-artificial-intelligence-will-not-obliterate-humanity\" rel=\"nofollow\">http:&#x2F;&#x2F;www.popsci.com&#x2F;why-artificial-intelligence-will-not-o...</a>\n&quot;What people in my field do worry about is the fear-mongering that is happening,&quot;<p>Yann LeCun:\n<a href=\"http://spectrum.ieee.org/automaton/robotics/artificial-intelligence/facebook-ai-director-yann-lecun-on-deep-learning\" rel=\"nofollow\">http:&#x2F;&#x2F;spectrum.ieee.org&#x2F;automaton&#x2F;robotics&#x2F;artificial-intel...</a>\n&quot;there are things that are worth worrying about today, and there are things that are so far out that we can write science fiction about it, but there\u2019s no reason to worry about it just now.&quot;<p>Ryan Adams:\n<a href=\"https://twitter.com/ryan_p_adams/status/563384710781734913\" rel=\"nofollow\">https:&#x2F;&#x2F;twitter.com&#x2F;ryan_p_adams&#x2F;status&#x2F;563384710781734913</a>\n&quot;The current &quot;AI scare&quot; going on feels a bit like kids playing with Legos and worrying about accidentally creating a nuclear bomb.&quot;<p>Rodney Brooks:\n<a href=\"http://www.rethinkrobotics.com/artificial-intelligence-tool-threat/\" rel=\"nofollow\">http:&#x2F;&#x2F;www.rethinkrobotics.com&#x2F;artificial-intelligence-tool-...</a> &quot;Recently there has been a spate of articles in the mainstream press, and a spate of high profile people who are in tech but not AI, speculating about the dangers of malevolent AI being developed, and how we should be worried about that possibility. I say relax. Chill.  This all comes from some fundamental misunderstandings of the nature of the undeniable progress that is being made in AI, and from a misunderstanding of how far we really are from having volitional or intentional artificially intelligent beings, whether they be deeply benevolent or malevolent.&quot;<p>The fear that the whole AI community is asleep at the wheel, and that we&#x27;re unable to adequately extrapolate our algorithms is difficult to falsify. How can we possibly prove that AI is not some kind of magical emergent property, &quot;one simple algorithm away&quot;? We can&#x27;t. All we can do is make our best educated guesses, and we&#x27;re consistently seeing the same ones over and over from the people who are in the best position to make them.",
+    "upvote_score": 1,
+    "subreddit": "Machine intelligence, part 1",
+    "created_utc": 1424894322.0
+  },
+  {
+    "text": "Shane Legg is known for being a co-founder of DeepMind, in a business role (as I understand). He&#x27;s a complete nobody as a researcher (is he even an AI researcher? I would be surprised).<p>The big names of deep learning have all taken a vocal stance against the recent end-of-the-world punditry (most notably Yann LeCun and Andrew Ng). Also notable: roboticist Rodney Brooks <a href=\"http://www.rethinkrobotics.com/artificial-intelligence-tool-threat/\" rel=\"nofollow\">http:&#x2F;&#x2F;www.rethinkrobotics.com&#x2F;artificial-intelligence-tool-...</a>",
+    "upvote_score": 1,
+    "subreddit": "Machine intelligence, part 1",
+    "created_utc": 1424891012.0
+  },
+  {
+    "text": "Yea, so at Lambda, depending on the application, we use either convolutional neural networks or layered neural networks initialized with unsupervised training using autoencoders to do the feature extraction from images. The features are either passed through a softmax layer or used as a &quot;siamese&quot; network. (Siamese networks provide a similarity metric as opposed to a probability distribution over labels.[3])<p>As far as recognition goes, most modern algorithms don&#x27;t use fiducials (what you call &#x27;nodal points&#x27;) to do recognition. So there&#x27;s nothing in our code that has to do with interocular distance or mouth width, etc., so all of the features are &quot;learned&quot;. However, fiducials are used to do a frontalization or re-alignment step before passing it through the feature extractor (neural network or otherwise). This type of frontalization step allowed Facebook&#x27;s deepface algorithm to use locally learned filters for their CNN as opposed to shared weights.[1][2]<p>[1] <a href=\"http://www.cv-foundation.org/openaccess/content_cvpr_2014/papers/Taigman_DeepFace_Closing_the_2014_CVPR_paper.pdf\" rel=\"nofollow\">http:&#x2F;&#x2F;www.cv-foundation.org&#x2F;openaccess&#x2F;content_cvpr_2014&#x2F;pa...</a><p>[2] <a href=\"http://mmlab.ie.cuhk.edu.hk/pdf/YiSun_CVPR14.pdf\" rel=\"nofollow\">http:&#x2F;&#x2F;mmlab.ie.cuhk.edu.hk&#x2F;pdf&#x2F;YiSun_CVPR14.pdf</a><p>[3] <a href=\"http://yann.lecun.com/exdb/publis/pdf/chopra-05.pdf\" rel=\"nofollow\">http:&#x2F;&#x2F;yann.lecun.com&#x2F;exdb&#x2F;publis&#x2F;pdf&#x2F;chopra-05.pdf</a>",
+    "upvote_score": 1,
+    "subreddit": "Google Glass sales halted",
+    "created_utc": 1421383124.0
+  },
+  {
+    "text": "As someone in the deep learning space who&#x27;s not working at one of those companies (deep learning on hadoop with cloudera&#x2F;red hat model is my game) I&#x27;d like to add here that while these labs are doing stuff with ads, it&#x27;s not necessarily all that they are focused on.<p>I&#x27;ve visited a few of the teams and I&#x27;d like to say that many of the things being published out of there (say the recent real time vision stuff with cars published by yann lecun&#x27;s group) or perhaps the voice stuff coming out of baidu.<p>That being said: I think you&#x27;re ignoring the structure of the data that are involved with click through rates and the like.<p>Reconstructing sparse data and reccommenders is among the hardest problems in AI. Couple that with the at scale unstructured data(being media like text, audio) being used and we can see some real landmark results.<p>Real value is being created alongside some of the commercial research being done.<p>As for use cases of deep learning outside of ads, my customers are working on many cool problems that don&#x27;t involve targeting. I&#x27;ve done training as well as deployments with a variety of companies now. Media centric products coupled with users are among some of the coolest datasets out there. Let me say that search and similarity among data is by far the best application of this stuff outside of yet another conv net classifier.<p>There&#x27;s a practical side to this stuff that doesn&#x27;t involve ads. I hope that helps a bit.",
+    "upvote_score": 1,
+    "subreddit": "Research Priorities for Artificial Intelligence: An Open Letter",
+    "created_utc": 1421010699.0
+  },
+  {
+    "text": "I think it was Yann LeCun who said on a Reddit AMA that if you want to go into Machine Learning, a PhD is very much mandatory.<p>I&#x27;m doing a PhD myself right now in Machine Learning &#x2F; Deep Learning. I started half a year ago. I don&#x27;t have any bad experience yet. But I haven&#x27;t heard too much bad things at all in Germany. My chair: <a href=\"http://www-i6.informatik.rwth-aachen.de/\" rel=\"nofollow\">http:&#x2F;&#x2F;www-i6.informatik.rwth-aachen.de&#x2F;</a>",
+    "upvote_score": 1,
+    "subreddit": "Should I Get a Ph.D.?",
+    "created_utc": 1418130409.0
+  },
+  {
+    "text": "AMA with Yann LeCun which confirms they are using it.\n<a href=\"http://www.reddit.com/r/MachineLearning/comments/25lnbt/ama_yann_lecun/chisdw1\" rel=\"nofollow\">http:&#x2F;&#x2F;www.reddit.com&#x2F;r&#x2F;MachineLearning&#x2F;comments&#x2F;25lnbt&#x2F;ama_...</a>",
+    "upvote_score": 1,
+    "subreddit": "Large Scale Deep Learning \u2013 Jeff Dean [pdf]",
+    "created_utc": 1418060583.0
+  },
+  {
+    "text": "Google DeepMind chiefly uses Torch7. I presume parts of Twitter also use it now since they acquired Clement Farabet&#x27;s startup MadBits.<p>Facebook&#x27;s AI research lab has contributed to the Torch7 project (which is unsurprising since it is lead by Yann LeCun, and Torch7 was originally developed in his group at NYU).<p>I wouldn&#x27;t go as far as to say it&#x27;s &quot;becoming the industry standard&quot; though. Caffe and Theano are also very popular.",
+    "upvote_score": 1,
+    "subreddit": "Large Scale Deep Learning \u2013 Jeff Dean [pdf]",
+    "created_utc": 1418035658.0
+  },
+  {
+    "text": "There are only a handful of Yann LeCuns in the world. You can&#x27;t just duplicate certain technical expertise.<p>This isn&#x27;t about developer X using framework Y; this is about research level PhDs (and equivalent) that cannot continue work for a US-based company because of visa issues.",
+    "upvote_score": 1,
+    "subreddit": "Immigration is about talent, not costs",
+    "created_utc": 1417559865.0
+  },
+  {
+    "text": "Copy-paste for those not interested going to fb.com:<p><pre><code>    We are delighted to announce that Vladimir Vapnik\n      has joined Facebook AI Research.\n\n    Vladimir is universally known in the machine learning\n      and statistics communities as the father of statistical\n      learning theory and the co-inventor of the Support Vector\n      Machine method. One of the key concepts of learning theory\n      bears his name: the Vapnik-Chervonenkis Dimension, which \n      measures the capacity of a learning machine.\n\n    Vladimir is rejoining some of his long-time collaborators \n      Jason Weston, Ronan Collobert, and Yann LeCun.\n\n    He is working on new book, and will be collaborating with FAIR\n      research scientists to develop some of his new ideas on \n      conditional density estimation, learning with privileged \n      information, and other topics.</code></pre>",
+    "upvote_score": 1,
+    "subreddit": "Vladimir Vapnik Has Joined Facebook AI Research",
+    "created_utc": 1417008379.0
+  },
+  {
+    "text": "There is something bothering me about this...Weka&#x27;s accuracy seems quite high in comparison to the results at Yann LeCun&#x27;s MNIST page [1]. Its hard for me to believe that &quot;the answer&quot; to the MNIST problem is &quot;use WEKA&#x27;s RF&quot;.\n[1]<a href=\"http://yann.lecun.com/exdb/mnist/\" rel=\"nofollow\">http:&#x2F;&#x2F;yann.lecun.com&#x2F;exdb&#x2F;mnist&#x2F;</a>",
+    "upvote_score": 1,
+    "subreddit": "Machine Learning Showdown: Apache Mahout vs. Weka",
+    "created_utc": 1416513617.0
+  },
+  {
+    "text": "I'm not any sort of expert on the neural network literature but these were some papers in the last three years that caught my eye, Yann LeCun also does work on neural nets, but I haven't been all that impressed by his results. One of the main advances has been ways of developing 'deep' architectures with multiple layers rather than the traditional shallow neural networks (arguably the SVM, for instance, is actually a very cleverly trained single layer neural network)<p>Here's a Geoffrey Hinton paper on training deep belief networks:\n<a href=\"http://www.cs.toronto.edu/~hinton/absps/ncfast.pdf\" rel=\"nofollow\">http://www.cs.toronto.edu/~hinton/absps/ncfast.pdf</a><p>Here's some stuff from Andrew Ng's group:\nThis paper shows how his deep belief network was able to 'learn' in an unsupervised manner certain plausible image primitives\n<a href=\"http://robotics.stanford.edu/~ang/papers/nips07-sparsedeepbeliefnetworkv2.pdf\" rel=\"nofollow\">http://robotics.stanford.edu/~ang/papers/nips07-sparsedeepbe...</a>\nThis won a best paper award (application paper) and its about fast ways of building a deep belief network:\n<a href=\"http://robotics.stanford.edu/~ang/papers/icml09-ConvolutionalDeepBeliefNetworks.pdf\" rel=\"nofollow\">http://robotics.stanford.edu/~ang/papers/icml09-Convolutiona...</a>",
+    "upvote_score": 1,
+    "subreddit": " Neural Networks - A Systematic Introduction ",
+    "created_utc": 1254583439.0
+  },
+  {
+    "text": "I took Yann LeCun&#x27;s machine learning class at NYU.  He demo&#x27;ed a system that learned how to recognize human faces from photographs.  When he pointed it at a comic book (system was only trained on photos, not drawings), it also recognized the faces in it.",
+    "upvote_score": 1,
+    "subreddit": "The Flaw Lurking in Every Deep Neural Net",
+    "created_utc": 1414953103.0
+  },
+  {
+    "text": "Yann LeCun gave a webinar for NVidia a few weeks ago[1] which used a fairly high-powered laptop to do real time recognition of objects from a video feed. Overfeat[2] has also had this for a while.<p>There are some projects which can run pretrained deep nets in a few seconds on a smartphone, but they are definitely not &quot;real-time&quot; to my knowledge, though NVidia&#x27;s upcoming unification of Tegra with their desktop line (and CUDA support!) may change this in a hurry.<p>sklearn-theano[3] doesn&#x27;t support the &quot;video stream&quot; classification that Overfeat does, but we are planning to add it in the near future cause it is awesome :)<p>[1] <a href=\"http://on-demand-gtc.gputechconf.com/gtcnew/on-demand-gtc.php?searchByKeyword=LeCun&amp;searchItems=&amp;sessionTopic=&amp;sessionEvent=&amp;sessionYear=&amp;sessionFormat=&amp;submit=&amp;select=+\" rel=\"nofollow\">http:&#x2F;&#x2F;on-demand-gtc.gputechconf.com&#x2F;gtcnew&#x2F;on-demand-gtc.ph...</a><p>[2] <a href=\"http://cilvr.nyu.edu/doku.php?id=code:start\" rel=\"nofollow\">http:&#x2F;&#x2F;cilvr.nyu.edu&#x2F;doku.php?id=code:start</a><p>[3] <a href=\"http://sklearn-theano.github.io/\" rel=\"nofollow\">http:&#x2F;&#x2F;sklearn-theano.github.io&#x2F;</a>",
+    "upvote_score": 1,
+    "subreddit": "A New, Deep-Learning Take on Image Recognition",
+    "created_utc": 1414587365.0
+  },
+  {
+    "text": "They have some very serious talent on their payroll.  \nI noticed Yann LeCun (inventor of convolutional neural networks and head of Facebook&#x27;s new AI lab) congratulated Gary Bradski on the funding.  \nIf you&#x27;re not familiar with him, here&#x27;s his LinkedIn profile.  \n<a href=\"https://www.linkedin.com/in/garybradski\" rel=\"nofollow\">https:&#x2F;&#x2F;www.linkedin.com&#x2F;in&#x2F;garybradski</a>",
+    "upvote_score": 1,
+    "subreddit": "Google May Lead $500M Round in Magic Leap Virtual Reality Tech",
+    "created_utc": 1413273375.0
+  },
+  {
+    "text": "<i>Hi, I am a research engineer in Yann LeCun&#x27;s group at Facebook.</i><p>Really? Let&#x27;s chat offline. I&#x27;m michael.o.church at gmail.<p>I&#x27;m not looking for a new job right now but I&#x27;ve been in this business for long enough to know that that can change at any time. If nothing else, I&#x27;d love to have lunch the next time I&#x27;m in New York (am I correct in assuming that you are in NYC?) and get the kind of intellectual ass-kicking you get when you meet someone who actually knows this sort of field at a deep level.<p>I&#x27;m also getting to the point where I have to decide whether I want to go into &quot;real AI&quot;-- and be a small fish again-- or take the big-fish&#x2F;smaller-pond path of management (I&#x27;m in very early discussions about the MD&#x2F;Data-Sci position at a fast-growing HK&#x2F;Sing hedge fund, which probably scares the shit out of guys like you who actually know this stuff, as opposed to traders who read two papers, think they understand them better than they do, and build trading systems.) I&#x27;m afraid that if I take the executive&#x2F;finance track, I might get even farther away from the deep-knowledge&#x2F;R&amp;D space.<p>I&#x27;m only 31, so I&#x27;m not afraid to take the Real AI route and be a small fish in a large&#x2F;badass pond again. In fact, I&#x27;d prefer it, even though the winds seem to be taking me the other way. (Finance&#x2F;management would be the big-fish&#x2F;small-pond route, since my data science&#x2F;ML understanding is well into the top 1% in that world and, again, I&#x27;m not offended in the least if you say that that scares you. It scares me. R&amp;D people like you get deep knowledge; guys like me in the private sector-- &quot;private sector&quot;, here, meaning startups and finance but not R&amp;D labs-- spend about 85% of our time fighting political battles and self-promoting and rarely have the time to learn anything as deeply as we should.)<p><i>I hate to seem to be picking a fight</i><p>Don&#x27;t worry. You&#x27;re not. It&#x27;s great to hear from someone who actually gets to use this stuff at work. Thanks for taking the time.<p><i>Unfortunately almost every sentence you&#x27;ve written betrays a subtle misunderstanding of the space</i><p>I understand the space theoretically, but I&#x27;ll readily admit that I have, compared to you, almost no real-world experience. I&#x27;ve built neural nets for a few small problems, but nothing at the scale you have.<p>Perhaps the issues I&#x27;m raising are completely theoretical and pose no problem in practice.<p><i>Starting at a random (no scare quotes needed) point in weight space</i><p>I put &quot;random&quot; in quotes because it&#x27;s not always clear how to sample a useful &quot;random&quot; point for initialization. There&#x27;s no such thing as a <i>uniformly</i> random point in R^n, of course, so you need to choose a distribution <i>a priori</i> like U[0,1]^n or N(0, I_n). This seems to pose no problem (even while it&#x27;s nowhere near the &quot;correct&quot; weights, and we both know that individual weights have no independent meaning in neural nets) if there&#x27;s a heterogeneity in the scales of the inputs, but can be a problem if you have large scale variations.<p>If one of your inputs ranges from 0 to 1000 and another ranges from 0 to 0.001, then those &quot;random&quot; (scale-agnostic) weight-initialization distributions actually begin with a 10^6:1 bias favoring the former input. Of course, this is a trivial example and scale normalization is as old as dirt, but I think the point (that useful &quot;random&quot; initialization is not so easily defined, especially when you have deep and messy network topologies in which signals tend to vanish or amplify) is sound.<p>When you transform the space (e.g. feature extraction, scale normalization, adjustment for multicollinearity) a scale-agnostic distribution like U[0,1]^n or N(0, I_n) becomes dramatically different in terms of what it actually means, relative to the data. The fact that these pre-training techniques seem to be effective if not necessary (at least, the people who I read swear by them) seems to indicate that, at least for some problems, this is a real issue.<p>With a small number of layers, you still need some randomness to not arrive at the (trivial and useless) stationary point you get from w = 0-- because the hidden nodes don&#x27;t differentiate-- and then SGD with momentum is enough to get you to a good local minimum. However, it doesn&#x27;t seem that initialization (beyond &quot;random enough to differentiate the hidden nodes&quot;) becomes a major concern for shallower nets.<p>If I understand correctly, it&#x27;s when you have 6+ layers (and certain categories of neural nets, like recurrent neural nets, are effectively much deeper) that you start to have these initialization issues, because activation values vanish or grow (to saturation) exponentially in the depth of the network and a bad initial point can leave the network in a borked state (e.g. saturation) where the training performs very badly.<p>Putting &quot;random&quot; in quotes was an attempt to say, &quot;hey, picking a &#x27;random&#x27; point in a useful way is not always trivial, because you still have to choose a sampling distribution <i>a priori</i>&quot; but it was late, I am jet-lagged from a trip to Asia, etc., so maybe I didn&#x27;t express it well.<p><i>Aside: even single-layer neural networks do not have convex error surfaces; convexity, and funky error surface geometry</i><p>It&#x27;s correct that single-layer neural nets are non-convex. My understanding, and correct me if I&#x27;m wrong, is that with shallower nets, the &quot;broad == deep&quot; bet (that the best local minima will have the largest basins of attraction) is usually correct, and that this breaks down when the nets are very deep (as with recurrent nets, since BPTT is effectively &quot;unrolling&quot; an RNN into a very deep BPNN). I can&#x27;t even begin to visualize the error surface of a 10+ layer deep neural net, so if that understanding is wrong, please correct me.<p>(Broad == deep, the contention that the better local minima are more likely to have larger basins, implies that you&#x27;re likely to get the optimal local minima with a few initial samples. What you wouldn&#x27;t want is for all the good local minima to have tiny basins-- to be narrow but deep-- because you&#x27;d be unlikely to hit with your initial sampling.)<p><i>The problem with single-layer neural nets is not that they converge slowly; the problem is that the layer size needs to grow exponentially with the task size. Single-layer neural nets&#x27; universal approximation power is thus not of great practical consequence. The power of deep nets is the power of composition: f(g(h(x))) is a strictly more powerful model than f(x) holding the number of parameters constant.</i><p>Thanks. This makes a lot of sense. Yay for composition. (I still have a ways to go in ML; my expertise is in functional programming&#x2F;language design.)<p><i>You just initialize with a Gaussian ball around zero and explore whatever valley in the error surface you happen to be in. Works 100% dandy.</i><p>Here&#x27;s the paper I had in mind when I wrote that comment: <a href=\"http://jmlr.org/proceedings/papers/v9/glorot10a/glorot10a.pdf\" rel=\"nofollow\">http:&#x2F;&#x2F;jmlr.org&#x2F;proceedings&#x2F;papers&#x2F;v9&#x2F;glorot10a&#x2F;glorot10a.pd...</a> . If I&#x27;m misunderstanding the lessons of it, or if the paper is just wrong, please correct me. What I&#x27;ve taken from it is that deep neural network training <i>is</i> quite sensitive to initial starting point, hence the successes of pre-training. To pre-train is, effectively, to change the meaning of &quot;Gaussian ball&quot; (or the like) relative to the data.<p>That also gets to why I put &quot;random&quot; in quotes. If you do pre-training, feature extraction, et al (which seem to be necessary for many problems but, again, correct me if I&#x27;m wrong) then the Gaussian unit ball in the weight space for the (transformed) data is an entirely different set. Even with linear transforms (e.g. scale normalization) this is true.<p>But again, you&#x27;ve actually used this stuff in your day job and I haven&#x27;t yet (though I hope to, in my next gig) so I&#x27;ll defer to your judgment as to whether this is actually an issue. Am I making sense, at least?<p><i>It doesn&#x27;t really make sense to talk about a &quot;single layer convolutional net&quot;</i><p>That was my sense, too. It was 11 at night and I didn&#x27;t want to commit to saying &quot;single-layer convolutional nets are never useful&quot;, so I reduced my certainty in what I was saying to &quot;I would hazard the guess ... a lot more useful ...&quot;. Generally, when I&#x27;m fighting Pacific levels of jet lag and it&#x27;s after dark, &quot;I can&#x27;t see how it would work&quot; does not justify &quot;It cannot work&quot;.",
+    "upvote_score": 1,
+    "subreddit": "A Revolutionary Technique That Changed Machine Vision",
+    "created_utc": 1410354851.0
+  },
+  {
+    "text": "Hi, I am a research engineer in Yann LeCun&#x27;s group at Facebook. I hate to seem to be picking a fight, but you&#x27;re a prominent poster here, and this comment seems likely to garner a fair amount of attention. Unfortunately almost every sentence you&#x27;ve written betrays a subtle misunderstanding of the space, and the totality is quite misleading.<p>&gt; The naive approach (start at a &quot;random&quot; weight setting, use gradient descent) that works on a convex error surface fails catastrophically on deep, complex neural nets. (Shallow neural net training is a non-convex problem as well, but seems to be &quot;less non-convex&quot; in practice.)<p>Starting at a random (no scare quotes needed) point in weight space and SGD&#x27;ing is exactly what Alex Krizhevsky, and all of the derivative convnets over the last two years, did and do. It works just fine; I sit at work doing it all day long. You need to have enough data to train on, big enough models, and enough flops to train the big models on the big data before your interns&#x27; grandchildren die. We have all of the above now. Aside: even single-layer neural networks do not have convex error surfaces; convexity, and funky error surface geometry, is not a relevant distinction between shallow and deep nets. There have been no magical optimization breakthroughs, it&#x27;s still SGD with the same herbs and spices that were used in the 90&#x27;s (momentum, e.g.).<p>&gt; The problem is that convergence, for single-layer nets, can be very slow (especially given that you&#x27;re often doing stochastic gradient descent when working large data sets).<p>&quot;Stochastic&quot; gradient descent just means doing lots of weight updates per epoch. Ceteris paribus, training on large, redundant data sets, stochastic converges faster than batch because it gets to consider more points in the weight space than batch per pass over the data. The problem with single-layer neural nets is not that they converge slowly; the problem is that the layer size needs to grow exponentially with the task size. Single-layer neural nets&#x27; universal approximation power is thus not of great practical consequence. The power of deep nets is the power of <i>composition</i>: f(g(h(x))) is a strictly more powerful model than f(x) holding the number of parameters constant.<p>&gt;  Even now, making deep neural nets not sensitive to initial starting conditions is an unsolved problem, but there&#x27;s been a lot of progress.<p>You just initialize with a Gaussian ball around zero and explore whatever valley in the error surface you happen to be in. Works 100% dandy.<p>&gt; I would hazard the guess that the convolutional technique is a lot more useful in deep neural networks than it is in single-hidden-layer neural nets.<p>It doesn&#x27;t really make sense to talk about a &quot;single layer convolutional net&quot;, because if you only have a single layer, and all you can do is convolve with it, then the output of your net will necessarily be a big pile of filtered versions of the input image. Unless your task is specifically to learn a target set of filters, it would make no sense to have a single layer convnet.",
+    "upvote_score": 1,
+    "subreddit": "A Revolutionary Technique That Changed Machine Vision",
+    "created_utc": 1410326285.0
+  },
+  {
+    "text": "Not only large datasets, but the elasticity of a community to revisit old ideas from a new angle. Computer vision has been very good in this regard overall, though there were some dark times (<a href=\"https://www.facebook.com/yann.lecun/posts/10152034328862143\" rel=\"nofollow\">https:&#x2F;&#x2F;www.facebook.com&#x2F;yann.lecun&#x2F;posts&#x2F;10152034328862143</a>).",
+    "upvote_score": 1,
+    "subreddit": "A Revolutionary Technique That Changed Machine Vision",
+    "created_utc": 1410304747.0
+  },
+  {
+    "text": "&gt; but a migration of research interest away from neural nets seemed increasingly promising, and today, the migration seems largely complete.<p>What are you talking about? Deep learning is one of the hottest areas of research today, and a lot of it has to do with neural networks. NN&#x27;s are the state of the art in several domains. Case in point: <a href=\"http://image-net.org/challenges/LSVRC/2014/results\" rel=\"nofollow\">http:&#x2F;&#x2F;image-net.org&#x2F;challenges&#x2F;LSVRC&#x2F;2014&#x2F;results</a>. All of the top entries use convolutional networks; in fact, almost all of the entries do.<p>The fact that the loss function represented by a neural network can be highly nonconvex is what makes them so effective in the domains in which they are used. See this presentation by Yann LeCun for more info: <a href=\"http://www.cs.nyu.edu/~yann/talks/lecun-20071207-nonconvex.pdf\" rel=\"nofollow\">http:&#x2F;&#x2F;www.cs.nyu.edu&#x2F;~yann&#x2F;talks&#x2F;lecun-20071207-nonconvex.p...</a><p>&quot;ML theory has essentially never moved beyond convex models, the same way control theory has not really moved beyond linear systems. Often, the price we pay for insisting on convexity is an unbearable increase in the size of the model, or the scaling properties of the optimization algorithm ... This is not by choice: non\u00adconvex models simply work better.\nHave you tried acoustic modeling in speech with a convex loss? ... To learn hierarchical representations (low-level features, mid- level representations, high-level concepts....), we need \u201cdeep architectures\u201d. These inevitably lead to non-convex loss functions.&quot;<p>This isn&#x27;t to say that NN&#x27;s are going to solve all our problems, but to say that there has been a shift in interest <i>away</i> from NN&#x27;s is absurd.",
+    "upvote_score": 1,
+    "subreddit": "A visual proof that neural nets can compute any function",
+    "created_utc": 1409704879.0
+  },
+  {
+    "text": "Yann LeCun <i>does</i> work for Facebook.",
+    "upvote_score": 1,
+    "subreddit": "Yann LeCun on the IBM neural net chip",
+    "created_utc": 1407613694.0
+  },
+  {
+    "text": "Yann LeCun (neural net pioneer and Facebook AI head) has a somewhat-skeptical post about this chip: <a href=\"https://www.facebook.com/yann.lecun/posts/10152184295832143\" rel=\"nofollow\">https:&#x2F;&#x2F;www.facebook.com&#x2F;yann.lecun&#x2F;posts&#x2F;10152184295832143</a>. His essential points:<p>1. Building special-purpose hardware for neural nets is a good idea and potentially very useful.<p>2. The architecture implement by this IBM chip, spike-and-fire, is <i>not</i> the architecture used by the state-of-the-art convolutional networks, engineered by Alex Krizhevsky and others, that have recently been smashing computer vision benchmarks. Those networks allow for neuron outputs to assume continuous values, not just binary on-or-off.<p>3. It would be possible, though more expensive, to implement a state-of-the-art convnet in hardware similar to what IBM has done here.<p>Of course, just because no one has shown state-of-the-art results with spike-and-fire neurons doesn&#x27;t mean that it&#x27;s impossible! Real biological neurons are spike-and-fire, though this doesn&#x27;t mean the behavior of a computational spike-and-fire &#x27;neuron&#x27; is a reasonable approximation to that of a biological neuron. And even if spike-and-fire networks are definitely worse, maybe there are applications in which the power&#x2F;budget&#x2F;required accuracy tradeoffs favor a hardware spike-and-fire network over a continuous convnet. But it would be nice for IBM to provide benchmarks of their system on standard vision tasks, e.g., ImageNet, to clarify what those tradeoffs are.",
+    "upvote_score": 1,
+    "subreddit": "IBM Chip Processes Data Similar to the Way Your Brain Does",
+    "created_utc": 1407453399.0
+  },
+  {
+    "text": "I don&#x27;t think NeuFlow is being actively developed anymore as most of the team is now working on the &#x27;nn_X&#x27; co-processor out of Purdue and the startup teradeep. Clement Farabet (of Madbits&#x2F;Twitter fame) and Yann LeCun are listed as consultant on the teradeep website (www.teradeep.com).",
+    "upvote_score": 1,
+    "subreddit": "NeuFlow: A Dataflow Processor for Vision",
+    "created_utc": 1407021190.0
+  },
+  {
+    "text": "Probably Dileep George et al. at Vicarious....<p>But since that&#x27;s a $55M Black Hole with no published results other than a mostly meaningless claim to having solved Captcha (which wasn&#x27;t all that tough a task to begin with), there&#x27;s no way to tell since it doesn&#x27;t seem like practitioners of the art are the ones evaluating his prospects for further funding.  But don&#x27;t believe some random dude on HN, here&#x27;s Yann Le Cun saying pretty much the same thing:<p><a href=\"https://plus.google.com/+YannLeCunPhD/posts/Qwj9EEkUJXY\" rel=\"nofollow\">https:&#x2F;&#x2F;plus.google.com&#x2F;+YannLeCunPhD&#x2F;posts&#x2F;Qwj9EEkUJXY</a>",
+    "upvote_score": 1,
+    "subreddit": "Improving the way neural networks learn",
+    "created_utc": 1406913755.0
+  },
+  {
+    "text": "I suggest adding Torch. <a href=\"http://torch.ch/\" rel=\"nofollow\">http:&#x2F;&#x2F;torch.ch&#x2F;</a>\nIt is a scientific ML framework written in LuaJIT. Recently it was recommended by Yann LeCun, Director of AI in Facebook. \n<a href=\"http://www.reddit.com/r/MachineLearning/comments/25lnbt/ama_yann_lecun/chisdw1\" rel=\"nofollow\">http:&#x2F;&#x2F;www.reddit.com&#x2F;r&#x2F;MachineLearning&#x2F;comments&#x2F;25lnbt&#x2F;ama_...</a>",
+    "upvote_score": 1,
+    "subreddit": "Machine Learning frameworks, libraries and software",
+    "created_utc": 1405489464.0
+  },
+  {
+    "text": "Facial recognition is exactly the kind of &quot;simple pattern matching&quot; that I&#x27;m talking about. It&#x27;s definitely useful, and definitely fits the label &quot;artificial intelligence&quot; (at least compared to other solved tasks), but it simply is just one minuscule piece of what actually constitutes human intelligence. Bear in mind that the original post referenced the &quot;singularity&quot; -- when artificial intelligence is smarter and more capable than actual human intelligence.<p>To be clear, I&#x27;m not saying that new AI paradigms are needed to improve that facial recognition score from 97.25% to 99+% (the existing techniques might actually be optimal anyway). I&#x27;m saying they are needed to even be able to attempt other tasks that actual humans find effortless, such as interpreting literature, creating a song, carrying on a conversation, decorating a room in an appealing way, understanding symbolic math, having this debate with you, etc. (Certainly symbolic math software has been developed, but no artificial intelligence has been developed that &quot;understands&quot; it and can put it into larger context, particularly one based on neural networks a la the real human brain.)<p>I don&#x27;t think my thinking is outdated (or even that controversial). It&#x27;s mostly informed by a Deep Learning class I recently took taught by Yann LeCun, who is definitely at the forefront of the field (although these opinions are entirely my own).<p>EDIT: Also, when I mention new &quot;AI paradigms&quot;, I do expect them to build on the deep neural networks currently being studied. But more sophisticated architectures than feedforward nets or even the simple recurrent nets that I&#x27;ve seen so far will be needed, I think. And that will likely require some breakthroughs in theory as well as engineering.",
+    "upvote_score": 1,
+    "subreddit": "Microsoft Challenges Google\u2019s Artificial Brain With \u2018Project Adam\u2019",
+    "created_utc": 1405435149.0
+  },
+  {
+    "text": "Once you have identified the most significant individuals on a field, you can use google scholar alerts to get notified when they publish something new. (<a href=\"http://scholar.google.com/scholar_alerts?view_op=list_alerts\" rel=\"nofollow\">http:&#x2F;&#x2F;scholar.google.com&#x2F;scholar_alerts?view_op=list_alerts</a>). In the case of machine learning that would be Geoffrey Hinton, Yann LeCun, Yoshua Bengio, Andrew Ng (this list is not exhaustive of course).",
+    "upvote_score": 1,
+    "subreddit": "Even faster integer multiplication",
+    "created_utc": 1405428329.0
+  },
+  {
+    "text": "I&#x27;ve been playing around with neural nets and find that swarm optimization is particularly effective; you can train high-dimensional neural net spaces with less testing per iteration.  I think this works because there&#x27;s a lot of arbitrary symmetrical choices embedded in the neural net.  For example, hidden layer neurons are essentially arbitrarily chosen.<p>Also, I can&#x27;t use backpropagation for what I&#x27;m trying to do.<p>Thanks for the suggestions.  I had heard of Yann LeCun, I&#x27;m trying to do image recognition in an &quot;different&quot; way than CNNs, I&#x27;m going to read up on the other people in the list.",
+    "upvote_score": 1,
+    "subreddit": "Neural networks in JavaScript",
+    "created_utc": 1405104542.0
+  },
+  {
+    "text": "Yann leCun does not use Lush anymore.",
+    "upvote_score": 1,
+    "subreddit": "Learn Lisp the Hard Way",
+    "created_utc": 1405038764.0
+  },
+  {
+    "text": "&quot;Lisp is, at its heart, a very mystical language, that blurs the line between programming and magic.&quot;<p>I like lisp, but this kind of mystical gobbledeygook is not helpful. It&#x27;s worth noticing that mystics and lisp-ninnies are alike in a very important way: promising much, and delivering little. The people who actually accomplish things in lisp (Yann LeCun, Richard Fateman) do not speak in this preposterous mouth foamy way. They also don&#x27;t work for overt frauds like d-wave.",
+    "upvote_score": 1,
+    "subreddit": "Learn Lisp the Hard Way",
+    "created_utc": 1405032860.0
+  },
+  {
+    "text": "There was a recent Reddit AMA with Yann LeCun&#x27;s [1] where he comments on Torch7[slightly edited]:<p><i>Torch is a numerical&#x2F;scientific computing extension of LuaJIT with an ML&#x2F;neural net library on top. Torch7 is what is being used for deep learning R&amp;D at NYU, at Facebook AI Research, at Deep Mind, and at Google Brain.<p>(At Facebook) We are using Torch7 for many projects (as does Deep Mind and several groups at Google) and will be contributing to the public version. We are using Torch for most of our research projects (and some of our development projects) at Facebook. Deep Mind is also using Torch in a big way (largely because my former student and Torch-co-maintainer Koray Kavukcuoglu sold them on it). Since the Deep Mind acquisition, folks in the Google Brain group in Mountain View have also started to use it.<p>Facebook, NYU, and Google&#x2F;Deep Mind all have custom CUDA back-ends for fast&#x2F;parallel convolutional network training. Some of this code is not (yet) part of the public distribution.<p>The huge advantage of LuaJIT over Python is that it way, way faster, leaner, simpler, and that interfacing C&#x2F;C++&#x2F;CUDA code to it is incredibly easy and fast.<p>Torch is maintained by Ronan Collobert (IDIAP), Koray Kavukcuoglu (Deep Mind. former s=PhD student of mine) and Cl\u00e9ment Farabet (running his own startup. Also a former PhD student of mine). We have used Torch as the main research platform in my NYU lab for quite a while.<p>You could say that Torch is the direct heir of Lush, though the maintainers are different. Lush was mostly maintained by Leon Bottou and me. Ralf Juengling took over the development of Lush2 a few years ago.\n</i><p>[1] <a href=\"http://fastml.com/yann-lecuns-answers-from-the-reddit-ama/\" rel=\"nofollow\">http:&#x2F;&#x2F;fastml.com&#x2F;yann-lecuns-answers-from-the-reddit-ama&#x2F;</a>",
+    "upvote_score": 1,
+    "subreddit": "Torch7 \u2013 Scientific computing for LuaJIT",
+    "created_utc": 1403464302.0
+  },
+  {
+    "text": "[Note: this is a repost from <a href=\"https://news.ycombinator.com/item?id=7927077\" rel=\"nofollow\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=7927077</a>. The original set off the voting ring detector and was demoted]<p>I came across about Torch in this FB comment [1] by Yann LeCun:<p><pre><code>    I have moved to Torch7. My NYU lab uses Torch7, Facebook AI\n    Research uses Torch7, DeepMind and other folks at Google use\n    Torch7.\n</code></pre>\nApparently it is used in many deep learning labs. I think that in Toronto they mostly used Matlab and Python, does anybody know if this is still true?<p>[1] <a href=\"https://www.facebook.com/yann.lecun/posts/10152077631217143?comment_id=10152089275552143&amp;offset=0&amp;total_comments=6\" rel=\"nofollow\">https:&#x2F;&#x2F;www.facebook.com&#x2F;yann.lecun&#x2F;posts&#x2F;10152077631217143?...</a>",
+    "upvote_score": 1,
+    "subreddit": "Torch7 \u2013 Scientific computing for LuaJIT",
+    "created_utc": 1403462228.0
+  },
+  {
+    "text": "I came across about Torch in this FB comment by Yann LeCun:<p><pre><code>    I have moved to Torch7. My NYU lab uses Torch7, Facebook AI\n    Research uses Torch7, DeepMind and other folks at Google use\n    Torch7.\n</code></pre>\nApparently it is used in many deep learning labs. I think that in Toronto they mostly used Matlab and Python, does anybody know if this is still true?<p><a href=\"https://www.facebook.com/yann.lecun/posts/10152077631217143?comment_id=10152089275552143&amp;offset=0&amp;total_comments=6\" rel=\"nofollow\">https:&#x2F;&#x2F;www.facebook.com&#x2F;yann.lecun&#x2F;posts&#x2F;10152077631217143?...</a>",
+    "upvote_score": 1,
+    "subreddit": "Torch7 \u2013 Scientific computing for LuaJIT",
+    "created_utc": 1403418660.0
+  },
+  {
+    "text": "I cannot speak for zmmmmm but I can think of two reasons (i) performance, not that R cant be fast but you have to pull out heavy machinery such as parallelization much earlier and (ii) its inconsistent and confusing language semantics, and silent and unexpected type promotion&#x2F;demotions that make it very error prone to develop and debug code in. To me the one redeeming quality about R is ggplot and, ok, availability of push button libraries<p>I am not so sure about the scope of the &#x27;bleeding edge&#x27; part. It is popular among old school, statisticians. Another population (no pun intended) that R is popular in is one where one knows neither statistics nor machine learning but just wants to try out a laundry list of canned methods without a need to understand: pretty plot goes up, yay awesome; pretty plot goes down, ok try the next algorithm (or the other way round). Here I think R is pretty unbeatable in its breadth.<p>It is not that popular among machine learners. Part of it is cultural, a typical machine learning person will be coming from a CS background and then R grates more.<p>It has been claimed that R is lisp meets stats, I think that  would be Julia now and Lush then. <a href=\"http://lush.sourceforge.net/\" rel=\"nofollow\">http:&#x2F;&#x2F;lush.sourceforge.net&#x2F;</a>.  To quote Yann LeCun:<p>&quot;Lush combines three languages in one: a very simple to use, loosely-typed interpreted language, a strongly-typed compiled language with the same syntax, and the C language, which can be freely mixed with the other languages within a single source file, and even within a single function.&quot;",
+    "upvote_score": 1,
+    "subreddit": "Julia Impressions",
+    "created_utc": 1398929926.0
+  },
+  {
+    "text": "I just came here to post this. They also recently hired Yann LeCun to head up their AI Lab and also published a ground-breaking face recognition paper. So, they have the data, and they have the people.",
+    "upvote_score": 1,
+    "subreddit": "Introducing Michael Abrash, Oculus Chief Scientist",
+    "created_utc": 1396036346.0
+  },
+  {
+    "text": "The number of people pointing out that in real life they could use depth perception leads me to believe that there some HN readers are aliens whose eyes are significantly farther apart than human eyes [1].<p>It would be interesting if enough of these images were available to see how well Geoff Hinton or Yann LeCun (or a graduate student of either of them) could do on this with a neural network.<p>[1] Yes, I know that there are many monocular depth clues, but many (most?) of those work in photos (and movies). It is the binocular ones that people usually mean when they compare a photo to a live scene.",
+    "upvote_score": 1,
+    "subreddit": "Can You Spot the Snipers Hidden in These Photos?",
+    "created_utc": 1394218571.0
+  },
+  {
+    "text": "What do you mean 'work'? There are many highly nontrivial successes in computer vision. Take a look at some of the examples here: <a href=\"http://yann.lecun.com/exdb/lenet/index.html\" rel=\"nofollow\">http://yann.lecun.com/exdb/lenet/index.html</a><p>They're pretty surprisingly effective. Or how about melanoma detection and discrimination from benign lesions here: <a href=\"http://scholarsmine.umr.edu/post_prints/00312091_09007dcc8030bc07.html\" rel=\"nofollow\">http://scholarsmine.umr.edu/post_prints/00312091_09007dcc803...</a><p>Or with this thing? <a href=\"http://www.polartechnics.com.au/IRM/Content/products_solar_overview.htm\" rel=\"nofollow\">http://www.polartechnics.com.au/IRM/Content/products_solar_o...</a><p>Mathematics was hardly cut and dry before Bertrand Russell wrote Principia Mathematica, but that book still have tremendous value (if only as a beacon!) There was plenty more to discover in geometry when Euclid wrote the elements.<p>A good computer vision book, even one that simply cataloged important successes and failures, would be quite valuable. It's not that it hasn't been written because it can't be, it's that it hasn't been written because no one has really gotten around to it. Good textbooks require a massive amount of effort to get right.",
+    "upvote_score": 1,
+    "subreddit": "ComputerVisionWiki.org",
+    "created_utc": 1193605634.0
+  },
+  {
+    "text": "iirc, yann-lecun&#x27;s conolutional neural nets already ouperform humans at mnist digit recognition, most us mail is auto sorted by those machines...",
+    "upvote_score": 1,
+    "subreddit": "AI",
+    "created_utc": 1392856478.0
+  },
+  {
+    "text": "Exactly. Interesting, Yann LeCun in his G+ post (<a href=\"https://plus.google.com/u/0/+YannLeCunPhD/posts/LnKBPi9cCWm\" rel=\"nofollow\">https:&#x2F;&#x2F;plus.google.com&#x2F;u&#x2F;0&#x2F;+YannLeCunPhD&#x2F;posts&#x2F;LnKBPi9cCWm</a>) explicitly mentioned that the acquired ML scientists have been focused in reinforcement learning. Also, they have published ArXiv paper on the subject: <a href=\"http://arxiv.org/pdf/1312.5602v1.pdf\" rel=\"nofollow\">http:&#x2F;&#x2F;arxiv.org&#x2F;pdf&#x2F;1312.5602v1.pdf</a>.",
+    "upvote_score": 1,
+    "subreddit": "Google to Buy Artificial Intelligence Startup DeepMind for $400M",
+    "created_utc": 1390849248.0
+  },
+  {
+    "text": "How is he qualified to judge ML talent?\nDeepMind wasn&#x27;t just a 3 man team, Yann Lecun posted on G+ that 3 of his PhD students were on the team and I&#x27;ve heard that they were recruiting more people.",
+    "upvote_score": 1,
+    "subreddit": "Google to Buy Artificial Intelligence Startup DeepMind for $400M",
+    "created_utc": 1390838558.0
+  },
+  {
+    "text": "No facts about the company&#x27;s work, but Yann LeCun says 3 of his former students + postdocs work at this company:<p><a href=\"https://www.facebook.com/yann.lecun/posts/10151812982157143?stream_ref=10\" rel=\"nofollow\">https:&#x2F;&#x2F;www.facebook.com&#x2F;yann.lecun&#x2F;posts&#x2F;10151812982157143?...</a><p>If they&#x27;re hiring his students, they probably have a high level of talent (speaking as a former -- and present, starting tomorrow -- student).",
+    "upvote_score": 1,
+    "subreddit": "Google to Buy Artificial Intelligence Startup DeepMind for $400M",
+    "created_utc": 1390799979.0
+  },
+  {
+    "text": "One difference between AOL and Facebook is that Facebook has hired some of the most talented CS folks of this generation, e.g. Yann LeCun. If their management has the vision to foresee the social network&#x27;s slide to irrelevance, they can leverage the talent to adapt. This is how it works for companies that have adapted well and lived through and grown amid some of the greatest technological upheavels ever: IBM is over a hundred years old, Microsoft is close 40+, HP is 50+, Xerox, Sony, Intel, Honeywell, AMD, Dow, DuPont, Johnson &amp; Johnson, P&amp;G, 3M, etc. etc.<p>Hire top talent and make strategic acquisitions ---&gt; Innovate ---&gt; Get lucky with strategy at the executive level  ---&gt; Sail or sink.<p>You could also go the way of Kodak, which always hired top talent, and still lose out, but at the end of the day, predicting success or failure of such a huge entity (in terms of $ and no. of users) isn&#x27;t as easy as it is made out to be in this paper. I think everyone tends to take a simplistic approach. While AOL came out of the IT boom, so did Amazon, eBay, PayPal, Akamai, and a bunch of other companies which continue to do well.<p>With the kind of investment that Facebook is capable of attracting, they can either become the next IBM or the next AOL.",
+    "upvote_score": 1,
+    "subreddit": "Facebook may lose 80% of users by 2017, say Princeton researchers",
+    "created_utc": 1390431880.0
+  },
+  {
+    "text": "Hinton to Google, Yann Lecun to Facebook, the game is on :)",
+    "upvote_score": 1,
+    "subreddit": "Meet the Man Google Hired to Make AI a Reality",
+    "created_utc": 1389875514.0
+  },
+  {
+    "text": "Quick and dirty guide:<p>- Use the tanh activation function.<p>- Use many hidden nodes, e.g. 100 or 1000 for complex tasks.<p>- Tune the learning rate.<p>- Add a penalty of k*w^2 to each hidden node. Tune the parameter k to minimize the held-out error.<p>- If this isn&#x27;t working, plot the error on the training set as you train. It should decrease to 0.<p>Read Yann LeCun&#x27;s efficient backprop work for more tips.",
+    "upvote_score": 1,
+    "subreddit": "Introduction to Artificial Neural Networks \u2013 Part 1",
+    "created_utc": 1386438185.0
+  },
+  {
+    "text": "What kind of benchmarks were you looking for? Benchmarks with respect to speed or MNIST results? For MNIST, using the DNN example, Hebel gets results that are in line with reported results on the MNIST homepage [1] for similar models (pure Neural nets with cross-entropy error and no distortions etc), which is about 1.3% error.<p>There are some unit tests in Hebel though [2], even though coverage is not complete.<p>[1] <a href=\"http://yann.lecun.com/exdb/mnist/\" rel=\"nofollow\">http:&#x2F;&#x2F;yann.lecun.com&#x2F;exdb&#x2F;mnist&#x2F;</a>\n[2] <a href=\"https://github.com/hannes-brt/hebel/blob/master/hebel_test.py\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;hannes-brt&#x2F;hebel&#x2F;blob&#x2F;master&#x2F;hebel_test.p...</a>",
+    "upvote_score": 1,
+    "subreddit": "GPU-Accelerated Deep Learning Library in Python",
+    "created_utc": 1386355518.0
+  },
+  {
+    "text": "If you execute the code shown in the README it should run an experiment against the MNIST dataset[0]. If it performs as well as other deep learning examples[1][2] you should see a test error rate of less than 1% on classification of handwritten digits. This is pretty impressive, especially considering the fact that the collection contains a few digits that I cannot even recognize myself.<p>[0] <a href=\"http://yann.lecun.com/exdb/mnist/\" rel=\"nofollow\">http:&#x2F;&#x2F;yann.lecun.com&#x2F;exdb&#x2F;mnist&#x2F;</a><p>[1] <a href=\"http://deeplearning.net/tutorial/lenet.html#lenet\" rel=\"nofollow\">http:&#x2F;&#x2F;deeplearning.net&#x2F;tutorial&#x2F;lenet.html#lenet</a><p>[2] <a href=\"http://neuralnetworksanddeeplearning.com/chap1.html\" rel=\"nofollow\">http:&#x2F;&#x2F;neuralnetworksanddeeplearning.com&#x2F;chap1.html</a>",
+    "upvote_score": 1,
+    "subreddit": "GPU-Accelerated Deep Learning Library in Python",
+    "created_utc": 1386266686.0
+  },
+  {
+    "text": "I understand that this unsupervised approach is out of fashion already.<p><a href=\"https://plus.google.com/+YannLeCunPhD/posts/UVT2fYTfoAC\" rel=\"nofollow\">https:&#x2F;&#x2F;plus.google.com&#x2F;+YannLeCunPhD&#x2F;posts&#x2F;UVT2fYTfoAC</a>",
+    "upvote_score": 1,
+    "subreddit": "Deep Learning 101",
+    "created_utc": 1384481850.0
+  },
+  {
+    "text": "The popularity of this story evidences how universally hated are CAPTCHAs.  here are some of the submissions:<p><a href=\"https://news.ycombinator.com/item?id=6625245\" rel=\"nofollow\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=6625245</a> (forbes.com)<p><a href=\"https://news.ycombinator.com/item?id=6625247\" rel=\"nofollow\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=6625247</a> (kurzweilai.net)<p><a href=\"https://news.ycombinator.com/item?id=6625351\" rel=\"nofollow\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=6625351</a> (technologyreview.com) &lt;- Main discussion<p><a href=\"https://news.ycombinator.com/item?id=6626405\" rel=\"nofollow\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=6626405</a> (vimeo.com) &lt;- video of process in action<p><a href=\"https://news.ycombinator.com/item?id=6627848\" rel=\"nofollow\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=6627848</a> (vicariousinc.tumblr.com)<p><a href=\"https://news.ycombinator.com/item?id=6628086\" rel=\"nofollow\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=6628086</a> (cbc.ca)<p><a href=\"https://news.ycombinator.com/item?id=6628092\" rel=\"nofollow\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=6628092</a> (wired.com)<p><a href=\"https://news.ycombinator.com/item?id=6629173\" rel=\"nofollow\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=6629173</a> (wired.com)<p><a href=\"https://news.ycombinator.com/item?id=6629559\" rel=\"nofollow\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=6629559</a> (newscientist.com)<p><a href=\"https://news.ycombinator.com/item?id=6629656\" rel=\"nofollow\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=6629656</a> (dailydot.com)<p><a href=\"https://news.ycombinator.com/item?id=6629708\" rel=\"nofollow\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=6629708</a> (mashable.com)<p>========<p>There are two other comments worth reading.<p><a href=\"https://news.ycombinator.com/item?id=6629173\" rel=\"nofollow\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=6629173</a>:<p><pre><code>    That&#x27;s a lot of fancy words to say that they overfit\n    to their training data.\n\n    That makes this sound like a very typical result in\n    supervised machine learning (if it&#x27;s a result at all).\n    They have used an algorithm to learn a brittle heuristic\n    that works in the cases it was trained to work on.\n</code></pre>\n<a href=\"https://news.ycombinator.com/item?id=6628092\" rel=\"nofollow\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=6628092</a>:<p><pre><code>    Please look at this comment from Yann LeCun:\n    https:&#x2F;&#x2F;plus.google.com&#x2F;104362980539466846301&#x2F;posts&#x2F;Qwj9EEkU... [0]\n    &quot;Beware: It&#x27;s a textbook example of AI hype of the worst kind&quot;\n</code></pre>\n[0] <a href=\"https://plus.google.com/104362980539466846301/posts/Qwj9EEkUJXY\" rel=\"nofollow\">https:&#x2F;&#x2F;plus.google.com&#x2F;104362980539466846301&#x2F;posts&#x2F;Qwj9EEkU...</a>",
+    "upvote_score": 1,
+    "subreddit": "Tiny AI Startup Vicarious Says It\u2019s Solved CAPTCHA",
+    "created_utc": 1383049720.0
+  },
+  {
+    "text": "&quot;It&#x27;s a textbook example of AI hype of the worst kind<p>Hype is dangerous to AI. Hype killed AI four times in the last five decades. AI Hype must be stopped.&quot;<p>Yann LeCun, <a href=\"https://plus.google.com/104362980539466846301/posts/Qwj9EEkUJXY\" rel=\"nofollow\">https:&#x2F;&#x2F;plus.google.com&#x2F;104362980539466846301&#x2F;posts&#x2F;Qwj9EEkU...</a>",
+    "upvote_score": 1,
+    "subreddit": "AI Startup Says It Has Defeated Captchas",
+    "created_utc": 1383027646.0
+  },
+  {
+    "text": "Please look at this comment from Yann LeCun: <a href=\"https://plus.google.com/104362980539466846301/posts/Qwj9EEkUJXY\" rel=\"nofollow\">https:&#x2F;&#x2F;plus.google.com&#x2F;104362980539466846301&#x2F;posts&#x2F;Qwj9EEkU...</a>  &quot;Beware: It&#x27;s a textbook example of AI hype of the worst kind&quot;",
+    "upvote_score": 1,
+    "subreddit": "Captcha test 'cracked' by US firm Vic",
+    "created_utc": 1382980749.0
+  },
+  {
+    "text": "You might find these examples from LeNet interesting. They are examples of unusual styles of digits that the system correctly recognized, made of dashed lines, bubbles, and dots. Granted this system only recognized digits, but it&#x27;s not exactly a stretch to jump to the character set typical of Captchas.<p><a href=\"http://yann.lecun.com/exdb/lenet/weirdos.html\" rel=\"nofollow\">http:&#x2F;&#x2F;yann.lecun.com&#x2F;exdb&#x2F;lenet&#x2F;weirdos.html</a>",
+    "upvote_score": 1,
+    "subreddit": "AI Startup Says It Has Defeated Captchas",
+    "created_utc": 1382943012.0
+  },
+  {
+    "text": "You could try the following improvements to speed up neural network training:<p>- Resilient Propagation (RPROP), it significantly speeds up training for full batch learning: <a href=\"http://davinci.fmph.uniba.sk/~uhliarik4/recognition/resources/rprop/rb_1993_rprop.pdf\" rel=\"nofollow\">http:&#x2F;&#x2F;davinci.fmph.uniba.sk&#x2F;~uhliarik4&#x2F;recognition&#x2F;resource...</a><p>- RMSProp, introduced by Geoffrey Hinton, also speeds up training but can also be used for mini-batch learning: <a href=\"https://class.coursera.org/neuralnets-2012-001/lecture/67\" rel=\"nofollow\">https:&#x2F;&#x2F;class.coursera.org&#x2F;neuralnets-2012-001&#x2F;lecture&#x2F;67</a> (sign up to view the video)<p>Please consider more datasets when benchmarking methods:<p>- MNIST ( 70k 28x28 pixel images of handwritten digits ): <a href=\"http://yann.lecun.com/exdb/mnist/\" rel=\"nofollow\">http:&#x2F;&#x2F;yann.lecun.com&#x2F;exdb&#x2F;mnist&#x2F;</a> . There are several wrappers for Python on github.<p>- UCI Machine Learning Repository: <a href=\"http://archive.ics.uci.edu/ml/datasets.html\" rel=\"nofollow\">http:&#x2F;&#x2F;archive.ics.uci.edu&#x2F;ml&#x2F;datasets.html</a>",
+    "upvote_score": 1,
+    "subreddit": "Basic Neural Network on Python",
+    "created_utc": 1373047003.0
+  },
+  {
+    "text": "I wonder if you looked at  Lush? (<a href=\"http://lush.sourceforge.net\" rel=\"nofollow\">http://lush.sourceforge.net</a>)?  Created by Yann LeCun, a prominent Machine Learning researcher, it is one of the quirkier lisps but it interfaces with C/C++ easily and takes away some of the pain. I have used it to work with OpenCV . You can prototype like in MATLAB and end up with very optimized C code for deployment. ",
+    "upvote_score": 1,
+    "subreddit": "Why do some people like difficult programming languages such as C++ and Haskell?  Here's my theory...",
+    "created_utc": 1190440040.0
+  },
+  {
+    "text": "I am not a vision specialist, but I work around a lot of them.<p>Look into the OpenCV image processing library. I haven't used it, but it seems to implement a lot of basic functionality to get you off the ground.<p>If you can't find anything good from the last ten years, then look at Yann LeCun's recent papers. (Google wanted him to be head of research, but he preferred academia.) In particular, investigate his convolutional networks.<p>The work of Rob Fergus is more applied, and should lead to good recent pointers.<p>Look for works experimenting with the NORB dataset.",
+    "upvote_score": 1,
+    "subreddit": "Ask HN: Resources for image pattern recognition algorithms",
+    "created_utc": 1239688422.0
+  },
+  {
+    "text": "I worked with Yann LeCun at NYU (who is Hinton's student) on recurrent neural networks, which, although well-known within the machine learning world, are really obscure in the CS/Tech world in general. So refreshing to see a link to that area come up here. E-Mail me if you'd like to geek out over this some more.",
+    "upvote_score": 1,
+    "subreddit": "Hinton's Neural Network Simulation (Generative)",
+    "created_utc": 1239343355.0
+  },
+  {
+    "text": "I think what makes Hinton surprising is that he has a long established academic lab and so many current top researchers went through that lab. Yann LeCun (ANNs/Deep Learning), Chris Williams, (GPs), Carl Rasmussen (GPs), Peter Dayan (NeuroScince and TD-Learning), Sam Roweis (RIP).\nAs you note, industrial research labs (with Nobel prize winning researchers) have been around at IBM, NEC, and ATT Bell etc. \nOne thing that I think about, is what happens to the quality of research as top folks who have an established record of producing new researchers are pulled from that role? \nAlso not sure about startups having anything to do with with making technology real.  Is Google still a startup?",
+    "upvote_score": 1,
+    "subreddit": "What Hinton\u2019s Google Move Says About the Future of Machine Learning",
+    "created_utc": 1363556065.0
+  },
+  {
+    "text": "I have a machine learning startup that is using deep learning neural networks, so I'm probably biased here.  I really think there is something that is worth the hype here, this is the first time we can solve significant problems without lots of feature engineering to make the neural network be able to solve the problem.  While I'm sure there are going to be tons of things that deep belief neural networks can not do well even with these new capabilities and breakthroughs, there is a crapload of data out there that is begging to be analysed.  Being able to get reasonable performance without a ton of feature engineering and years for a black arts team to build something that can get the data into a state where problems can be answered is SUPER exciting.  The Neural Networks we are using are more specialized and more like Yann Lecun's, and we aren't using dropout like Hinton but we already have something that gets very good accuracy in our problem domain.  There are some new techniques that are just coming out of Montreal, one in particular I'm very excited about called Maxout that looks like it will be another significant advance.  One of the problems networks like this usually have is that the activation functions saturate above a certain level and once a neuron is in the saturated state the gradient training process will not move it anymore.  Maxout is different in that it doesn't have this property, and it seems to maximize the benefit of the random selection process of dropout.<p>While I don't have the math credentials to match Hinton I think as more 'normal' folks like me get into the game there will also be some interesting things going on.  We are trying some interesting things that seem very promising, and I'm sure there are lots of other folks beginning to play with these things that will have some interesting ideas and approaches as well.<p>So I personally think this is super exciting, and while it might not be applicable for every problem Deep Learning will definitely have a big impact.",
+    "upvote_score": 1,
+    "subreddit": "Deep Learning - The Biggest Data Science Breakthrough of the Decade",
+    "created_utc": 1363313307.0
+  },
+  {
+    "text": "Check this out, if you're curious about this line of thought: <a href=\"http://yann.lecun.com/exdb/publis/pdf/farabet-fpl-09.pdf\" rel=\"nofollow\">http://yann.lecun.com/exdb/publis/pdf/farabet-fpl-09.pdf</a><p>The ImageNet winning model is a essentially glorified ConvNet :)",
+    "upvote_score": 1,
+    "subreddit": "Google acquires neural network startup that may help it hone speech recognition",
+    "created_utc": 1363198297.0
+  },
+  {
+    "text": "HN'ers may have a good laugh at these taken from Yan LeCun's page. LeCun made it a tradition to have Hinton jokes in the lines of Chuck Norris ones (or more appropriately Doug McCllroy ones).<p>A few will recall that neural networks all but died from the US after Minsky's damning book. Hinton gave backpropagation which is one of the foundational pillars of feed-forward neural net algorithms. With his new thrust on whats called \"deep belief networks\" he is challenging his own early seminal contribution in the field. Not often do you see researchers throw away such huge swathes of their own work and start again to solve the same problem. Unless you are Niklaus Wirth of course.<p>Some background is necessary to get the inside jokes, but I have tried to minimize the requirement.<p><pre><code>    Geoff Hinton doesn't need to make hidden units. They hide\n    by themselves when he approaches.\n\n    Geoff Hinton discovered how the brain really works.\n    Once a year for the last 25 years.\n\n    Markov random fields think Geoff Hinton is intractable.\n\n    Geoff Hinton can make you regret without bounds.\n\n    Geoff Hinton doesn't need support vectors. He can\n    support high-dimensional hyperplanes with his pinky.\n\n    All kernels that ever dared approaching Geoff Hinton woke up convolved.\n\n    The only kernel Geoff Hinton has ever used is a kernel of truth.\n\n    After an encounter with Geoff Hinton, support vectors become unhinged\n\n    Geoff Hinton's generalizations are boundless.\n\n    Geoff Hinton goes directly to third Bayes.\n\n</code></pre>\nLinks:\n<a href=\"http://yann.lecun.com/ex/fun/index.html\" rel=\"nofollow\">http://yann.lecun.com/ex/fun/index.html</a><p><a href=\"http://en.wikipedia.org/wiki/Backpropagation\" rel=\"nofollow\">http://en.wikipedia.org/wiki/Backpropagation</a><p><a href=\"http://en.wikipedia.org/wiki/Perceptrons_%28book%29\" rel=\"nofollow\">http://en.wikipedia.org/wiki/Perceptrons_%28book%29</a><p><a href=\"http://en.wikipedia.org/wiki/Niklaus_Wirth\" rel=\"nofollow\">http://en.wikipedia.org/wiki/Niklaus_Wirth</a><p>Re: Downvotes. I seem to have touched a nerve. Yes I agree humor is frowned upon here, and I largely agree with that, but when its not humor for humors own sake, I sometimes make an exception. Not everyone would know who Hinton is, but may gauge that he is someone important from these fun anecdotes. But of course you are free to like it or dislike it, no hard feelings either which way.",
+    "upvote_score": 1,
+    "subreddit": "Geoffrey Hinton has joined Google",
+    "created_utc": 1363140716.0
+  },
+  {
+    "text": "I personally like Yann LeCun and like this idea. However, the root problem in CS research community is not a bad reviewing/publishing system. From my point of view, it is the evaluation system of the so called \"professor\" and researcher. The performance of the research is evaluated by the publications (the number or the citation). So here is the consequence: only a part of good \"professor\"/researcher really care about his research, all others care about the publication instead of research. My personal experience, you can see everywhere the \"professor\" push his graduate students to publish the paper. They are engaging in making the relationships to make his paper easily be published and make a lot of citations without any meaning. The publication is just a medium to describe the research analysis, results, etc, the true contribution is the research itself. Another point I want to say to learn and teach the knowledge is a very important responsibility of a professor. However, many professors only want to get publications from his students. So my conclusion, if the evaluation does not change, people still will abuse the new good review/publish system to get more publications, instead of doing valuable research.<p>Another very funny thing is that until now, CS research community always publish paper with improved results, good performance. It is definitely not true and the experience from failure should be also a good material to share.",
+    "upvote_score": 1,
+    "subreddit": "A New Publishing Model in Computer Science ",
+    "created_utc": 1358855668.0
+  },
+  {
+    "text": "In my opinion, Yann LeCun is one of the top celebrities in ML/Neural Net research. His voice really has weight.",
+    "upvote_score": 1,
+    "subreddit": "ML researcher replies to request to review paper for closed journal",
+    "created_utc": 1358540455.0
+  },
+  {
+    "text": "I reached out to Yann LeCun and he emailed me a couple more recent links. I updated the deep learning section of the post to include them.  Feel free to check them out.",
+    "upvote_score": 1,
+    "subreddit": "List of data science and machine learning resources",
+    "created_utc": 1355769128.0
+  },
+  {
+    "text": "Are you talking about Hinton's \"A Fast Learning Algorithm for Deep Belief Nets\"? Before that was published, Hinton's lab and their spiritual allies were training large restricted boltzmann machines via truncated sampling for decades. And Yann LeCun's convolutional networks (the architecture used in Google's vision project) have also been trained via plain old stochastic gradient descent for decades.<p>As far as I can tell there hasn't been any single revolutionary breakthrough in this field...we just keep getting more computing power, discovering better tricks and heuristics, and trying to build larger and larger networks.",
+    "upvote_score": 1,
+    "subreddit": "Scientists See Promise in Deep-Learning Programs",
+    "created_utc": 1353784536.0
+  },
+  {
+    "text": "&gt; Synthetic training data is carefully crafted by humans.<p>Much, if not the majority of synthetic data is AI generated. Human experts then evaluate samples of the data, but nothing like the entire corpus which can be trillions of tokens of generated material.<p>See here where Qwen team discusses synthesizing trillions of tokens for their pre training dataset - <a href=\"https:&#x2F;&#x2F;arxiv.org&#x2F;html&#x2F;2505.09388v1\" rel=\"nofollow\">https:&#x2F;&#x2F;arxiv.org&#x2F;html&#x2F;2505.09388v1</a><p>&gt; The rare geniuses of human history use a different magnitude and configuration of the same kind of human intelligence<p>I agree. What I don\u2019t see any strong evidence for is that this intelligence is unique to humans. Nor do I see how it could ever be anything other than recombinations of existing data with random mutation. Where else would the building blocks for each invention come from, divine insight? We build on the shoulders of giants etc etc<p>Worth noting, as a sidebar, that we\u2019re having this discussion on a post mentioning a novel breakthrough made by AI over a topic that many brilliant human mathematicians including Erdos himself failed to do.<p>&gt; Regardless of whether something&#x27;s been done before people still come up with them on their own without directly copying or amalgamating several copies.<p>I\u2019m not even saying it in the \u201cthere\u2019s nothing new under the sun\u201d sense.<p>If you follow an average person\u2019s day from beginning to end. Let\u2019s say in Bangkok or NYC or Paris, at which part of the day are they not simply repeating a variation of something they\u2019ve done many times before, or seen others around them do before, or read about others doing before, or heard about others doing before, watched others do before on TV etc etc<p>What you have left, how is it distinguishable, without reasoning backwards from the desired conclusion of human exceptionalism, from turning up the temperature on an LLM query?<p>How many data points does a human parse when they attempt to stand up as a toddler? Sight, sound, sensation from every limb and body part, inner ear, internal thought processes at the time conscious and unconscious related to the moment and attempting to interpret it in relation to all that it\u2019s experienced to this point, including all prior attempts and whatever retained associated data, a hard to even comprehend stream of data, coming in continuously over however many minutes, hours, etc of attempts.<p>The stream of data the brain is processing from both external and internal sources from birth is incredibly rich, and if we attempted to represent the full depth of it it would far outweigh the size of any corpus models are being trained on now.<p>I think what may be genuinely missing from AI is the type of data that doesn\u2019t translate completely into text. The audio and images&#x2F;video we feed in are a totally incomplete slice of the POV of say even a single average human through their lifetime, and bereft of all the associated data a human has access to in the moment (sensory etc).<p>I think this tends more towards the world models that Yann Lecun et al are promoting as the key to more capable AI.",
+    "upvote_score": 1,
+    "subreddit": "An OpenAI model has disproved a central conjecture in discrete geometry",
+    "created_utc": 1779337338.0
+  },
+  {
+    "text": "The people working at the leading edge of this stuff seem to believe that there is a need for parallel models that solve different problems.<p>A crow exhibits some degree of intelligence in what is a very small brain compared to humans. There is overlap in the problem solving skills of the dumbest humans and the smartest crows.<p>So the question is: what is that? Yann LeCun seems to think it\u2019s what we now call world models. World models predict behaviour as opposed to predicting structured data (like language.)<p>If your model can predict how some world works (how you define world largely depends on the size of your training data), then in theory it is able to reason about cause and effect.<p>If you can combine cause and effect reasoning with language, you might get something truly intelligent.<p>That\u2019s where things seem to be going. Once we have a prototype of that system, there will be many questions about how much data you really need. We\u2019ve seen how even shrinking LLMs with 1-bit quantization can lead to models that exhibit a fairly strong understanding of language.<p>I don\u2019t think it\u2019s unreasonable to expect to see some very intelligent low (relatively) memory AI systems in the next couple years.",
+    "upvote_score": 1,
+    "subreddit": "A few words on DS4",
+    "created_utc": 1778810665.0
+  },
+  {
+    "text": "Advanced Machine Intelligence (AMI), a new Paris-based startup cofounded by Meta\u2019s former chief AI scientist Yann LeCun, announced Monday it has raised more than $1 billion to develop AI world models.<p>LeCun argues that most human reasoning is grounded in the physical world, not language, and that AI world models are necessary to develop true human-level intelligence. \u201cThe idea that you\u2019re going to extend the capabilities of LLMs [large language models] to the point that they\u2019re going to have human-level intelligence is complete nonsense,\u201d he said. [0]<p>[0] <a href=\"https:&#x2F;&#x2F;www.wired.com&#x2F;story&#x2F;yann-lecun-raises-dollar1-billion-to-build-ai-that-understands-the-physical-world&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.wired.com&#x2F;story&#x2F;yann-lecun-raises-dollar1-billio...</a>",
+    "upvote_score": 1,
+    "subreddit": "AlphaEvolve: Gemini-powered coding agent scaling impact across fields",
+    "created_utc": 1778178831.0
+  },
+  {
+    "text": "It is both a software and hardware problem. Software because you can train LLMs that get better at very large contexts. Hardware because no matter what you do in software, you still need faster and bigger chips.<p>Yann LeCunn has been very wrong in the past about LLMs.[0] The approach he wants to take is to train using sensor data in the physical world. I think it&#x27;s going to fail because there&#x27;s near infinite amount of physical data down to Schrodinger&#x27;s equation on how particles behave. There&#x27;s too much signal to noise. My guess is that they&#x27;ll need magnitudes more compute to even get something useful but they do not have more compute than OpenAI and Anthropic. In other words, I think LLMs will generate revenue as a stepping stone for OpenAI and Anthropic such that they will be the ones who will ultimately train the AI that LeCunn dreams of.<p>[0]<a href=\"https:&#x2F;&#x2F;old.reddit.com&#x2F;r&#x2F;LovingAI&#x2F;comments&#x2F;1qvgc98&#x2F;yann_lecun_says_basing_agentic_systems_on_the&#x2F;o3kgyw4&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;old.reddit.com&#x2F;r&#x2F;LovingAI&#x2F;comments&#x2F;1qvgc98&#x2F;yann_lecu...</a>",
+    "upvote_score": 1,
+    "subreddit": "The Road to a Billion-Token Context",
+    "created_utc": 1777894792.0
+  },
+  {
+    "text": "Amazing that they are trying to solve this with hardware rather than with a new software architecture but I suppose the current technology underlying LLM software must be far and away the best theoretically or most established, or the time taken to seek a new model isn&#x27;t worth it for the big companies.<p>I know Yann LeCun is trying to do a completely different architecture and I think that&#x27;s expected to take 2-3 years before showing commercial results, right? Is that why they&#x27;re finding it quicker to change the hardware?",
+    "upvote_score": 1,
+    "subreddit": "The Road to a Billion-Token Context",
+    "created_utc": 1777890863.0
+  },
+  {
+    "text": "Yann LeCun, a Turing Award recipient and former AI lead at Meta (often called an AI &quot;godfather&quot;) agrees.<p>LLMs are &quot;Language&quot; models --- too often erroneously accepted and used as &quot;Logic&quot; models. Lawyers are just waiting to explain  (and exploit) this error in judgment.<p><a href=\"https:&#x2F;&#x2F;pub.towardsai.net&#x2F;the-air-gapped-chronicles-the-court-asked-for-the-llms-reasoning-48471090eada\" rel=\"nofollow\">https:&#x2F;&#x2F;pub.towardsai.net&#x2F;the-air-gapped-chronicles-the-cour...</a><p><a href=\"https:&#x2F;&#x2F;www.technologyreview.com&#x2F;2026&#x2F;01&#x2F;22&#x2F;1131661&#x2F;yann-lecuns-new-venture-ami-labs&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.technologyreview.com&#x2F;2026&#x2F;01&#x2F;22&#x2F;1131661&#x2F;yann-lec...</a><p><a href=\"https:&#x2F;&#x2F;www.wired.com&#x2F;story&#x2F;yann-lecun-raises-dollar1-billion-to-build-ai-that-understands-the-physical-world&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.wired.com&#x2F;story&#x2F;yann-lecun-raises-dollar1-billio...</a>",
+    "upvote_score": 1,
+    "subreddit": "Richard Sutton \u2013 Father of RL thinks LLMs are a dead end [video]",
+    "created_utc": 1777809556.0
+  },
+  {
+    "text": "Prior Labs | Berlin &#x2F; Freiburg &#x2F; NYC | ONSITE | Full-time | Multiple Roles<p>Tables power every financial model, clinical trial, and scientific experiment, but deep learning has mostly ignored them. No natural sequence, no spatial structure, no shared vocabulary across datasets. LLM architectures don&#x27;t transfer. We built TabPFN, the first foundation model that actually understands tabular data (published in Nature, 3M+ downloads, new SOTA for tabular ML). The hardest problems are still open.<p>The model is half the product. The other half - training infrastructure, real-time serving, developer platform, reliability - is what turns a research breakthrough into something enterprises trust in production. We&#x27;re hiring across both.<p>ML Engineer, Cloud Platform \u2014 Design and scale the core infrastructure for serving and finetuning foundation models in production. Early enough that you&#x27;re making the architecture decisions, not inheriting them.<p>ML Engineer, Training Infrastructure \u2014 Own GPU infrastructure, distributed training performance, and the developer productivity layer (CI, experiment tracking, model registry) that keeps research moving fast.<p>Full Stack Engineer, ML Platform \u2014 Build the product that puts tabular foundation models in users&#x27; hands, from data upload through inference and results. You&#x27;ll work across frontend, backend, and directly with the research team to turn new model capabilities into production features.<p>Research Engineer, Foundation Model \u2014 Design experiments, run ablations, build training infrastructure, contribute to papers. Research engineers here aren&#x27;t supporting scientists \u2014 they are the science team.<p>Also hiring: Research Scientist, Applied Scientist, Forward Deployed ML Engineer, Developer Relations Engineer, AE, BDR.<p>20-person team selected from thousands applicants. Backgrounds from Jane Street, Google, CERN, G-Research. Led by Frank Hutter, advised by Yann LeCun and Bernhard Sch\u00f6lkopf. \u20ac9M pre-seed from Balderton, with backing from leaders at Hugging Face, DeepMind, and Black Forest Labs. Comp competitive with top AI labs, meaningful equity.<p>All roles: <a href=\"https:&#x2F;&#x2F;jobs.priorlabs.ai\" rel=\"nofollow\">https:&#x2F;&#x2F;jobs.priorlabs.ai</a><p>Prior Labs | Full Stack Engineer, ML Platform Hiring: Berlin | Salary: Competitive with top AI labs + meaningful equity | Relocation support | Full Time<p>Building the product that puts tabular foundation models into users&#x27; hands. React, FastAPI, Postgres. You&#x27;ll work across frontend, backend, and directly with researchers shipping new model capabilities to production. 3+ years full stack, strong TypeScript and Python, experience with data-intensive applications. <a href=\"https:&#x2F;&#x2F;jobs.priorlabs.ai\" rel=\"nofollow\">https:&#x2F;&#x2F;jobs.priorlabs.ai</a>",
+    "upvote_score": 1,
+    "subreddit": "Ask HN: Who is hiring? (May 2026)",
+    "created_utc": 1777705335.0
+  },
+  {
+    "text": "My second sentence references all these papers:<p>&quot;COCONUT, PCCoT, PLaT and co are directly linked to &#x27;thinking in latent space&#x27;. yann lecun is working on this too, we have JEPA now.&quot;",
+    "upvote_score": 1,
+    "subreddit": "Microsoft and OpenAI end their exclusive and revenue-sharing deal",
+    "created_utc": 1777318451.0
+  },
+  {
+    "text": "But a LLM shows similiar effects.<p>COCONUT, PCCoT, PLaT and co are directly linked to &#x27;thinking in latent space&#x27;. yann lecun is working on this too, we have JEPA now.<p>Also how do you describe or explain how an LLM is generating the next token when it should add a feature to an existing code base? In my opinion it has structures which allows it to create a temp model of that code.<p>For sure a LLM lack the emotional component but what we humans also do, which indicates to me, that we are a lot closer to LLMs that we want to be, if you have a weird body feeling (stress, hot flashes, anger, etc.) your &#x27;text area&#x2F;llm&#x2F;speech area&#x27; also tries to make sense of it. Its not always very good in doing so. That emotional body feeling is not that aligned with it and it takes time to either understand or ignore these types of inputs to the text area&#x2F;llm&#x2F;speech part of our brain.<p>I&#x27;m open for looking back in 5 years and saying &#x27;man that was a wild ride but no AGI&#x27; but at the current quality of LLMs and all the other architectures and type of models and money etc. being thrown at AGI, for now i don&#x27;t see a ceiling at all. I only see crazy unseen progress.",
+    "upvote_score": 1,
+    "subreddit": "Microsoft and OpenAI end their exclusive and revenue-sharing deal",
+    "created_utc": 1777311999.0
+  },
+  {
+    "text": "You might want to check out Yann LeCun\u2019s arguments\u2014they\u2019re pretty interesting.\nTL;DR: he sees LLMs as a dead end and backs that up with concrete examples.<p><a href=\"https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=vJKC31YpA8c\" rel=\"nofollow\">https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=vJKC31YpA8c</a>",
+    "upvote_score": 1,
+    "subreddit": "Can LLMs Scale to AGI?",
+    "created_utc": 1777211612.0
+  },
+  {
+    "text": "He&#x27;s probably right. It doesn&#x27;t mean that Anthropic and OpenAI and other LLM labs are doing the wrong thing.<p>LLMs are still improving, seemingly exponentially in task capabilities. OpenAI and Anthropic can generate a huge amounts of revenue, use that cash to buy more compute, and train an AI that does experiments and learns from the real world. When LLMs stop improving, I think we&#x27;ll move on to something else.<p>Right now, Sutton and Yann LeCun are both anti-LLMs. They want to skip straight to &quot;world AIs&quot; which are likely not compute feasible right now given that the world contains a infinitely more data than digital data.<p>In other words, I think the AI that Sutton and LeCun want to create will be created by current LLM labs.",
+    "upvote_score": 1,
+    "subreddit": "Richard Sutton \u2013 Father of RL thinks LLMs are a dead end [video]",
+    "created_utc": 1777102602.0
+  },
+  {
+    "text": "We&#x27;re hosting a boxing-style debate in San Francisco on May 5th between \u0141ukasz Kaiser, co-author of &quot;Attention Is All You Need&quot;, and researchers building post-transformer models.<p>I&#x27;m the CEO of Pathway and co-author of the Dragon Hatchling (BDH), our post-transformer architecture. We&#x27;re organizing this to bring key researchers on both sides to debate each other without any BS. We invited \u0141ukasz specifically because he can push back on the post-transformer thesis harder than almost anyone.<p>Confirmed so far:<p>- \u0141ukasz Kaiser, co-created Transformer, ChatGPT, o1, o3, TensorFlow\n- Mathias Lechner, Co-founder&#x2F;CTO of Liquid AI, co-created liquid neural networks (MIT CSAIL)\n- Adrian Kosowski, CSO of Pathway, created BDH (ex Inria, \u00c9cole Polytechnique)<p>Moderated by me, Zuzanna Stamirowska, and Dex Horthy.<p>Tuesday, May 5, 5 to 8 PM PDT. San Francisco.<p>Goal: Debate upfront without panel pleasantries. Answer core questions like: what the Transformer got right, if and how it&#x27;s hitting limits on long-horizon reasoning and memory, and whether the alternatives like liquid networks, world models, and BDH can solve these limitations to define the next frontier.<p>Additional context: WSJ predicted AI will outgrow LLMs in 2026, while mentioning the post-transformer research by Pathway and the world models from Yann LeCun and Fei-Fei Li as defining shifts for the year. This debate builds on it along with BDH&#x27;s recent result on hard constrained problems (97.4% accuracy on Sudoku for a language model)",
+    "upvote_score": 1,
+    "subreddit": "[dead]",
+    "created_utc": 1776949809.0
+  },
+  {
+    "text": "Lying to hype your product is not a \u201cmeta game\u201d. It\u2019s a short term strategy where you trade your future relevance and credibility for a swimming pool full of cash.<p>Yann LeCun is a Turing award winning research scientist who will be remembered as a <i>scientist</i> and a <i>visionary</i>.<p>Amodei\u2019s name will go the way of WeWork\u2019s Adam Neumann - it will be mostly forgotten, and only remembered on occasion as a massive and embarrassing fraud.",
+    "upvote_score": 1,
+    "subreddit": "Yann LeCun says Dario Amodei \"knows nothing about AI effects on jobs\"",
+    "created_utc": 1776699251.0
+  },
+  {
+    "text": "It&#x27;s increasingly looking naive to assume scaling LLMs is all you need to get to full white-collar worker replacement. The attention mechanism &#x2F; hopfield network is fundamentally modeling only a small subset of the full human brain, and all the increasing sustained hype around bolted-on solutions for &quot;agentic memory&quot; is, in my opinion, glaring evidence that these SOTA transformers alone aren&#x27;t sufficient even when you just limit the space to text. Maybe I&#x27;m just parroting Yann LeCun.",
+    "upvote_score": 1,
+    "subreddit": "Anonymous request-token comparisons from Opus 4.6 and Opus 4.7",
+    "created_utc": 1776534890.0
+  },
+  {
+    "text": "I think robotics will be the next surge for sure. But I don&#x27;t think it&#x27;s really tied up with the LLM stuff either and it could be decades away.<p>In the end, it&#x27;ll probably require something like model-based RL like Yann LeCun talks about and that&#x27;s totally different to the LLMs.",
+    "upvote_score": 1,
+    "subreddit": "AI could be the end of the digital wave, not the next big thing",
+    "created_utc": 1776086334.0
+  },
+  {
+    "text": "If you are trying to come up with anti-media conspiracies there are always plenty of ways to do it against any media company.<p>The idea that NY Times is particularly anti-Meta seems a stretch. They - like most traditional media companies - are anti-tech in general. The fact they also collect data doesn&#x27;t make their reporting untrue.<p>Personally I think a much more interesting rumor to make up would be that Yann Lecun (who famously had his reporting lines rearranged to go through Alexander Wang after Scale.ai acquihire) works at New York University.<p>New York University is in the same place as the New York Times.<p>There&#x27;s a conspiracy for you. I made it up, but I mean it could be true I guess?<p>(Of course Lecun also publicly congratulated Wang on the launch of the model. But maybe that&#x27;s a ruse to hide everything.. blah blah)",
+    "upvote_score": 1,
+    "subreddit": "Muse Spark: Scaling towards personal superintelligence",
+    "created_utc": 1775735292.0
+  },
+  {
+    "text": "Yann Lecunn was vocal about his stance against LLMs very early on and claimed they were a dead end. Well he&#x27;s been proven fucking wrong. Completely.<p>George Hinton was his mentor and George is the main god father of AI while Yann is more of a malfunctioning student still holding onto the stochastic parrot monicker. Here&#x27;s George saying what you need to know:<p><a href=\"https:&#x2F;&#x2F;www.reddit.com&#x2F;r&#x2F;agi&#x2F;comments&#x2F;1qwoee7&#x2F;godfather_of_ai_geoffrey_hinton_says_people_who&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.reddit.com&#x2F;r&#x2F;agi&#x2F;comments&#x2F;1qwoee7&#x2F;godfather_of_a...</a>",
+    "upvote_score": 1,
+    "subreddit": "I used AI. It worked. I hated it",
+    "created_utc": 1775408752.0
+  },
+  {
+    "text": "It\u2019s a self supervised learning architecture, and it\u2019s pretty much universal. The loss function runs on embeddings, and some other smart architectural choices allover. Worth diving into for a few hours, Yann LeCun gives some interesting talks about it",
+    "upvote_score": 1,
+    "subreddit": "Training mRNA Language Models Across 25 Species for $165",
+    "created_utc": 1775320936.0
+  },
+  {
+    "text": "yann lecun has been saying this for years. but its not a language really its an abstract geometric representation. so similar semantic meanings of sentences in different languages land in the same place in different models, just rotated.",
+    "upvote_score": 1,
+    "subreddit": "LLM Neuroanatomy II: Modern LLM Hacking and Hints of a Universal Language?",
+    "created_utc": 1774635453.0
+  }
+]

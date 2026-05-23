@@ -1,0 +1,1332 @@
+{
+  "startup advice": {
+    "reputation": 10.0,
+    "trust": 70.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "clean energy innovation": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "clean energy advocacy": {
+    "reputation": 15.0,
+    "trust": 75.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "employee equity vesting": {
+    "reputation": 10.0,
+    "trust": 70.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "employee equity thoughts": {
+    "reputation": 10.0,
+    "trust": 70.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "stock options reform": {
+    "reputation": 10.0,
+    "trust": 70.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "options validity period": {
+    "reputation": 10.0,
+    "trust": 70.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "yc president ama": {
+    "reputation": 5.0,
+    "trust": 60.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "startup education": {
+    "reputation": 10.0,
+    "trust": 70.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "bay area gentrification": {
+    "reputation": -30.0,
+    "trust": 40.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "startup class usage": {
+    "reputation": 5.0,
+    "trust": 60.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "startup video series": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "disintermediation risks": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "career choices": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "startup class reference": {
+    "reputation": 20.0,
+    "trust": 60.0,
+    "influence": 60.0,
+    "comment_count": 2,
+    "confidence": "low"
+  },
+  "internet discourse quality": {
+    "reputation": 15.0,
+    "trust": 75.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "remote work policies": {
+    "reputation": 5.0,
+    "trust": 60.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "reddit controversy anger": {
+    "reputation": -15.0,
+    "trust": 40.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "potential legal liability": {
+    "reputation": -25.0,
+    "trust": 30.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "startup management scrutiny": {
+    "reputation": -20.0,
+    "trust": 35.0,
+    "influence": 65.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "monetization strategy": {
+    "reputation": 5.0,
+    "trust": 10.0,
+    "influence": 15.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "name-dropping critique": {
+    "reputation": -15.0,
+    "trust": 5.0,
+    "influence": 10.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "reddit leadership role": {
+    "reputation": 0.0,
+    "trust": 30.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "reddit extraction plan": {
+    "reputation": 20.0,
+    "trust": 40.0,
+    "influence": 60.0,
+    "comment_count": 2,
+    "confidence": "low"
+  },
+  "victoria dismissal crisis": {
+    "reputation": 0.0,
+    "trust": 20.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "crisis response": {
+    "reputation": 0.0,
+    "trust": 20.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ellen pao support": {
+    "reputation": 10.0,
+    "trust": 25.0,
+    "influence": 35.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ceo selection process": {
+    "reputation": 5.0,
+    "trust": 30.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "reddit controversy discussion": {
+    "reputation": 0.0,
+    "trust": 20.0,
+    "influence": 25.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ellen pao announcement": {
+    "reputation": 10.0,
+    "trust": 30.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "reddit community behavior": {
+    "reputation": 0.0,
+    "trust": 15.0,
+    "influence": 20.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "leadership competence criticism": {
+    "reputation": -40.0,
+    "trust": 10.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "corporate spin criticism": {
+    "reputation": -35.0,
+    "trust": 15.0,
+    "influence": 25.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "tech bubble wager": {
+    "reputation": 0.0,
+    "trust": 30.0,
+    "influence": 35.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "bubble bet skepticism": {
+    "reputation": -10.0,
+    "trust": 25.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "board decision questioning": {
+    "reputation": -20.0,
+    "trust": 20.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "literary discussion": {
+    "reputation": 0.0,
+    "trust": 20.0,
+    "influence": 15.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "blog following": {
+    "reputation": 15.0,
+    "trust": 30.0,
+    "influence": 25.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "platform business model": {
+    "reputation": 0.0,
+    "trust": 20.0,
+    "influence": 15.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "startup ecosystem advice": {
+    "reputation": 70.0,
+    "trust": 75.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "social media presence": {
+    "reputation": 60.0,
+    "trust": 70.0,
+    "influence": 65.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "educational content collection": {
+    "reputation": 50.0,
+    "trust": 60.0,
+    "influence": 55.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "reddit investment criticism": {
+    "reputation": -70.0,
+    "trust": 20.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "reddit culture concerns": {
+    "reputation": -40.0,
+    "trust": 30.0,
+    "influence": 55.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "startup education reference": {
+    "reputation": 40.0,
+    "trust": 65.0,
+    "influence": 60.0,
+    "comment_count": 4,
+    "confidence": "low"
+  },
+  "yc investment interaction": {
+    "reputation": 30.0,
+    "trust": 70.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "business philosophy": {
+    "reputation": 20.0,
+    "trust": 60.0,
+    "influence": 45.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "educational content praise": {
+    "reputation": 55.0,
+    "trust": 72.5,
+    "influence": 67.5,
+    "comment_count": 2,
+    "confidence": "low"
+  },
+  "media coverage": {
+    "reputation": 10.0,
+    "trust": 50.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "startup failure example": {
+    "reputation": -10.0,
+    "trust": 45.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "yc validation reference": {
+    "reputation": 40.0,
+    "trust": 65.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "tech industry criticism": {
+    "reputation": -80.0,
+    "trust": 15.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "workplace criticism": {
+    "reputation": -30.0,
+    "trust": 35.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "market skepticism": {
+    "reputation": -50.0,
+    "trust": 25.0,
+    "influence": 65.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "unrelated discussion": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 20.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "yc culture criticism": {
+    "reputation": -20.0,
+    "trust": 10.0,
+    "influence": 15.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "startup hiring philosophy": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 20.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "media criticism": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 10.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "startup funding advice": {
+    "reputation": 15.0,
+    "trust": 70.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "startup best practices": {
+    "reputation": 10.0,
+    "trust": 65.0,
+    "influence": 25.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "founder independence spectrum": {
+    "reputation": 5.0,
+    "trust": 60.0,
+    "influence": 20.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "power dynamics skepticism": {
+    "reputation": -10.0,
+    "trust": 30.0,
+    "influence": 25.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "content clarity": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 5.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "humorous content creation": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 5.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "inspirational content": {
+    "reputation": 20.0,
+    "trust": 80.0,
+    "influence": 35.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "career advice seeking": {
+    "reputation": 5.0,
+    "trust": 60.0,
+    "influence": 10.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "remote work policy": {
+    "reputation": -5.0,
+    "trust": 55.0,
+    "influence": 15.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ageism and ai concerns": {
+    "reputation": -15.0,
+    "trust": 25.0,
+    "influence": 20.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ageism accusations": {
+    "reputation": -25.0,
+    "trust": 20.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "educational guidance": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 5.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "equity compensation": {
+    "reputation": 10.0,
+    "trust": 70.0,
+    "influence": 25.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "academic metrics": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 5.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "energy and sustainability": {
+    "reputation": 10.0,
+    "trust": 65.0,
+    "influence": 20.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "discourse quality": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 5.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "job posting": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 5.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "blog content quality": {
+    "reputation": 20.0,
+    "trust": 65.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "yc status influence": {
+    "reputation": -30.0,
+    "trust": 30.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "personal qualities": {
+    "reputation": 70.0,
+    "trust": 80.0,
+    "influence": 85.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "advice philosophy": {
+    "reputation": 45.0,
+    "trust": 75.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "experience and expertise": {
+    "reputation": 85.0,
+    "trust": 90.0,
+    "influence": 85.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "blogging platform": {
+    "reputation": 15.0,
+    "trust": 60.0,
+    "influence": 25.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "startup culture recognition": {
+    "reputation": 50.0,
+    "trust": 70.0,
+    "influence": 65.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "yc leadership": {
+    "reputation": 90.0,
+    "trust": 95.0,
+    "influence": 90.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "yc funding decisions": {
+    "reputation": 35.0,
+    "trust": 85.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "content compilation": {
+    "reputation": 40.0,
+    "trust": 70.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "hn moderation guidelines": {
+    "reputation": 25.0,
+    "trust": 70.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai regulation stance": {
+    "reputation": -20.0,
+    "trust": 40.0,
+    "influence": 55.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai safety concerns": {
+    "reputation": -15.0,
+    "trust": 42.5,
+    "influence": 80.0,
+    "comment_count": 2,
+    "confidence": "low"
+  },
+  "business structure advice": {
+    "reputation": 35.0,
+    "trust": 75.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "yc application guidance": {
+    "reputation": 40.0,
+    "trust": 80.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "remote work opposition": {
+    "reputation": -27.5,
+    "trust": 45.0,
+    "influence": 60.0,
+    "comment_count": 2,
+    "confidence": "low"
+  },
+  "startup advice reference": {
+    "reputation": 50.0,
+    "trust": 75.0,
+    "influence": 65.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "research inspiration": {
+    "reputation": 25.0,
+    "trust": 65.0,
+    "influence": 45.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "hn guidelines discussion": {
+    "reputation": 15.0,
+    "trust": 70.0,
+    "influence": 55.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "tech community spokesperson": {
+    "reputation": 60.0,
+    "trust": 80.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "homophobic language criticism": {
+    "reputation": -40.0,
+    "trust": 25.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "communication discussion": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 20.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "motivations speculation": {
+    "reputation": -20.0,
+    "trust": 40.0,
+    "influence": 45.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "bubble talk response": {
+    "reputation": -10.0,
+    "trust": 50.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "hn community bias": {
+    "reputation": -15.0,
+    "trust": 45.0,
+    "influence": 35.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "investment regulation": {
+    "reputation": 15.0,
+    "trust": 70.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "betting terms clarification": {
+    "reputation": 0.0,
+    "trust": 60.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "bubble bet dismissal": {
+    "reputation": -25.0,
+    "trust": 35.0,
+    "influence": 45.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "content submission": {
+    "reputation": 0.0,
+    "trust": 60.0,
+    "influence": 20.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "self-promotion practice": {
+    "reputation": 0.0,
+    "trust": 60.0,
+    "influence": 25.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "pompous behavior criticism": {
+    "reputation": -20.0,
+    "trust": 45.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "context reference": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 15.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "betting criticism": {
+    "reputation": -35.0,
+    "trust": 30.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "link reference": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 15.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "content monetization ethics": {
+    "reputation": -10.0,
+    "trust": 55.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "technology predictions": {
+    "reputation": 5.0,
+    "trust": 60.0,
+    "influence": 25.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "hubris mockery": {
+    "reputation": -30.0,
+    "trust": 40.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "capitalism critique": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 20.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "twitter context": {
+    "reputation": 0.0,
+    "trust": 55.0,
+    "influence": 25.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "demo day analysis": {
+    "reputation": 10.0,
+    "trust": 65.0,
+    "influence": 35.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "employee equity options": {
+    "reputation": 5.0,
+    "trust": 70.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "employee equity advice": {
+    "reputation": 10.0,
+    "trust": 75.0,
+    "influence": 65.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "implementation of suggestions": {
+    "reputation": 15.0,
+    "trust": 70.0,
+    "influence": 55.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "yc applications and startup education": {
+    "reputation": 20.0,
+    "trust": 80.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "private equity and venture capital": {
+    "reputation": 10.0,
+    "trust": 65.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "venture capital returns model": {
+    "reputation": 5.0,
+    "trust": 70.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "product growth advice": {
+    "reputation": 15.0,
+    "trust": 75.0,
+    "influence": 65.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "silicon valley compensation criticism": {
+    "reputation": -20.0,
+    "trust": 40.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai positions and bias concerns": {
+    "reputation": 5.0,
+    "trust": 65.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "startup advice for graduates": {
+    "reputation": 25.0,
+    "trust": 80.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "career guidance request": {
+    "reputation": 20.0,
+    "trust": 75.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "google stock options experience": {
+    "reputation": 5.0,
+    "trust": 60.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "diversity statistics criticism": {
+    "reputation": -30.0,
+    "trust": 30.0,
+    "influence": 65.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "startup advice context defense": {
+    "reputation": 15.0,
+    "trust": 70.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "personal character defense": {
+    "reputation": 40.0,
+    "trust": 85.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "career advice and character defense": {
+    "reputation": 35.0,
+    "trust": 85.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "podcast discovery problem": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "startup advice counterexample": {
+    "reputation": -10.0,
+    "trust": 55.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "educational content recommendations": {
+    "reputation": 10.0,
+    "trust": 65.0,
+    "influence": 55.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "startup service optimization": {
+    "reputation": 10.0,
+    "trust": 70.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "twitter response discussion": {
+    "reputation": 25.0,
+    "trust": 70.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "relationship with peter thiel": {
+    "reputation": 15.0,
+    "trust": 60.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "educational content sharing": {
+    "reputation": 5.0,
+    "trust": 62.5,
+    "influence": 30.0,
+    "comment_count": 2,
+    "confidence": "low"
+  },
+  "yc founder selection philosophy": {
+    "reputation": 35.0,
+    "trust": 80.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "educational resource reference": {
+    "reputation": 15.0,
+    "trust": 75.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai regulation criticism": {
+    "reputation": -30.0,
+    "trust": 25.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai regulation skepticism": {
+    "reputation": -20.0,
+    "trust": 35.0,
+    "influence": 55.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai risk timing debate": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai safety research funding": {
+    "reputation": 25.0,
+    "trust": 75.0,
+    "influence": 65.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai policy discussion": {
+    "reputation": 10.0,
+    "trust": 55.0,
+    "influence": 35.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "blog influence assessment": {
+    "reputation": -15.0,
+    "trust": 40.0,
+    "influence": 45.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "startup compensation": {
+    "reputation": 5.0,
+    "trust": 55.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "educational collaboration": {
+    "reputation": 20.0,
+    "trust": 75.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "educational platform promotion": {
+    "reputation": 15.0,
+    "trust": 70.0,
+    "influence": 45.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "programming accessibility debate": {
+    "reputation": 5.0,
+    "trust": 60.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "startup advice application": {
+    "reputation": 20.0,
+    "trust": 75.0,
+    "influence": 55.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "programming accessibility": {
+    "reputation": 10.0,
+    "trust": 65.0,
+    "influence": 45.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai hype criticism": {
+    "reputation": -25.0,
+    "trust": 30.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai expertise questioning": {
+    "reputation": -35.0,
+    "trust": 25.0,
+    "influence": 55.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai essay confusion": {
+    "reputation": -10.0,
+    "trust": 45.0,
+    "influence": 35.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "educational content quality": {
+    "reputation": 75.0,
+    "trust": 80.0,
+    "influence": 85.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "blockchain expertise": {
+    "reputation": 60.0,
+    "trust": 70.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "bitcoin commentary": {
+    "reputation": 40.0,
+    "trust": 50.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "general mention": {
+    "reputation": 20.0,
+    "trust": 30.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "international presence": {
+    "reputation": 50.0,
+    "trust": 60.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "factual inquiry": {
+    "reputation": 30.0,
+    "trust": 40.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "background question": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "societal impact leadership": {
+    "reputation": 70.0,
+    "trust": 75.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "economic analysis criticism": {
+    "reputation": -40.0,
+    "trust": 20.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "economic policy criticism": {
+    "reputation": -70.0,
+    "trust": 20.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "business strategy understanding": {
+    "reputation": 40.0,
+    "trust": 60.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "political perspective criticism": {
+    "reputation": -30.0,
+    "trust": 40.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "writing style criticism": {
+    "reputation": -80.0,
+    "trust": 25.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "economic commentary defense": {
+    "reputation": 20.0,
+    "trust": 50.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "marketing observation": {
+    "reputation": 10.0,
+    "trust": 60.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "promotional mention": {
+    "reputation": 0.0,
+    "trust": 30.0,
+    "influence": 20.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "data opportunity insight": {
+    "reputation": 40.0,
+    "trust": 70.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "investment activities": {
+    "reputation": 20.0,
+    "trust": 60.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "elite education networks": {
+    "reputation": 70.0,
+    "trust": 75.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "fundraising advice": {
+    "reputation": 75.0,
+    "trust": 80.0,
+    "influence": 85.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "general ethics discussion": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 0.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "regulatory capture criticism": {
+    "reputation": -40.0,
+    "trust": 25.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "content reference": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 20.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "employee equity advocacy": {
+    "reputation": 60.0,
+    "trust": 75.0,
+    "influence": 70.0,
+    "comment_count": 2,
+    "confidence": "low"
+  },
+  "startup education resource": {
+    "reputation": 50.0,
+    "trust": 70.0,
+    "influence": 65.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "startup course recommendation": {
+    "reputation": 65.0,
+    "trust": 80.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "course material reference": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "startup culture critique": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 10.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "yc recognition mention": {
+    "reputation": 30.0,
+    "trust": 60.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "recognition legitimacy": {
+    "reputation": 40.0,
+    "trust": 65.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "achievement congratulations": {
+    "reputation": 50.0,
+    "trust": 70.0,
+    "influence": 20.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "founder equity defense": {
+    "reputation": -20.0,
+    "trust": 40.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "founder equity criticism": {
+    "reputation": -80.0,
+    "trust": 15.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "inappropriate social media": {
+    "reputation": -70.0,
+    "trust": 20.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "company structure advice": {
+    "reputation": 40.0,
+    "trust": 65.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  }
+}

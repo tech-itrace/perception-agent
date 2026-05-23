@@ -1,0 +1,602 @@
+[
+  {
+    "text": "Jason Weston (Facebook) etc&#x27;s work on Memory Nets[1]<p>Anything to do with transfer learning (the 2013 <i>Zero-Shot Learning Through Cross-Modal Transfer</i>[2] paper is a good place to start)<p>The increasing amount of demos around using NNs to <i>generate</i> &quot;things&quot; that look kinda-almost &quot;intelligent&quot;. I can&#x27;t point at a paper, but Andrej Karpathy demo of generating Shakespere-like writing, &quot;Wikipedia&quot; pages and &quot;C&quot; code in <i>The Unreasonable Effectiveness of Recurrent Neural Networks</i>[3] is the kind of thing I&#x27;m talking about.<p>The beginnings of work around goal-seeking. The (now Google) DeepMind Atari demo[4] and Marl&#x2F;O[5]<p>Finally, the work being done on making this stuff usable by programmers (Torch etc).<p>[1] <a href=\"http:&#x2F;&#x2F;arxiv.org&#x2F;abs&#x2F;1410.3916\" rel=\"nofollow\">http:&#x2F;&#x2F;arxiv.org&#x2F;abs&#x2F;1410.3916</a><p>[2] <a href=\"http:&#x2F;&#x2F;arxiv.org&#x2F;pdf&#x2F;1301.3666.pdf\" rel=\"nofollow\">http:&#x2F;&#x2F;arxiv.org&#x2F;pdf&#x2F;1301.3666.pdf</a><p>[3] <a href=\"http:&#x2F;&#x2F;karpathy.github.io&#x2F;2015&#x2F;05&#x2F;21&#x2F;rnn-effectiveness&#x2F;\" rel=\"nofollow\">http:&#x2F;&#x2F;karpathy.github.io&#x2F;2015&#x2F;05&#x2F;21&#x2F;rnn-effectiveness&#x2F;</a><p>[4] <a href=\"https:&#x2F;&#x2F;www.cs.toronto.edu&#x2F;~vmnih&#x2F;docs&#x2F;dqn.pdf\" rel=\"nofollow\">https:&#x2F;&#x2F;www.cs.toronto.edu&#x2F;~vmnih&#x2F;docs&#x2F;dqn.pdf</a><p>[5] <a href=\"https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=qv6UVOQ0F44\" rel=\"nofollow\">https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=qv6UVOQ0F44</a>",
+    "upvote_score": 1,
+    "subreddit": "FANN.js \u2013 Fast Artificial Neural Network Compiled with Emscripten",
+    "created_utc": 1438085335.0
+  },
+  {
+    "text": "That&#x27;s an incredibly good visualization! Both beautiful and clear. Next time I&#x27;m explaining machine learning to somebody who&#x27;s smart but not a computer scientist or statistician, this is where I&#x27;ll start.<p>Do you think a future tutorial could demystify deep learning and neural networks? Many people are confused by the backpropgation algorithm, but the way it works is simple and intuitive if you can get beyond the mathematical notation. The way that errors propagate backwards through the neural network is not all that dissimilar from the data flow in your &quot;Growing a tree&quot; section.<p>Andrej Karpathy has a great library that trains neural networks directly in the browser:\n  cs.stanford.edu&#x2F;people&#x2F;karpathy&#x2F;convnetjs&#x2F;",
+    "upvote_score": 1,
+    "subreddit": "Show HN: Intro to Machine Learning in Interactive D3.js Visualizations",
+    "created_utc": 1438012632.0
+  },
+  {
+    "text": "Keras <a href=\"http:&#x2F;&#x2F;keras.io&#x2F;\" rel=\"nofollow\">http:&#x2F;&#x2F;keras.io&#x2F;</a> is a neural networks library for Python that is rather easy to get started with compared to the alternatives.<p>I also recommend the tutorials on <a href=\"http:&#x2F;&#x2F;deeplearning.net&#x2F;tutorial&#x2F;\" rel=\"nofollow\">http:&#x2F;&#x2F;deeplearning.net&#x2F;tutorial&#x2F;</a> (Python &#x2F; Theano)<p>And Andrej Karpathy&#x27;s blog is also a great resource for explanations of deep learning concepts in simple terms: <a href=\"https:&#x2F;&#x2F;karpathy.github.io&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;karpathy.github.io&#x2F;</a>",
+    "upvote_score": 1,
+    "subreddit": "Generating Magic cards using deep, recursive neural networks",
+    "created_utc": 1433967145.0
+  },
+  {
+    "text": "Andrej Karpathy&#x27;s blog is excellent as a first introduction. Start with <a href=\"http:&#x2F;&#x2F;karpathy.github.io&#x2F;neuralnets&#x2F;\" rel=\"nofollow\">http:&#x2F;&#x2F;karpathy.github.io&#x2F;neuralnets&#x2F;</a><p>He also has a fantastic article specifically about recurrent neural networks here: <a href=\"http:&#x2F;&#x2F;karpathy.github.io&#x2F;2015&#x2F;05&#x2F;21&#x2F;rnn-effectiveness&#x2F;\" rel=\"nofollow\">http:&#x2F;&#x2F;karpathy.github.io&#x2F;2015&#x2F;05&#x2F;21&#x2F;rnn-effectiveness&#x2F;</a>",
+    "upvote_score": 1,
+    "subreddit": "Generating Magic cards using deep, recursive neural networks",
+    "created_utc": 1433964904.0
+  },
+  {
+    "text": "If you haven&#x27;t seen it Andrej Karpathy&#x27;s article on neural nets was posted on HN recently: <a href=\"http:&#x2F;&#x2F;karpathy.github.io&#x2F;2015&#x2F;05&#x2F;21&#x2F;rnn-effectiveness&#x2F;\" rel=\"nofollow\">http:&#x2F;&#x2F;karpathy.github.io&#x2F;2015&#x2F;05&#x2F;21&#x2F;rnn-effectiveness&#x2F;</a>",
+    "upvote_score": 1,
+    "subreddit": "Show HN: Critters with neural net brains coevolve to survive killer planks in JS",
+    "created_utc": 1433864274.0
+  },
+  {
+    "text": "Nice. Andrej Karpathy deserves some kind of award for <i>demystifying</i> deep learning and making the subject so accessible to a wider audience. If you&#x27;re a developer who knows little about the subject and want to learn more, a great starting point is the home page for his ConvNetJS project.[1]<p>--<p>[1] <a href=\"http:&#x2F;&#x2F;cs.stanford.edu&#x2F;people&#x2F;karpathy&#x2F;convnetjs&#x2F;\" rel=\"nofollow\">http:&#x2F;&#x2F;cs.stanford.edu&#x2F;people&#x2F;karpathy&#x2F;convnetjs&#x2F;</a>",
+    "upvote_score": 1,
+    "subreddit": "The Unreasonable Effectiveness of Recurrent Neural Networks",
+    "created_utc": 1432233997.0
+  },
+  {
+    "text": "The best reasons for doing stuff with neural networks in JavaScript is that:<p>a) Lots of people are being introduced to programming via something related to the web; if neural networks are &#x27;hidden&#x27; in a technology that they won&#x27;t be using for a long time, a whole lot of people won&#x27;t get into using neural networks.<p>b) JavaScript&#x27;s everywhere - so if something can be shown in JavaScript, a lot more people can see it. And they can try it out themselves, tinker with it, all within software that their computer came with. No $149 software package required.<p>That said, Andrej Karpathy is a pretty smart guy, and so even if I had serious reservations against using JavaScript for this kind of thing , I&#x27;d probably be taking whatever he&#x27;s doing seriously :)",
+    "upvote_score": 1,
+    "subreddit": "Hacker's guide to Neural Networks",
+    "created_utc": 1427107412.0
+  },
+  {
+    "text": "You&#x27;re referring to my google+ post from yesterday :)\n<a href=\"https://plus.google.com/+AndrejKarpathy/posts/dwDNcBuWTWf\" rel=\"nofollow\">https:&#x2F;&#x2F;plus.google.com&#x2F;+AndrejKarpathy&#x2F;posts&#x2F;dwDNcBuWTWf</a><p>The short story is that I tried for 500 images and then got 5.1% error on the test set. Looking at my mistakes, I then tried to differentiate two sources of error: a genuine problem with the dataset (e.g. many correct answers in an image, or incorrect label), and errors I felt could be eliminated by an ensemble of very committed humans who were even better than me at classifying dogs :) And that optimistic error rate is approx 3%.",
+    "upvote_score": 1,
+    "subreddit": "Batch Normalization: Accelerating Deep Network Training [pdf]",
+    "created_utc": 1423875108.0
+  },
+  {
+    "text": "The comparison is to humans that see the same data as the algorithm. The &quot;true&quot; labels can be assigned using additional data.<p>For example, if I make a dataset for the task of distinguishing cocker spaniels from springer spaniels, then when I collect the pictures I can be quite confident about the labels I assign (eg by DNA-testing the actual dogs). But when someone else tries to identify the dogs based only on the pictures I took, they might get some of them wrong.<p>The 5.1% &quot;human accuracy&quot; number that gets thrown around for ImageNet comes from Andrej Karpathy attempting to manually label part of the ImageNet test set. He wrote a blog post about the experience (<a href=\"http://karpathy.github.io/2014/09/02/what-i-learned-from-competing-against-a-convnet-on-imagenet/\" rel=\"nofollow\">http:&#x2F;&#x2F;karpathy.github.io&#x2F;2014&#x2F;09&#x2F;02&#x2F;what-i-learned-from-com...</a>), which has some interesting details. For example, they did actually find that 1.7% of images were genuinely misannotated: that&#x27;s because ImageNet annotations come from a consensus of Mechanical Turkers, which is less reliable than DNA testing. :-)",
+    "upvote_score": 1,
+    "subreddit": "Batch Normalization: Accelerating Deep Network Training [pdf]",
+    "created_utc": 1423872129.0
+  },
+  {
+    "text": "For those who aren&#x27;t familiar Andrej Karpathy has done a lot of cool stuff with ML in JS. Particularly he has a CNN library -- deep learning comes to JS!<p><a href=\"http://cs.stanford.edu/people/karpathy/convnetjs/\" rel=\"nofollow\">http:&#x2F;&#x2F;cs.stanford.edu&#x2F;people&#x2F;karpathy&#x2F;convnetjs&#x2F;</a><p><a href=\"http://cs.stanford.edu/people/karpathy/svmjs/demo/\" rel=\"nofollow\">http:&#x2F;&#x2F;cs.stanford.edu&#x2F;people&#x2F;karpathy&#x2F;svmjs&#x2F;demo&#x2F;</a><p>Heather Arthur (npm libraries brain, classifier) has also done a bunch of cool stuff!<p><a href=\"https://github.com/harthur\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;harthur</a>",
+    "upvote_score": 1,
+    "subreddit": "Machine Learning in JavaScript",
+    "created_utc": 1391115609.0
+  },
+  {
+    "text": "I made a nicer version of this to browse for the ICML 2013 papers, based on a similar thing Andrej Karpathy did for the NIPS 2012 papers: <a href=\"http://benhamner.com/icml2013preview/#/\" rel=\"nofollow\">http:&#x2F;&#x2F;benhamner.com&#x2F;icml2013preview&#x2F;#&#x2F;</a><p>Don&#x27;t believe anyone&#x27;s done this for NIPS 2013 yet.",
+    "upvote_score": 1,
+    "subreddit": "2013 NIPS Proceedings \u2013 Advances in Neural Information Processing Systems",
+    "created_utc": 1385693770.0
+  },
+  {
+    "text": "I&#x27;ve noticed the disconnect between tech moguls and enthusiasts and the rest of the media in AI coverage.<p>AI can invoke existential dread for writers, educators, and artists just as much as for software developers and engineers, although on perhaps a more delayed schedule.<p>I think public sentiment among journalists will eventually catch up with the pros and cons of AI in a nuanced way, but it&#x27;s a bit harder to appreciate how impactful it already is if you&#x27;re not using it to write software every day.<p>This is a point made by Andrej Karpathy.",
+    "upvote_score": 1,
+    "subreddit": "Sam Altman Won in Court Against Elon Musk. But, We All Lost",
+    "created_utc": 1779470964.0
+  },
+  {
+    "text": "Andrej Karpathy is from Europe (Slovakia).",
+    "upvote_score": 1,
+    "subreddit": "I\u2019ve joined Anthropic",
+    "created_utc": 1779216115.0
+  },
+  {
+    "text": "Andrej Karpathy is a reason* Tesla doesn\u2019t have Lidar and thus is a reason Tesla self driving isn\u2019t nearly as safe as it could be?<p>He heard Elon say \u201cI drive with eyes, so cars just need eyes\u201d &amp; shipped?<p>:( happy to have my impressions corrected (but I was kind of pretending it\u2019s a 2026 scenario where you could slap Lidar, ship a Waymo, if you were just willing to spend the friggin MONEY - 2017 was too early for most any \u201cself\u201d driving IIRC)<p>-<p>*edit - in a scenario where his refusal to skip Lidar catalyzed change",
+    "upvote_score": 1,
+    "subreddit": "I\u2019ve joined Anthropic",
+    "created_utc": 1779208938.0
+  },
+  {
+    "text": "&gt; <i>you need incredible amounts of money to be competitive in the frontier model arena</i><p>This is my assumption.<p>&gt; <i>there&#x27;s the uncertainty, will the AI &quot;wars&quot; be some winner-takes-all situation? Will the smaller labs eventually be acquired by the bigger ones, will they simply wash away if there&#x27;s a crash?</i><p>He&#x27;s Andrej Karpathy. He could wait to let the winner surface. Obviously better to get in with the winner earlier. But worse to get on the wrong team versus on the right team late.",
+    "upvote_score": 1,
+    "subreddit": "Andrej Karpathy joins Anthropic",
+    "created_utc": 1779205077.0
+  },
+  {
+    "text": "<p><pre><code>  Andrej Karpathy - @karpathy\n\n  Personal update: I&#x27;ve joined Anthropic. I think the next few years at the frontier of LLMs will be especially formative. I am very excited to join the team here and get back to R&amp;D. I remain deeply passionate about education and plan to resume my work on it in time.\n\n  May 19, 2026 \u00b7 3:05 PM UTC</code></pre>",
+    "upvote_score": 1,
+    "subreddit": "I\u2019ve joined Anthropic",
+    "created_utc": 1779203734.0
+  },
+  {
+    "text": "Thanks for the reply - you&#x27;re clearly much more experienced with the internals here, but I believe we&#x27;re still talking at cross-purposes. I believe you&#x27;re talking about compilers like jax.jit or torch.compile performing symbolic shape inference. I&#x27;m talking about the ergonomics of tracking shape information while writing Python code that calls these libraries. I don&#x27;t use Torch much, so I&#x27;ll just comment on the Jax side.<p>&gt; Jax is explicitly mentioned in your pyrefly link as having a parallel (but slightly weaker) system<p>Jaxtyping is limited to runtime-only checks (which might as well be assert statements), and doesn&#x27;t infer shapes based on operations. I&#x27;m interested in Pyrefly because I&#x27;ve run into the limitations of Jaxtyping in my own usage.<p>&gt; Jax is built on stablehlo which uses shape dialect, which is part of the compiler (and therefore statically known).<p>It&#x27;s true that JAX does shape inference when it compiles down to HLO - but that isn&#x27;t available to the Python typing system. The Pyrefly development is addressing that, so you get static analysis before even running anything, or without having to add eval_shape calls all over your codebase. I think that&#x27;s helpful, and will catch bugs. When I say Jax does inference at runtime, I mean that you have to run for the jit compiler to kick in - you don&#x27;t get feedback as you edit.<p>&gt; the fact that people do not know how to use the tools does not mean the tools are lacking... almost everyone that is employed to work with these tools is aware of these features and therefore eschews those kinds of comment strings.<p>The examples I took are from Andrej Karpathy and Noam Shazeer - maybe the disconnect is that they&#x27;re more on the research side. Perhaps only unsophisticated users rely on these hacks - but as one such user I&#x27;m very excited that Pyrefly is addressing a problem I have. I suspect part of the misunderstanding that&#x27;s evolved here is that these tools serve audiences with different needs.",
+    "upvote_score": 1,
+    "subreddit": "Futhark by example (2020)",
+    "created_utc": 1779066073.0
+  },
+  {
+    "text": "I think Andrej Karpathy&#x27;s quote summarizes well what all software engineers are going through:<p>,,you can outsource your thinking but not your understanding&#x27;&#x27;<p>There&#x27;s just no way to not generate much more amount of code with LLMs than we would do as humans, so well structuring code gets much more important than ever before.",
+    "upvote_score": 1,
+    "subreddit": "Software Developers Say AI Is Rotting Their Brains",
+    "created_utc": 1778681154.0
+  },
+  {
+    "text": "Is your negativity a knee-jerk reaction to TikTok and AI, or do you have a substantive criticism of the idea?<p>There are so many papers being written these days that it&#x27;s difficult to find all the ones that are relevant to your work and interests. Likewise, there&#x27;s a discoverability problem for authors who are not already well-known. Andrej Karpathy&#x27;s arXiv Sanity site used to be a decent way of sifting through papers in some areas, but sadly it&#x27;s been down for a while now.",
+    "upvote_score": 1,
+    "subreddit": "Show HN: TikTok but for scientific papers",
+    "created_utc": 1778521740.0
+  },
+  {
+    "text": "Welcome to Edition #1 of Build Different.<p>AI is making us faster, but it\u2019s breaking our memory. After juggling a gazillion projects and losing half my day to context-switching, I realized I needed a second brain. So, I built one.<p>In this first issue, I\u2019m sharing the origin story of nanobrain, how I implemented Andrej Karpathy&#x27;s &quot;LLM Wiki&quot; blueprint, and why I\u2019m done teaching AI agents who I am.<p>Read the full story below, and let me know how you&#x27;re managing your context.",
+    "upvote_score": 1,
+    "subreddit": "[dead]",
+    "created_utc": 1778185373.0
+  },
+  {
+    "text": "Not at all. Andrej Karpathy coined vibe coding as: <a href=\"https:&#x2F;&#x2F;twitter.com&#x2F;karpathy&#x2F;status&#x2F;1886192184808149383\" rel=\"nofollow\">https:&#x2F;&#x2F;twitter.com&#x2F;karpathy&#x2F;status&#x2F;1886192184808149383</a><p>&gt; where you fully give in to the vibes, embrace exponentials, and forget that the code even exists [...] It&#x27;s not too bad for throwaway weekend projects, but still quite amusing. I&#x27;m building a project or webapp, but it&#x27;s not really coding - I just see stuff, say stuff, run stuff, and copy paste stuff, and it mostly works.<p>So clearly we need a term for what happens when experienced, professional software engineers use LLM tooling as part of a responsible development process, taking full advantage of their existing expertise and with a goal to produce <i>good</i>, reliable software.<p>&quot;Agentic engineering&quot; is a good candidate for that.",
+    "upvote_score": 1,
+    "subreddit": "Vibe coding and agentic engineering are getting closer than I'd like",
+    "created_utc": 1778092301.0
+  },
+  {
+    "text": "Yes I&#x27;m sure that whenever Andrej Karpathy complains, the market reacts. By the way, remind me who Andrej Karpathy is?",
+    "upvote_score": 1,
+    "subreddit": "Agents can now create Cloudflare accounts, buy domains, and deploy",
+    "created_utc": 1778050115.0
+  },
+  {
+    "text": "This probably started because of Andrej Karpathy&#x27;s complaint about deployment being more painful than coding itself.",
+    "upvote_score": 1,
+    "subreddit": "Agents can now create Cloudflare accounts, buy domains, and deploy",
+    "created_utc": 1778042554.0
+  },
+  {
+    "text": "The part I push back on is the idea that expertise is easy to learn in just a few weeks.<p>Take Andrej Karpathy as an example. Even if I knew exactly what tools he uses and what his workflow looks like, I still would not be able to produce anything close to what he can produce in a few weeks. And he is not standing still either\u2014he is evolving at the same time.<p>A lot of real expertise is not in the visible&#x2F;system-able workflow. It is in someone\u2019s experience, taste, judgment, and wisdom. You can copy the artifact, but you cannot easily copy the thinking behind it: the principles, the decision-making, and the ability to apply those principles across many different&#x2F;subtle situations.<p>But I do agree with the concern behind the argument. People may worry that sharing what they know could weaken their own position. And the more uncomfortable question is about peers: if someone\u2019s role can be \u201cretired\u201d because others absorbed their knowledge and skills, then it is hard not to ask, \u201cAm I next?\u201d",
+    "upvote_score": 1,
+    "subreddit": "When everyone has AI and the company still learns nothing",
+    "created_utc": 1777988382.0
+  },
+  {
+    "text": "This looks like exact copy of this video of andrej karpathy ( <a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;kCc8FmEb1nY\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;kCc8FmEb1nY</a> ) but in a writing format, am i wrong ?",
+    "upvote_score": 1,
+    "subreddit": "Train Your Own LLM from Scratch",
+    "created_utc": 1777963593.0
+  },
+  {
+    "text": "Location: Minneapolis, MN, USA<p>Remote: Yes<p>Willing to relocate: No<p>Technologies: TypeScript, JavaScript, React, Vue, Svelte, Golang, Node, Python, FastAPI, Django, PHP, PostgreSQL, MongoDB, Claude, AWS, Terraform, Docker, CI&#x2F;CD, Git, HTML, CSS, Tailwind, Jest, Mapbox, ArcGIS, Bash, Linux<p>R\u00e9sum\u00e9&#x2F;CV: <a href=\"https:&#x2F;&#x2F;ryanisler.com&#x2F;resume\" rel=\"nofollow\">https:&#x2F;&#x2F;ryanisler.com&#x2F;resume</a><p>Email: islerryan@gmail.com<p>Portfolio: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;ryanIs\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;ryanIs</a><p>Senior Full Stack Developer with a background in weather forecast mapping, API&#x2F;CMS development, and product database tooling. Currently back and forth between a few endeavors: building a Scryfall-inspired Magic the Gathering assistant built in React and Django; a text-based video editing assistant with Vue and FastAPI; and having a blast improving my workflow with Neovim and Agentic Engineering (Andrej Karpathy style)!<p>I am searching for remote full-time, or contract opportunities.",
+    "upvote_score": 1,
+    "subreddit": "Ask HN: Who wants to be hired? (May 2026)",
+    "created_utc": 1777895435.0
+  },
+  {
+    "text": "To the best of my knowledge Linus Torvalds isn&#x27;t posting walls of text to Github breathlessly announcing he&#x27;s <i>810x</i>-ed [1] his &quot;logical lines of code&#x2F;day&quot; compared to what he was doing in 2013.<p>And, lest you think generating &quot;<i>600,000 lines of production code in 60 days</i>&quot; [2] is potentially problematic, has also fully solved the primary failure modes of AI coding identified by Andrej Karpathy, once and for all: <i>&quot;Karpathy&#x27;s four failure modes? Already covered.&quot;</i> [1]<p>As someone who has experienced mania, including with a programming bent specifically, it&#x27;s hard not to raise an eyebrow at the idiosyncratic human-y bits of his thinking floating up from the sea of em-dashes and <i>it&#x27;s not X it&#x27;s Y</i> in his manifestos.<p>Plus volunteering this [3] in an interview:<p><i>\u201cI sleep, like, four hours a night right now,\u201d he told his interviewer, fellow VC Bill Gurley, during an onstage interview Saturday. \u201cI have cyber psychosis, but I think a third of the CEOs that I know have it as well,\u201d he joked about his current AI obsession. (Tan\u2019s assistant confirmed to us that he was joking. ...)<p>It\u2019s like I was able to re-create my startup that took $10 million in VC capital and 10 people, and I worked on that for two years, and I took anti-narcoleptics \u2014 I remember, you know, sort of being on modafinil...</i><p>[1] <a href=\"https:&#x2F;&#x2F;github.com&#x2F;garrytan&#x2F;gstack\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;garrytan&#x2F;gstack</a><p>[2] <a href=\"https:&#x2F;&#x2F;github.com&#x2F;garrytan&#x2F;gstack&#x2F;blob&#x2F;main&#x2F;docs&#x2F;ON_THE_LOC_CONTROVERSY.md\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;garrytan&#x2F;gstack&#x2F;blob&#x2F;main&#x2F;docs&#x2F;ON_THE_LOC...</a><p>[3] <a href=\"https:&#x2F;&#x2F;techcrunch.com&#x2F;2026&#x2F;03&#x2F;17&#x2F;why-garry-tans-claude-code-setup-has-gotten-so-much-love-and-hate&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;techcrunch.com&#x2F;2026&#x2F;03&#x2F;17&#x2F;why-garry-tans-claude-code...</a>",
+    "upvote_score": 1,
+    "subreddit": "City Learns Flock Accessed Cameras in Children's Gymnastics Room as a Sales Demo",
+    "created_utc": 1777675358.0
+  },
+  {
+    "text": "&gt;Around the same time, Andrej Karpathy (OpenAI cofounder, former Tesla AI lead) told the No Priors podcast he was in a \u201cstate of psychosis\u201d over AI agents. He said he hadn\u2019t written a line of code since December. He described tasks that used to take a weekend now finishing in 30 minutes with zero human intervention.\nKarpathy is a literal genius and one of the most technically accomplished people in the industry. He built a WhatsApp bot called \u201cDobby the House Elf\u201d to control his home systems (though that naming leans more towards genius than psychosis).<p>Ah yes, the same guy that said implementing lidar with cameras is hard (like Kalman filters aren&#x27;t a thing). Same guy who spoke positively about Musks engineering talents AFTER he went crazy. That genius...<p>Basically, I feel like if you are suffering from psychosis, your talent is measured by how much stuff you have memorized, and how much of it you can type on keyboard in a given timeframe. And now that LLMs are doing it for you, you feel worthless.<p>I remember when I first started learning python, having been in Java&#x2F;C++ land. It felt like a hack. You could just pip install stuff, import it, dynamically hack things around if you needed to, and make stuff work in much shorter time. I wrote tools that let me write other tools quicker. For example, back before you could ask LLMs to write code, you basically had to google stuff and search for examples. So one of the first things I wrote was essentially web page to api converter. Now I had a tool that programmatically let me pull content from web, which included things like code samples.<p>I then wrote a tool to search documentation and github, and pull things that were styled as code, using my previous tool, and put them into opensearch, so when i had a question about something, I could search a function in opensearch and see examples.<p>E.t.c and so on.<p>Agents these days have replaced a lot of the manual work. But complex tasks, with decision making, repeat loops, and unknown unknowns is still something that agents cant reliably do. Anyone can put together a UI with agents very quickly. But then, if you leave a lot of stuff to the agents and not specify how you want the code written,  you are going to get bounded into code that is going to quickly degrade performance, introduce edge case bugs, and so on. Sure, you can have llms fix all that, but to do that automatically is something nobody has done yet.<p>The real skill in the future is going to be writing agentic programs to work on features for you instead of working on features. You invest time up front to do this, and spend minimal time maintaining. Much in the same way that you invested time into writing OOP code with clean separation in packages and classes, build systems with verification, all so that anyone can come in and write code and have a safe way of testing and committing changes.",
+    "upvote_score": 1,
+    "subreddit": "Your CEO is suffering from AI psychosis",
+    "created_utc": 1777501556.0
+  },
+  {
+    "text": "<i>&gt; Andrej Karpathy can train a GPT-2 class model for less than $80 now, so at least the environmental cost of training may drop to a point that it&#x27;s acceptable to LLM vegetarians: <a href=\"https:&#x2F;&#x2F;twitter.com&#x2F;karpathy&#x2F;status&#x2F;2017703360393318587\" rel=\"nofollow\">https:&#x2F;&#x2F;twitter.com&#x2F;karpathy&#x2F;status&#x2F;2017703360393318587</a></i><p>I suspect that even if you reduced the cost of training or any other real world metric, the goalposts would immediately move. It seems to me that it has never been about those things, but simply about the feeling of superiority one can attain by eschewing something seen as trending.",
+    "upvote_score": 1,
+    "subreddit": "To my students",
+    "created_utc": 1777337516.0
+  },
+  {
+    "text": "I remain hopeful that some day someone will train an LLM which is tolerable to people who take this stance (which I respect, much like I respect food vegetarians despite not being one myself).<p>I&#x27;ve been tracking models trained entirely on out-of-copyright data, for example. I&#x27;ve not yet seen one of those which appears generally useful and didn&#x27;t chuck in a scrape of the web or get fine-tuned on examples generated by a non-vegetarian model.<p>Andrej Karpathy can train a GPT-2 class model for less than $80 now, so at least the environmental cost of training may drop to a point that it&#x27;s acceptable to LLM vegetarians: <a href=\"https:&#x2F;&#x2F;twitter.com&#x2F;karpathy&#x2F;status&#x2F;2017703360393318587\" rel=\"nofollow\">https:&#x2F;&#x2F;twitter.com&#x2F;karpathy&#x2F;status&#x2F;2017703360393318587</a><p>Why do I care? This post is a great example. If you&#x27;re a professor of computer science I really want you to be able to tinker with this fascinating class of models without violating your principles.<p>UPDATE: Huh, speaking of potentially vegetarian models, I just saw <a href=\"https:&#x2F;&#x2F;talkie-lm.com&#x2F;introducing-talkie\" rel=\"nofollow\">https:&#x2F;&#x2F;talkie-lm.com&#x2F;introducing-talkie</a> on the HN homepage <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=47927903\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=47927903</a><p>I&#x27;ve explored I different out-of-copyright trained model Mr Chatterbox before but found it to have been mildly corrupted through the help of synthetic conversation pairs from Haiku and GPT-4o-mini - <a href=\"https:&#x2F;&#x2F;simonwillison.net&#x2F;2026&#x2F;Mar&#x2F;30&#x2F;mr-chatterbox&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;simonwillison.net&#x2F;2026&#x2F;Mar&#x2F;30&#x2F;mr-chatterbox&#x2F;</a><p>Talkie isn&#x27;t entirely pure either though: &quot;Finally, we did another round of supervised fine-tuning, this time on rejection-sampled multi-turn synthetic chats between Claude Opus 4.6 and talkie, to smooth out persistent rough edges in its conversational abilities.&quot;",
+    "upvote_score": 1,
+    "subreddit": "To my students",
+    "created_utc": 1777337020.0
+  },
+  {
+    "text": "Even though I did not know about Andrej Karpathy&#x27;s tweet from earlier this month, I ended up converging on something very similar.<p>A couple of weeks ago I built a git-based knowledge base designed to run agents prompts on top of it.<p>I connected our company&#x27;s ticketing system, wiki, GitHub, jenkins, etc, and spent several hours effectively &quot;onboarding&quot; the AI (I used Claude Opus 4.6). I explained where to find company policies, how developers work, how the build system operates, and how different projects relate to each other.<p>In practice, I treated it like onboarding a new engineer: I fed it a lot of context and had it organize everything into AI-friendly documentation (including an AGENTS.md). I barely wrote anything myself, mostly I just instructed the AI to write and update the files, while I guided the overall structure and refactored as needed.<p>The result was a git-based knowledge base that agents could operate on directly. Since the agent had access to multiple parts of the company, I could give high-level prompts like: investigate this bug (with not much context), produce a root cause analysis, open a ticket, fix it, and verify a build on Jenkins. I did not even need to have the repos locally, the AI would figure it out, clone them, analyze, create branches using our company policy, etc...<p>For me, this ended up working as a multi-project coordination layer across the company, and it worked much better than I expected.<p>It wasn&#x27;t all smooth, though. When the AI failed at a task, I had to step in, provide more context, and let it update the documentation itself. But through incremental iterations, each failure improved the system, and its capabilities compounded very quickly.",
+    "upvote_score": 1,
+    "subreddit": "Show HN: A Karpathy-style LLM wiki your agents maintain (Markdown and Git)",
+    "created_utc": 1777117058.0
+  },
+  {
+    "text": "&gt; Andrej Karpathy\u2026is the most famous person on Git Hub<p>Is he really? I\u2019ve only heard of him because HN is obsessed with his \u201cAI\u201d takes. Is he really that popular outside of this bubble?",
+    "upvote_score": 1,
+    "subreddit": "GitHub's fake star economy",
+    "created_utc": 1776693986.0
+  },
+  {
+    "text": "Very simply, you need to see VCs as branding companies who give people with many followers brand deals.\nVCs think that if you have a lot of stars, you must have hit product-market fit \u2014 or something close \u2014 because many developers have started using your open-source tool. This isn\u2019t necessarily always the case.\nEvery weekend project from Andrej Karpathy gets loads of stars because he is the most famous person on GitHub.\nWhat I\u2019ve noticed a lot is that the repos with the most stars most of the time already came from big companies open-sourcing their tools, or people building free versions of paid software.",
+    "upvote_score": 1,
+    "subreddit": "GitHub's Fake Star Economy",
+    "created_utc": 1776692218.0
+  },
+  {
+    "text": "In this video, we build Andrej Karpathy\u2019s idea of an LLM wiki and use AI to create a personal knowledge base, completely with local tools. This can be a strong alternative to RAG, where the LLM often has to rediscover knowledge from scratch on every question. The idea here is different. Instead of retrieving from raw documents at query time, the LLM incrementally builds and maintains a persistent wiki. This wiki is designed to be copy pasted to your own LLM Agent.<p>We use Ollama&#x27;s gemma4 model as the LLM, LangChain to communicate with the model, and Obsidian to view the generated markdown documents.<p>Source code available here: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;NarimanN2&#x2F;ollama-playground\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;NarimanN2&#x2F;ollama-playground</a>",
+    "upvote_score": 1,
+    "subreddit": "[dead]",
+    "created_utc": 1776687662.0
+  },
+  {
+    "text": "Important to look back at this.<p>I could seriously cry:<p>&quot;\nOpenAI\nBecause of AI\u2019s surprising history, it\u2019s hard to predict when human-level AI might come within reach. When it does, it\u2019ll be important to have a leading research institution which can prioritize a good outcome for all over its own self-interest.<p>We\u2019re hoping to grow OpenAI into such an institution. As a non-profit, our aim is to build value for everyone rather than shareholders. Researchers will be strongly encouraged to publish their work, whether as papers, blog posts, or code, and our patents  (if any) will be shared with the world. We\u2019ll freely collaborate with others across many institutions and expect to work with companies to research and deploy new technologies.<p>OpenAI\u2019s research director is Ilya Sutskever (opens in a new window), one of the world experts in machine learning. Our CTO is Greg Brockman (opens in a new window), formerly the CTO of Stripe. The group\u2019s other founding members are world-class research engineers and scientists: Trevor Blackwell (opens in a new window), Vicki Cheung (opens in a new window), Andrej Karpathy (opens in a new window), Durk Kingma (opens in a new window), John Schulman (opens in a new window), Pamela Vagata (opens in a new window), and Wojciech Zaremba (opens in a new window). Pieter Abbeel, Yoshua Bengio, Alan Kay, Sergey Levine, and Vishal Sikka are advisors to the group.<p>OpenAI\u2019s co-chairs are Sam Altman and Elon Musk.\n&quot;",
+    "upvote_score": 1,
+    "subreddit": "OpenAI Introduction (2015)",
+    "created_utc": 1776245495.0
+  },
+  {
+    "text": "<a href=\"https:&#x2F;&#x2F;github.com&#x2F;michiosw&#x2F;oamc\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;michiosw&#x2F;oamc</a><p>I built a local-first tool for turning research material into a maintained markdown wiki.<p>The idea is simple: instead of repeatedly querying raw notes or documents, sources get ingested into a structured wiki with source pages, concept pages, entity pages, and synthesis pages. Then questions are asked against that wiki, and useful answers get written back as new pages.<p>Everything stays file-based and Obsidian-friendly. There\u2019s also a local dashboard and a macOS menubar app so it can keep running in the background.<p>I was trying to build something that feels more cumulative than chat, but much lighter than setting up a full RAG stack.<p>The original inspiration was Andrej Karpathy\u2019s \u201cLLM Wiki\u201d idea. I also took some UI&#x2F;product inspiration from wiki-os.<p>Curious if other people here have found wiki-first or markdown-first workflows more useful than pure retrieval for personal research and project memory.",
+    "upvote_score": 1,
+    "subreddit": "Ask HN: What Are You Working On? (April 2026)",
+    "created_utc": 1776083356.0
+  },
+  {
+    "text": "&gt; \nFaithful port of Andrej Karpathy&#x27;s microgpt.py.",
+    "upvote_score": 1,
+    "subreddit": "A complete GPT language model in ~600 lines of C#, zero dependencies",
+    "created_utc": 1775779125.0
+  },
+  {
+    "text": "I really love Andrej Karpathy&#x27;s take on LLMs as being instead of intelligence or sentience, a kind of cortical tissue.<p>It should be clear from working with LLMs over the past 4 years that they are not consciousness.<p>Andrej&#x27;s appearance on the Dwarkesh podcast is great.",
+    "upvote_score": 1,
+    "subreddit": "System Card: Claude Mythos Preview [pdf]",
+    "created_utc": 1775599136.0
+  },
+  {
+    "text": "How does this compare to Andrej Karpathy&#x27;s microgpt (<a href=\"https:&#x2F;&#x2F;karpathy.github.io&#x2F;2026&#x2F;02&#x2F;12&#x2F;microgpt&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;karpathy.github.io&#x2F;2026&#x2F;02&#x2F;12&#x2F;microgpt&#x2F;</a>) or minGPT (<a href=\"https:&#x2F;&#x2F;github.com&#x2F;karpathy&#x2F;minGPT\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;karpathy&#x2F;minGPT</a>)?",
+    "upvote_score": 1,
+    "subreddit": "Show HN: I built a tiny LLM to demystify how language models work",
+    "created_utc": 1775470525.0
+  },
+  {
+    "text": "Andrej Karpathy&#x27;s microgpt after <a href=\"https:&#x2F;&#x2F;github.com&#x2F;savarin&#x2F;microgpt&#x2F;blob&#x2F;lean-forge&#x2F;with-lean&#x2F;src&#x2F;microgpt.py\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;savarin&#x2F;microgpt&#x2F;blob&#x2F;lean-forge&#x2F;with-lea...</a>",
+    "upvote_score": 1,
+    "subreddit": "Show HN: Spend weekend Claude tokens making your code bulletproof with Lean",
+    "created_utc": 1774797462.0
+  },
+  {
+    "text": "&gt; Coding agents are sirens, luring you in with their speed of code generation and jagged intelligence, often completing a simple task with high quality at breakneck velocity. Things start falling apart when you think: &quot;Oh golly, this thing is great. Computer, do my work!&quot;.<p>But the rough edges are temporary. Coding agents are becoming superhuman along certain dimensions; the progress is staggering. As Andrej Karpathy put it, anything measurable or legible can be optimized by AI. The gaps will close fast.<p>The harder question is HCI. How do you expose this kind of intelligence in interfaces that actually align with human values? That&#x27;s the design problem worth obsessing over.",
+    "upvote_score": 1,
+    "subreddit": "Thoughts on slowing the fuck down",
+    "created_utc": 1774484315.0
+  },
+  {
+    "text": "My favorites are the micrograd series by Andrej Karpathy on youtube [0], and \u201cWhy Deep Learning Works Unreasonably Well\u201d [1]<p>The greats on youtube are also worth watching: 3B1B, numberphile, etc.<p>[0] <a href=\"https:&#x2F;&#x2F;youtube.com&#x2F;playlist?list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ&amp;si=Num7AXj6XjquZ8sG\" rel=\"nofollow\">https:&#x2F;&#x2F;youtube.com&#x2F;playlist?list=PLAqhIrjkxbuWI23v9cThsA9Gv...</a>\n[1] <a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;qx7hirqgfuU?si=8zmrbazuvnz379gk\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;qx7hirqgfuU?si=8zmrbazuvnz379gk</a>",
+    "upvote_score": 1,
+    "subreddit": "Is anybody else bored of talking about AI?",
+    "created_utc": 1774391277.0
+  },
+  {
+    "text": "I started this project after watching Andrej Karpathy&#x27;s recent interview on No Priors where he explained that he had to hand-write microgpt, a 200-line GPT implementation in Python which distills the essence of all the algorithms behind creating Transformers, because the LLMs he asked weren&#x27;t able to do it.<p>I wanted to test if this is still true: whether a &quot;microgpt&quot; in that spirit could be brought into existence with minimal manual intervention, just clear expression of intent to an LLM. This is an experiment not just in producing a tiny GPT artifact, but in seeing how close you can get to the essence of microgpt just through careful prompting, without writing a single line yourself.",
+    "upvote_score": 1,
+    "subreddit": "GPT from GPT: de novo microgpt",
+    "created_utc": 1774329236.0
+  },
+  {
+    "text": "I\u2019m one of the maintainers of skfolio, and I wanted to share something I\u2019ve been tinkering with lately.\nThis project was heavily inspired by Andrej Karpathy\u2019s autoresearch pattern. I wanted to see if I could apply that same &quot;loop&quot; to quantitative finance\u2014specifically, using LLM agents to autonomously iterate on portfolio construction and risk strategies.\nTurns out that GLM-5 improved the deflated Sharpe ratio significantly, hitting scores up to 0.93 in my testing.\nI&#x27;ve also added a section about how to run Claude Code for free using OpenRouter free-tier models.",
+    "upvote_score": 1,
+    "subreddit": "Build your own hedge fund with autoresearch-skfolio",
+    "created_utc": 1774272479.0
+  },
+  {
+    "text": "The point about all the extra efficiency just making us more stressed and busy resonates deeply with me. It also stood out to me in the recent episode of the No Priors podcast with Andrej Karpathy. It&#x27;s that feeling of falling behind is you&#x27;re not using all available compute.<p>Btw the earendil.com website is gorgeous.",
+    "upvote_score": 1,
+    "subreddit": "Some things just take time",
+    "created_utc": 1774163777.0
+  },
+  {
+    "text": "In a sane world AI revolution would be driven by the likes of Andrew Ng, Andrej Karpathy, Yann LeCun and not by a brigade of Sam Altmans.",
+    "upvote_score": 1,
+    "subreddit": "AI (2014)",
+    "created_utc": 1774008134.0
+  },
+  {
+    "text": "Andrej Karpathy got one from Jensen Huang.<p><a href=\"https:&#x2F;&#x2F;blogs.nvidia.com&#x2F;blog&#x2F;gtc-2026-news&#x2F;#dgx-station\" rel=\"nofollow\">https:&#x2F;&#x2F;blogs.nvidia.com&#x2F;blog&#x2F;gtc-2026-news&#x2F;#dgx-station</a>",
+    "upvote_score": 1,
+    "subreddit": "Nvidia DGX Station \u2013 The GB300 Grace Blackwell 748 GB VRAM Workstation",
+    "created_utc": 1773868350.0
+  },
+  {
+    "text": "Each occupation gets a 1\u201310 risk score. You can search by job title or browse by category. There&#x27;s also an interactive treemap where cell size = employment count and color = risk level, which makes it easy to see where the exposure is concentrated by volume.<p>The part I found most interesting to think through: I didn&#x27;t want to pretend there&#x27;s one answer, so I built three scenarios: pessimistic (AI displaces without replacement), moderate (net-stable, winners and losers), and optimistic (AI expands economic activity faster than it destroys roles). The treemap switches between all three.<p>Inspired by Andrej Karpathy&#x27;s US Job Market Visualizer. Built on top of 99helpers.com, my AI customer support tool \u2014 the job risk checker is a free standalone tool.",
+    "upvote_score": 1,
+    "subreddit": "Is your job safe from AI and automation? (inspired by Karpathy)",
+    "created_utc": 1773805877.0
+  },
+  {
+    "text": "I&#x27;ve been building on a platform called &quot;The Jobs Index&quot; as a centralized way to understand:\n1. Task-based automation risks\n2. Real-time layoff trends\n3. Most&#x2F;least resilient occupations\n4. Outlook of the job market over the next 10 years<p>While the layoffs data is starting to look scary, corporate policy and regulation will very likely lead to an explosion of HIL jobs.<p>Andrej Karpathy (<a href=\"https:&#x2F;&#x2F;x.com&#x2F;karpathy\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;karpathy</a>) released (and then removed?) a cursory analysis on ~300 occupations, but JTI tracks over 600 across BLS and O*NET data.<p>One of the things that&#x27;s becoming clear is that job security will map to lack of verifiability in a given subject matter. That&#x27;s somewhat concerning.",
+    "upvote_score": 1,
+    "subreddit": "Show HN: The Jobs Index",
+    "created_utc": 1773611552.0
+  },
+  {
+    "text": "&gt; I haven&#x27;t seen a single &quot;AI evangelist&quot; address any concerns and limitations<p>You see what you choose to focus on. I come across many people who are excited about the possibilities of AI-assisted coding, who are frustrated by its limitations, who share strategies for overcoming or avoiding those limitations, and s on. For a concrete and famous example, I would put Andrej Karpathy in this category. Where are you looking that you&#x27;re not finding any of these people? linkedin?",
+    "upvote_score": 1,
+    "subreddit": "The Appalling Stupidity of Spotify's AI DJ",
+    "created_utc": 1773571377.0
+  },
+  {
+    "text": "Andrej Karpathy has done so much to help people learn and understand LLMs. Not sure why you&#x27;re calling him a bro.",
+    "upvote_score": 1,
+    "subreddit": "Autoresearch: Agents researching on single-GPU nanochat training automatically",
+    "created_utc": 1773159354.0
+  },
+  {
+    "text": "&gt; AGI isn&#x27;t going to happen within the next 30 years so this is moot. The actual researchers have said so many times. It&#x27;s only the business people and laypeople whooping about AGI always being imminent.<p>The statements of what &quot;actual researchers&quot; are you relying upon for your &quot;next 30 years&quot; estimate? How do you reconcile them with the sub-10- or even sub-5-years timelines of other AI researchers, like Daniel Kokotajlo[1] or Andrej Karpathy[2]? For that matter, what about polls of AI researchers, which usually obtain a median much shorter than 30 years [3]?<p>[1] <a href=\"https:&#x2F;&#x2F;x.com&#x2F;DKokotajlo&#x2F;status&#x2F;1991564542103662729\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;DKokotajlo&#x2F;status&#x2F;1991564542103662729</a><p>[2] <a href=\"https:&#x2F;&#x2F;x.com&#x2F;karpathy&#x2F;status&#x2F;1980669343479509025\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;karpathy&#x2F;status&#x2F;1980669343479509025</a><p>[3] <a href=\"https:&#x2F;&#x2F;80000hours.org&#x2F;2025&#x2F;03&#x2F;when-do-experts-expect-agi-to-arrive&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;80000hours.org&#x2F;2025&#x2F;03&#x2F;when-do-experts-expect-agi-to...</a>",
+    "upvote_score": 1,
+    "subreddit": "The changing goalposts of AGI and timelines",
+    "created_utc": 1772997201.0
+  },
+  {
+    "text": "John Carmack made this observation (cli-centred dev for agents) a year ago:<p><i>LLM assistants are going to be a good forcing function to make sure all app features are accessible from a textual interface as well as a gui. Yes, a strong enough AI can drive a gui, but it makes so much more sense to just make the gui a wrapper around a command line interface that an LLM can talk to directly.</i><p><a href=\"https:&#x2F;&#x2F;x.com&#x2F;ID_AA_Carmack&#x2F;status&#x2F;1874124927130886501\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;ID_AA_Carmack&#x2F;status&#x2F;1874124927130886501</a><p><a href=\"https:&#x2F;&#x2F;xcancel.com&#x2F;ID_AA_Carmack&#x2F;status&#x2F;1874124927130886501\" rel=\"nofollow\">https:&#x2F;&#x2F;xcancel.com&#x2F;ID_AA_Carmack&#x2F;status&#x2F;1874124927130886501</a><p>Andrej Karpathy reiterated it a couple of weeks ago:<p><i>CLIs are super exciting precisely because they are a &quot;legacy&quot; technology, which means AI agents can natively and easily use them, combine them, interact with them via the entire terminal toolkit.</i><p><a href=\"https:&#x2F;&#x2F;x.com&#x2F;karpathy&#x2F;status&#x2F;2026360908398862478\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;karpathy&#x2F;status&#x2F;2026360908398862478</a><p><a href=\"https:&#x2F;&#x2F;xcancel.com&#x2F;karpathy&#x2F;status&#x2F;2026360908398862478\" rel=\"nofollow\">https:&#x2F;&#x2F;xcancel.com&#x2F;karpathy&#x2F;status&#x2F;2026360908398862478</a>",
+    "upvote_score": 1,
+    "subreddit": "You need to rewrite your CLI for AI agents",
+    "created_utc": 1772700143.0
+  },
+  {
+    "text": "Dude, you literally start the article with<p>&gt; Andrej Karpathy wrote a 200-line Python script that trains and runs a GPT from scratch, with <i>no libraries or dependencies, just pure Python</i>.<p>Almost immediately afterwards, you have a section titled &quot;Numbers, not letters&quot;. Need I go on?<p>Interestingly, despite all the AI tics, the opening passes Pangram as 100% human... though all the following sections I randomly checked also come back as 100% AI. So the simplest explanation would be that you are operating adversarially and you tweaked the opening to target Pangram (perhaps through a anti-AI-detection service, which now exist and are being used by the cutting edge, as Pangram is known to be relatively easy to beat, similar to how people started search-and-replacing em-dashes when that got a little too well known), which unfortunately means I now expect you to lie to me in your response since you apparently went that far to start building up clout.<p>(BTW, how did you accidentally pick 4 rare names which were in the dataset? &quot;Thanks, will fix&quot; is not a real response to that observation. Are you also going to remove all of the &#x27;just pure X&#x27; and &#x27;Y, not X&#x27; constructions from your posts now that I&#x27;ve pointed it out?)",
+    "upvote_score": 1,
+    "subreddit": "Microgpt explained interactively",
+    "created_utc": 1772432455.0
+  },
+  {
+    "text": "Andrej Karpathy has a walkthrough blog post here: <a href=\"https:&#x2F;&#x2F;karpathy.github.io&#x2F;2026&#x2F;02&#x2F;12&#x2F;microgpt&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;karpathy.github.io&#x2F;2026&#x2F;02&#x2F;12&#x2F;microgpt&#x2F;</a>",
+    "upvote_score": 1,
+    "subreddit": "Microgpt",
+    "created_utc": 1772350809.0
+  },
+  {
+    "text": "LLMs are really a marvel, GPT 2 actually inspired me to go back to college (not directly, rather I needed to understand how it worked).<p>I have unlimited derision for morally spineless worms who disingenuously make it out to be more than it is-- looking at Dario, Sam, and the silly CEO of Control AI. Also, I hate to say it but Andrej Karpathy on twitter-- he&#x27;s a worthless follow now. I can&#x27;t blame, but am daily exasperated by media figures who can&#x27;t help but go with what they hear prominent individuals in the field say.<p>If I were a junior now, and less confident, I would be abandoning my career in this climate.<p>LLMs are not going away. They will get a little better than they are now, and new model paradigms will come around at some point. But this tale of massive redundancy and skyrocketing unemployment is not going to come from LLMs.<p>This is the only reason why I cannot wait for a pop, and pray to God that it comes sooner than later. I just want to feel good about technology again. I want to tinker, to feel positivity, to know how sustainable the tools I&#x27;m using actually are.<p>I don&#x27;t want to be reminded daily of the disgusting reality of unbridled capitalism.",
+    "upvote_score": 1,
+    "subreddit": "This time is different",
+    "created_utc": 1772146002.0
+  },
+  {
+    "text": "Andrej Karpathy said that major revolutions like the Internet, smartphones, and AI often don\u2019t show up clearly in GDP statistics, even when they radically change how people work. GDP measures total spending, not productivity or usefulness. These revolutions improved efficiency and quality of life, but GDP mostly continued along its long-term trend.<p>See his interview in Dwarkesh&#x27;s podcast:  <a href=\"https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=c0-0gGdDJyE&amp;t=4983s\" rel=\"nofollow\">https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=c0-0gGdDJyE&amp;t=4983s</a>",
+    "upvote_score": 1,
+    "subreddit": "AI Added 'Basically Zero' to US Economic Growth Last Year, Goldman Sachs Says",
+    "created_utc": 1771897098.0
+  },
+  {
+    "text": "&gt; Musk miscalculated on 1) cost reduction in LIDAR<p>Given that Musk has a history of driving lower costs, it&#x27;s unlikely he overestimated the long-term cost floor. He just thought we were close to self-driving in 2014.<p>Another factor is Andrej Karpathy, who was the primary architect for the vision-only approach. Musk wanted fewer parts, and Karpathy believed he could deliver that. Karpathy is still an advocate of vision-only.",
+    "upvote_score": 1,
+    "subreddit": "Sub-$200 Lidar could reshuffle auto sensor economics",
+    "created_utc": 1771858360.0
+  },
+  {
+    "text": "So he saw a small number of comments that were \u201cpersonal attacks\u201d (what were they?) and he chooses to generalize and launch his own \u201cpersonal attack\u201d against the entire HN community. From a person ironically posting on Twitter&#x2F;X all the time, which is the most toxic community there is. In fact, in a reply to his own post, Peter shared an example of a personal attack \u2026 from Twitter&#x2F;X (<a href=\"https:&#x2F;&#x2F;xcancel.com&#x2F;steipete&#x2F;status&#x2F;2025354408700113274\" rel=\"nofollow\">https:&#x2F;&#x2F;xcancel.com&#x2F;steipete&#x2F;status&#x2F;2025354408700113274</a>).<p>I also saw Andrej Karpathy reply to this post from Peter and he supported Peter\u2019s take on HN (<a href=\"https:&#x2F;&#x2F;xcancel.com&#x2F;karpathy&#x2F;status&#x2F;2025352414648566071\" rel=\"nofollow\">https:&#x2F;&#x2F;xcancel.com&#x2F;karpathy&#x2F;status&#x2F;2025352414648566071</a>). Weirdly, he doesn\u2019t care about the problems on Twitter&#x2F;X either, or that he is a close associate of Elon Musk, who regularly calls for remigration, AKA ethnic cleansing. Yet he has the nerve to call HN toxic.<p>These people are soft skinned but also propagandists, spreading a false take about the HN community. What\u2019s actually happening is that they don\u2019t care about the much larger toxicity on the platforms they use like Twitter&#x2F;X, because it does not affect them personally. They don\u2019t care about THAT toxicity. But if some random comment, one among hundreds, attacks them on Hacker News, suddenly this is a problematic platform. In other words, they\u2019re willing to overlook all the harm suffered by people (mostly minorities) due to Twitter&#x2F;X but they will not tolerate a single harm to themselves.",
+    "upvote_score": 1,
+    "subreddit": "Peter Steinberger on Hacker News",
+    "created_utc": 1771718512.0
+  },
+  {
+    "text": "&gt; &quot;I think today coding is practically solved for me, and I think it&#x27;ll be the case for everyone regardless of domain,&quot; Cherny said in the interview, published Tuesday. &quot;I think we&#x27;re going to start to see the title &#x27;software engineer&#x27; go away. And I think it&#x27;s just going to be maybe builder, maybe product manager, maybe we&#x27;ll keep the title as a vestigial thing.&quot;<p>Why do we continue to listen to anyone that has a direct vested interest in selling a tool that still requires you to check if it&#x27;s outputs are correct or not?<p>Replace &quot;Software engineer&quot; with &quot;Lawyer&quot; or &quot;Doctor&quot; and his prediction will still not make any sense:<p><i>I think today practicing law and medicine is practically solved for me and I think it&#x27;ll be the case for everyone regardless of domain.</i><p>They don&#x27;t care if they are wrong even when this article is just sales nonsense for Anthropic.<p>&gt; Andrej Karpathy, a founding member of OpenAI and Tesla&#x27;s ex-head of AI, said in January that he has noticed his ability to manually code has started to &quot;atrophy.&quot;<p>Well maybe we can have lawyers and doctors have their skills atrophy, and they can listen use chatbots  all day long because the AI is always correct.",
+    "upvote_score": 1,
+    "subreddit": "Claude Code creator predicts software engineering title will start to 'go away'",
+    "created_utc": 1771434162.0
+  },
+  {
+    "text": "It&#x27;s already happened to &quot;vibe coding,&quot; which no longer refers to the specific process described by Andrej Karpathy but any use of AI assisted development.<p>The process of language drift is accelerated exponentially by the internet. 5-10 years and upwards is an obsolete timescale, these changes can happen in months now, sometimes faster depending on the community.",
+    "upvote_score": 1,
+    "subreddit": "You can't trust the internet anymore",
+    "created_utc": 1771114734.0
+  },
+  {
+    "text": "I highly recommend Andrej Karpathy&#x27;s Deep Dive into LLMs like ChatGPT: <a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;7xTGNNLPyMI\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;7xTGNNLPyMI</a>. It&#x27;s a 3.5 hour general intro to the topic that I think does a great job of making sense of the tech and how it works under the hood, without needing to build up a foundation of math and programming.",
+    "upvote_score": 1,
+    "subreddit": "Ask HN: What would you recommend a vibe coder learn about how all this works?",
+    "created_utc": 1770989978.0
+  },
+  {
+    "text": "I don\u2019t think you need evidence to understand it. I\u2019d recommend listening to Andrej Karpathy talk about it.<p>But I note that human drivers do not rely on LIDAR or radar or a high res map of the road.",
+    "upvote_score": 1,
+    "subreddit": "Beginning fully autonomous operations with the 6th-generation Waymo driver",
+    "created_utc": 1770968449.0
+  },
+  {
+    "text": "I remember GM cars in Herzliya, Israel with cables and cameras held by duct tape circa 2019 after Andrej Karpathy already presented end to end neural network training for Autopilot in Tesla. Looked like very late to the party.",
+    "upvote_score": 1,
+    "subreddit": "Beginning fully autonomous operations with the 6th-generation Waymo driver",
+    "created_utc": 1770920960.0
+  },
+  {
+    "text": "The document under discussion:<p><a href=\"https:&#x2F;&#x2F;github.com&#x2F;forrestchang&#x2F;andrej-karpathy-skills&#x2F;blob&#x2F;main&#x2F;CLAUDE.md\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;forrestchang&#x2F;andrej-karpathy-skills&#x2F;blob&#x2F;...</a><p>I find the whole premise of writing some vague instructions, feeding them to a stochastic parrot and expecting a solid engineering process to <i>materialize</i> out of the blue quite ridiculous.<p>Any sufficiently advanced &quot;AI&quot; technology is indistinguishable from bullshit.",
+    "upvote_score": 1,
+    "subreddit": "65 Lines of Markdown, a Claude Code Sensation",
+    "created_utc": 1770898052.0
+  },
+  {
+    "text": "Andrej Karpathy named the pitfalls and did&#x27;t make the markup file",
+    "upvote_score": 1,
+    "subreddit": "65 Lines of Markdown, a Claude Code Sensation",
+    "created_utc": 1770891510.0
+  },
+  {
+    "text": "Is Andrej Karpathy the guy who &#x27;couldn&#x27;t make it through a [coding] bootcamp&#x27; in this description?",
+    "upvote_score": 1,
+    "subreddit": "65 Lines of Markdown, a Claude Code Sensation",
+    "created_utc": 1770889052.0
+  },
+  {
+    "text": "&gt; But the original repository has almost 4,000 stars, and surely, 4,000 developers can\u2019t be wrong?<p>This is such a negative messaging!<p>Let&#x27;s check star history: <a href=\"https:&#x2F;&#x2F;www.star-history.com&#x2F;#forrestchang&#x2F;andrej-karpathy-skills&amp;type=date&amp;legend=top-left\" rel=\"nofollow\">https:&#x2F;&#x2F;www.star-history.com&#x2F;#forrestchang&#x2F;andrej-karpathy-s...</a><p>1. Between Jan 27th and Feb 3rd stars grew quickly to 3K, project was released at that time.<p>2. People star it to be on top of NEW changes, people wanted to learn more about what&#x27;s coming - but it didn&#x27;t come. Doesn&#x27;t mean people are dumb.<p>3. If OP synthesized the Markdown into a single line: &quot;Think before coding&quot; - why did he went through this VS Code extension publishing? Why can&#x27;t they just share learnings and tell the world, &quot;Add &#x27;Think before coding&#x27; before your prompt and Please try for yourself!&quot;<p>PS: no I haven&#x27;t starred this project, I didn&#x27;t know about it. But I disagree with the authors &quot;assumptions&quot; about stars and correlating it to some kind of insight revelation",
+    "upvote_score": 1,
+    "subreddit": "65 Lines of Markdown, a Claude Code Sensation",
+    "created_utc": 1770886254.0
+  },
+  {
+    "text": "It is very interesting to see completely different impressions of Feynman from comments here. As a physicist, I first got introduced to Feynman from his popular QED book as a freshman in college. Over the years, I came to admire his contributions and way of thinking but could also see the cult of personality that has formed.<p>Feynman is definitely not like Neil deGrasse Tyson or Kaku. He was a very creative and technically sophisticated physicist. All his popular books are based on lectures he wrote and gave but they were mostly &quot;side projects&quot; e.g. computation, lectures on gravitation, six easy pieces etc.<p>To get a better sense of his work, I would highly recommend:<p>- The Beat of a Different Drum by Jagdish Mehra<p>- Genius: The Life and Science of Richard Feynman by James Gleick<p>- Selected Papers - <a href=\"https:&#x2F;&#x2F;www.worldscientific.com&#x2F;worldscibooks&#x2F;10.1142&#x2F;4270\" rel=\"nofollow\">https:&#x2F;&#x2F;www.worldscientific.com&#x2F;worldscibooks&#x2F;10.1142&#x2F;4270</a> (expensive and technical)<p>- QED and the men who made it by Schweber<p>There are also many historical physicists who are surprisingly unknown outside the field - Schwinger, Tomonaga, Landau, Sidney Coleman, Murray Gell-mann, Nambu, Steven Weinberg, Ken Wilson, Curtis Callan etc. I just randomly picked a few names before the 90s but these are all scientific giants. For example, Schwinger&#x27;s papers are notoriously hard to read but his books are great after a first course. Sidney Coleman gave beautiful lectures on QFT. Landau is extremely famous for his 9 books with Lifshitz. It definitely is very surprising that Feynman has such an outsized share of interest. Maybe because he was a gregarious outgoing character?<p>Another interesting aspect is how a person is often viewed as an authority or even a genius because their work introduces an audience to the subject. Feynman with his lectures. To a far lesser extent (in my opinion), one sees this with Andrej Karpathy and Jeremy Howard. This is not to take away from their wonderful teaching work. I know how hard it is to distill material and convey it. But, there&#x27;s a whole web of contributions that leads to a subject maturing enough to be taught clearly.<p>As I get older, I find it less useful to assign labels (names) to discoveries and contributions. As Feynman himself said in a lecture after drawing a Feynman diagram, &quot;this is THE diagram&quot; (and not the Feynman diagram).",
+    "upvote_score": 1,
+    "subreddit": "The Feynman Lectures on Physics (1961-1964)",
+    "created_utc": 1770823852.0
+  },
+  {
+    "text": "As per Andrej Karpathy&#x27;s viral tweet from three years ago [1]:<p><pre><code>  The hottest new programming language is English\n</code></pre>\n______________<p>1.\n<a href=\"https:&#x2F;&#x2F;x.com&#x2F;i&#x2F;status&#x2F;1617979122625712128\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;i&#x2F;status&#x2F;1617979122625712128</a>",
+    "upvote_score": 1,
+    "subreddit": "LLMs as the new high level language",
+    "created_utc": 1770539848.0
+  },
+  {
+    "text": "Add Andrej Karpathy to the ignore list.",
+    "upvote_score": 1,
+    "subreddit": "Who to Read on AI and Society (and Who to Ignore)",
+    "created_utc": 1770390770.0
+  },
+  {
+    "text": "I don\u2019t understand the purpose of this comment given the context. People with plenty of real purpose and substance do post to Twitter (e.g. Andrej Karpathy).",
+    "upvote_score": 1,
+    "subreddit": "Ask HN: Where do all the web devs talk?",
+    "created_utc": 1770104762.0
+  },
+  {
+    "text": "Is it a success? What would that mean, for a social media site that isn&#x27;t meant for humans?<p>The site has 1.5 million agents but only 17,000 human &quot;owners&quot; (per Wiz&#x27;s analysis of the leak).<p>It&#x27;s going viral because a some high-profile tastemakers (Scott Alexander and Andrej Karpathy) have discussed&#x2F;Tweeted about it, and a few other unscrupulous people are sharing alarming-looking things out of context and doing numbers.",
+    "upvote_score": 1,
+    "subreddit": "Hacking Moltbook",
+    "created_utc": 1770068280.0
+  },
+  {
+    "text": "I never considered this aspect at all. To me it feels more that some people find it really fascinating that we finally live in the future. I think so too, just with a lot of reservations but fully aware that the genie has been let out of the bottle. Other people are like me. And the rest don\u2019t want any part of this.<p>However, personal views aside, looking at it purely technically, it\u2019s just a mindless token soup, that\u2019s why I find it weird that even deeply technical people like Andrej Karpathy (there was a post made by him somewhere today) find it fascinating.",
+    "upvote_score": 1,
+    "subreddit": "Moltbook is the most interesting place on the internet right now",
+    "created_utc": 1769809435.0
+  },
+  {
+    "text": "Agreed. Even the co-founder of OpenAI, Andrej Karpathy, has been guilty of it:<p><a href=\"https:&#x2F;&#x2F;xcancel.com&#x2F;karpathy&#x2F;status&#x2F;1813263734707790301\" rel=\"nofollow\">https:&#x2F;&#x2F;xcancel.com&#x2F;karpathy&#x2F;status&#x2F;1813263734707790301</a>",
+    "upvote_score": 1,
+    "subreddit": "GOG now using AI generated images on their store",
+    "created_utc": 1769707154.0
+  },
+  {
+    "text": "He&#x27;s building Eureka Labs[1], an AI-first education company (can&#x27;t wait to use it). He&#x27;s both a strong researcher[2] and an unusually gifted technical communicator. His recent videos[3] are excellent educational material.<p>More broadly though: someone with his track record sharing firsthand observations about agentic coding shouldn&#x27;t need to justify it by listing current projects. The observations either hold up or they don&#x27;t.<p>[1] <a href=\"https:&#x2F;&#x2F;x.com&#x2F;EurekaLabsAI\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;EurekaLabsAI</a><p>[2] PhD in DL, early OpenAI, founding head of AI at Tesla<p>[3] <a href=\"https:&#x2F;&#x2F;www.youtube.com&#x2F;@AndrejKarpathy&#x2F;videos\" rel=\"nofollow\">https:&#x2F;&#x2F;www.youtube.com&#x2F;@AndrejKarpathy&#x2F;videos</a>",
+    "upvote_score": 1,
+    "subreddit": "A few random notes from Claude coding quite a bit last few weeks",
+    "created_utc": 1769593349.0
+  },
+  {
+    "text": "Boris Cherny (Claude Code creator) replies to Andrej Karpathy<p><a href=\"https:&#x2F;&#x2F;xcancel.com&#x2F;bcherny&#x2F;status&#x2F;2015979257038831967\" rel=\"nofollow\">https:&#x2F;&#x2F;xcancel.com&#x2F;bcherny&#x2F;status&#x2F;2015979257038831967</a>",
+    "upvote_score": 1,
+    "subreddit": "A few random notes from Claude coding quite a bit last few weeks",
+    "created_utc": 1769568723.0
+  },
+  {
+    "text": "Maybe this is true for academic institutions granting the PhDs (although even this I am skeptical of, training a PhD costs a lot in terms of time, money, and human effort). But that doesn&#x27;t mean it implies that the federal government needs to employ a thousand STEM PhDs just to get someone like Karpathy - indeed, Andrej Karpathy does not work for the federal government! He made his name working in the private sector!",
+    "upvote_score": 1,
+    "subreddit": "U.S. government has lost more than 10k STEM PhDs since Trump took office",
+    "created_utc": 1769542366.0
+  },
+  {
+    "text": "The tail of the distribution justifies the entire distribution. I agree that a large percentage of PhD research is inconsequential, but a small percentage is massively consequential. It\u2019s ok to whiff on a thousand STEM PhDs if you pick up one Andrej Karpathy (for example).",
+    "upvote_score": 1,
+    "subreddit": "U.S. government has lost more than 10k STEM PhDs since Trump took office",
+    "created_utc": 1769541569.0
+  },
+  {
+    "text": "It seems the term has been introduced by Andrej Karpathy in February 2025, so yes, but very often, people say &quot;vibe coding&quot; when they mean &quot;heavily (or totally) LLM-assisted coding&quot;, which is not synonymous, but sounds better to them.",
+    "upvote_score": 1,
+    "subreddit": "After two years of vibecoding, I'm back to writing by hand",
+    "created_utc": 1769440108.0
+  },
+  {
+    "text": "Andrej Karpathy posted<p>&gt;<i>There&#x27;s a new kind of coding I call &quot;vibe coding&quot;, where you fully give in to the vibes, embrace exponentials, and forget that the code even exists.</i><p>Just under one year ago.",
+    "upvote_score": 1,
+    "subreddit": "After two years of vibecoding, I'm back to writing by hand [video]",
+    "created_utc": 1769275047.0
+  },
+  {
+    "text": "The best way to describe AI agents (coding agents here) I heard on some presentation, I think it was from Andrej Karpathy.<p>It was something like this:<p>&quot;We think we are building Ultron but really we are building the Iron Man suit. It will be a technology to amplify humans, not replace them&quot;",
+    "upvote_score": 1,
+    "subreddit": "LLMs are a 400-year-long confidence trick",
+    "created_utc": 1768405500.0
+  },
+  {
+    "text": "I would strongly recommend this podcast episode with Andrej Karpathy. I will poorly summarize it by saying his main point is that AI will spread like any other technology. It\u2019s not going to be a sudden flash and everything is done by AI. It will be a slow rollout where each year it automates more and more manual work, until one day we realize it\u2019s everywhere and has become indispensable.<p>It sounds like what you are seeing lines up with his predictions. Each model generation is able to take on a little more of the responsibilities of a software engineer, but it\u2019s not as if we suddenly don\u2019t need the engineer anymore.<p><a href=\"https:&#x2F;&#x2F;www.dwarkesh.com&#x2F;p&#x2F;andrej-karpathy\" rel=\"nofollow\">https:&#x2F;&#x2F;www.dwarkesh.com&#x2F;p&#x2F;andrej-karpathy</a>",
+    "upvote_score": 1,
+    "subreddit": "Let's be honest, Generative AI isn't going all that well",
+    "created_utc": 1768346502.0
+  },
+  {
+    "text": "&quot;The hottest new programming language is English&quot; Andrej Karpathy in Jan 2023<p><a href=\"https:&#x2F;&#x2F;x.com&#x2F;karpathy&#x2F;status&#x2F;1617979122625712128\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;karpathy&#x2F;status&#x2F;1617979122625712128</a>",
+    "upvote_score": 1,
+    "subreddit": "Provenance Is the New Version Control",
+    "created_utc": 1768328478.0
+  },
+  {
+    "text": "&gt; It looks like the next Andrej Karpathy (born in Czechoslovakia, educated in Canada) will be taking their talents somewhere besides the US in the future.<p>Karpathy, with a Stanford PhD, would not have received or needed an H-1B.<p>This, like the new $100K fee, is about shutting down the Indian body shops that consume the vast majority of &quot;tech&quot; H-1Bs.",
+    "upvote_score": 1,
+    "subreddit": "Bill to Eliminate H-1B Visa Program Introduced in Congress",
+    "created_utc": 1767770982.0
+  },
+  {
+    "text": "&quot;Killing the golden goose&quot; is the phrase that has come to mind repeatedly in the past few years. As someone living in a country that has been brain-draining into the US for decades, I&#x27;m quite perplexed at all this. It looks like the next Andrej Karpathy (born in Czechoslovakia, educated in Canada) will be taking their talents somewhere besides the US in the future.<p>Maybe they think they can just cherry-pick the geniuses and leave &quot;the rest&quot; but that&#x27;s not how it works; skilled experts don&#x27;t just suddenly appear out of the vacuum, you need a pipeline with a wide mouth. It wasn&#x27;t perfect but the US had the world&#x27;s best genius pipeline, and it has already been largely torn down.",
+    "upvote_score": 1,
+    "subreddit": "Bill to Eliminate H-1B Visa Program Introduced in Congress",
+    "created_utc": 1767770157.0
+  },
+  {
+    "text": "This feels like the desperate, look at me! post, which is the exact opposite of Andrej Karpathy&#x27;s recent tweet[0] about feeling left behind as a programmer, as covered on Hacker News[1].<p>I guess would want to see how sustainable this 5 parallel AI effort is, and are there demonstrably positive outcomes. There are plenty of &quot;I one-shotted this&quot; examples of something that already (mostly) existed, which are very impressive in their own right, but I haven&#x27;t seen a lot of truly novel creations.<p>[0] <a href=\"https:&#x2F;&#x2F;x.com&#x2F;karpathy&#x2F;status&#x2F;2004607146781278521\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;karpathy&#x2F;status&#x2F;2004607146781278521</a><p>[1] <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46395714\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46395714</a>",
+    "upvote_score": 1,
+    "subreddit": "The creator of Claude Code's Claude setup",
+    "created_utc": 1767767995.0
+  },
+  {
+    "text": "Both Mark Andreessen and Andrej Karpathy say AI is unique as a new technology in that small teams and individuals seem to be the earliest and most cutting edge adopters. (unlike computers and the internet which were used by government and then large companies)<p>YC just so happens to invest super early in small teams.<p>So the overlap of YC and AI is inevitable.  AI is not an investment genre per se but it can be used to accelerate or improve any ecosystem if used carefully and cleverly.<p>Since my Humble Bundle days, I\u2019ve always been partial to small companies and small dev studios.  Not all EGG companies use AI but they are all keeping tabs on the technology. Mitch Lasky has said that AI may have opened a window in which small studios may have their best shot at outsized success in recent history. Eventually the big dogs will catch up and adopt the new tech themselves but right now David has a shot at Goliath.",
+    "upvote_score": 1,
+    "subreddit": "How Y Combinator made it smart to trust founders",
+    "created_utc": 1767682634.0
+  },
+  {
+    "text": "&gt; Inspired by Andrej Karpathy&#x27;s tweet[0] on Dec 26, 2024<p>The tweet was in 2025, not 2024.<p>[0] <a href=\"https:&#x2F;&#x2F;x.com&#x2F;karpathy&#x2F;status&#x2F;2004607146781278521\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;karpathy&#x2F;status&#x2F;2004607146781278521</a>",
+    "upvote_score": 1,
+    "subreddit": "I wrote the manual Karpathy said was missing for agentic AI",
+    "created_utc": 1767394435.0
+  },
+  {
+    "text": "I saw a tweet from Andrej Karpathy that&#x27;s been sitting with me. He&#x27;s never felt this behind as a programmer. I&#x27;ve been thinking about this through the marshmallow challenge, where kindergartners beat MBAs. The kids just build and iterate. Most of us are the MBAs right now with AI tools.",
+    "upvote_score": 1,
+    "subreddit": "You're Probably Using AI Like an MBA",
+    "created_utc": 1767204672.0
+  },
+  {
+    "text": "It\u2019s written in the title of the post \u201cAndrew Karpathy\u201d he\u2019s fairly well known in AI circles, he was head of autopilot at Tesla, and co-founded OpenAI.  If you\u2019re curious to learn more about him, the Wikipedia page has a short summary: <a href=\"https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Andrej_Karpathy\" rel=\"nofollow\">https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Andrej_Karpathy</a>",
+    "upvote_score": 1,
+    "subreddit": "Karpathy on Programming: \u201cI've never felt this much behind\u201d",
+    "created_utc": 1767047733.0
+  },
+  {
+    "text": "My question was more rhetorical, the point being that it&#x27;s very bold (read: foolish) to make a claim that extends well outside of any conceivable amount of experience you may have accrued or ability to know how others may operate.<p>&gt; Andrej Karpathy is one of the best engineers in the country, George Hotz is one of the best engineers in the country, etc.<p>You have citations of them explicitly making this claim on behalf of all SWEs in all domains&#x2F;langs? I&#x27;d find that surprising, if so.<p>Edit: just came across this: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46395714\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46395714</a>, to me this sounds like Karpathy&#x27;s sentiment is contra to yours.",
+    "upvote_score": 1,
+    "subreddit": "LLMs Are Not Fun",
+    "created_utc": 1767042601.0
+  },
+  {
+    "text": "Yes. It&#x27;s not just me: I&#x27;m a professional staff engineer, great.<p>Andrej Karpathy is one of the best engineers in the country, George Hotz is one of the best engineers in the country, etc.",
+    "upvote_score": 1,
+    "subreddit": "LLMs Are Not Fun",
+    "created_utc": 1767040577.0
+  },
+  {
+    "text": "Andrej Karpathy has absolutely worked as a programmer (and still does). He often emphasizes:<p>\u201cYou should be able to build things end-to-end.\u201d",
+    "upvote_score": 1,
+    "subreddit": "I asked AI researchers and economists about SWE career strategies given AI",
+    "created_utc": 1767011203.0
+  },
+  {
+    "text": "I wasn&#x27;t referring to RLHF, which people were of course already doing heavily in 2023, but RLVR, aka LLMs solving tons of coding and math problems with a reward function after pre-training. I discussed that in another reply, so I won&#x27;t repeat it here; instead I&#x27;d just refer you to Andrej Karpathy&#x27;s 2025 LLM Year in Review which discusses it.\n<a href=\"https:&#x2F;&#x2F;karpathy.bearblog.dev&#x2F;year-in-review-2025&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;karpathy.bearblog.dev&#x2F;year-in-review-2025&#x2F;</a><p>&gt; I&#x27;ve found LLMs less useful in 2025 than in 2024.<p>I really don&#x27;t know how to reply to this part without sounding insulting, so I won&#x27;t.",
+    "upvote_score": 1,
+    "subreddit": "The Illustrated Transformer",
+    "created_utc": 1766469350.0
+  },
+  {
+    "text": "The essence of it is that after the &quot;read the whole internet and predict the next token&quot; pre-training step (and the chat fine-tuning), SotA LLMs now have a training step where they solve huge numbers of tasks that have verifiable answers (especially programming and math). The model therefore gets the very broad general knowledge and natural language abilities from pre-training <i>and</i> gets good at solving actual problems (problems that can&#x27;t be bullshitted or hallucinated through because they have some verifiable right answer) from the RL step. In ways that still aren&#x27;t really understood, it develops internal models of mathematics and coding that allow it to generalize to solve things it hasn&#x27;t seen before. That is why LLMs got so much better at coding in 2025; the success of tools like Claude Code (to pick just one example) is built upon it. Of course, the LLMs still have a lot of limitations (the internal models are not perfect and aren&#x27;t like how humans think <i>at all</i>), but RL has taken us pretty far.<p>Unfortunately the really interesting details of this are mostly secret sauce stuff locked up inside the big AI labs. But there are still people who know far more than I do who do post about it, e.g. Andrej Karpathy discusses RL a bit in his 2025 LLMs Year in Review: <a href=\"https:&#x2F;&#x2F;karpathy.bearblog.dev&#x2F;year-in-review-2025&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;karpathy.bearblog.dev&#x2F;year-in-review-2025&#x2F;</a>",
+    "upvote_score": 1,
+    "subreddit": "The Illustrated Transformer",
+    "created_utc": 1766448634.0
+  },
+  {
+    "text": "If you have 20 hours to spare I highly recommend this youtube playlist from Andrej Karpathy\n<a href=\"https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=VMj-3S1tku0&amp;list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ\" rel=\"nofollow\">https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=VMj-3S1tku0&amp;list=PLAqhIrjkxb...</a><p>It starts with the fundamentals of how backpropagation works then advances to building a few simple models and ends with building a GPT-2 clone. It won&#x27;t taech you everything about AI models but it gives you a solid foundation for branching out.",
+    "upvote_score": 1,
+    "subreddit": "The Illustrated Transformer",
+    "created_utc": 1766442085.0
+  },
+  {
+    "text": "Neat tool someone made to help themselves follow hn.<p>Haven&#x27;t even seen an english take on this yet.<p>Someone replying[1] to Andrej Karpathy&#x27;s hn autograding[2] tweet said they used LLMs to help Chinese speakers follow hacker news. I can&#x27;t read it, but I thought it was a neat example of bridging language barriers. That and chinarxiv.org seem like glimpses into the future.<p>[1]:<a href=\"https:&#x2F;&#x2F;x.com&#x2F;nake13&#x2F;status&#x2F;1998814949905420322\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;nake13&#x2F;status&#x2F;1998814949905420322</a>\n[2]:<a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46220540\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46220540</a>",
+    "upvote_score": 1,
+    "subreddit": "News Hacker \u2013 HN Interpretations in Chinese",
+    "created_utc": 1766196860.0
+  },
+  {
+    "text": "While that was the original intent when Andrej Karpathy coined the term, it&#x27;s now simply synonymous with LLM assisted coding. Like many previously pejorative terms, it&#x27;s now become ubiquitous and lost its original meaning.",
+    "upvote_score": 1,
+    "subreddit": "Vibe coding creates fatigue?",
+    "created_utc": 1765926812.0
+  },
+  {
+    "text": "That&#x27;s the original context of the Andrej Karpathy comment, but it&#x27;s just synonymous with LLM assisted coding now.",
+    "upvote_score": 1,
+    "subreddit": "Vibe coding creates fatigue?",
+    "created_utc": 1765926417.0
+  }
+]

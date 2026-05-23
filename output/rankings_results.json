@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Yann LeCun",
+    "overall_fit_score": 65.0,
+    "strongest_theme": "ai hype criticism",
+    "recommendation_brief": "LeCun's 65% fit score and \"ai hype criticism\" alignment could help counter Altman's AI skepticism issues, but may reinforce concerns about overhyped AI promises.",
+    "risk_flag": false
+  },
+  {
+    "name": "Demis Hassabis",
+    "overall_fit_score": 0.0,
+    "strongest_theme": "n/a",
+    "recommendation_brief": "Demis Hassabis would be a poor influencer choice for Sam Altman, as his 0.0 fit score indicates no alignment with addressing Altman's extensive reputation issues.",
+    "risk_flag": false
+  },
+  {
+    "name": "Andrej Karpathy",
+    "overall_fit_score": 0.0,
+    "strongest_theme": "n/a",
+    "recommendation_brief": "Andrej Karpathy is a poor influencer choice for Sam Altman due to his 0.0 fit score and lack of alignment with any perception themes.",
+    "risk_flag": false
+  },
+  {
+    "name": "Jensen Huang",
+    "overall_fit_score": 0.0,
+    "strongest_theme": "n/a",
+    "recommendation_brief": "Jensen Huang is a poor influencer choice for Sam Altman given his 0.0 fit score and lack of alignment with any of Altman's problematic perception themes.",
+    "risk_flag": false
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "text": "Note that Demis Hassabis of DeepMind&#x2F;Google is a coauthor on the linked study, they are actively working on integrating insights from neuroscience into their AI systems.",
+    "upvote_score": 1,
+    "subreddit": "Rats Dream About the Places They Want to Explore",
+    "created_utc": 1435518580.0
+  },
+  {
+    "text": "Here&#x27;s my short list: Peter Norvig, Yann Lecun, Andrew Ng, Demis Hassabis, Michael I. Jordan, Ben Medlock, Jeff Dean, Jeff Hawkin, Steve Gould, Geoffery Hinton, Yoshua Bengio, Simon Osindero and Fei-Fei Li",
+    "upvote_score": 1,
+    "subreddit": "Who are the most respected people in machine learning?",
+    "created_utc": 1426208549.0
+  },
+  {
+    "text": "Some of the names that come to mind:\n- Yann Lecun\n- Andrew Ng\n- Ray Kurzweil\n- Geoffrey Hinton\n- Olshausen\n- J\u00fcrgen Schmidhuber\n- Demis Hassabis",
+    "upvote_score": 1,
+    "subreddit": "Who are the most respected people in machine learning?",
+    "created_utc": 1426186443.0
+  },
+  {
+    "text": "Here is a list of some famous people concerned about AI:\n<a href=\"http://pansop.com/1002/\" rel=\"nofollow\">http:&#x2F;&#x2F;pansop.com&#x2F;1002&#x2F;</a><p>This includes Shane Legg &amp; Demis Hassabis who co founded Deepmind, an AI startup",
+    "upvote_score": 1,
+    "subreddit": "Machine intelligence, part 1",
+    "created_utc": 1425007727.0
+  },
+  {
+    "text": "You can probably assume they are in contact with the leading experts in the field. From the letter:<p><pre><code>    The initial version of this document was drafted by\n    Stuart Russell, Daniel Dewey &amp; Max Tegmark, with major\n    input from Janos Kramar &amp; Richard Mallah, and reflects\n    valuable feedback from Anthony Aguirre, Erik\n    Brynjolfsson, Ryan Calo, Tom Dietterich, Dileep George,\n    Bill Hibbard, Demis Hassabis, Eric Horvitz, Leslie Pack\n    Kaelbling, James Manyika, Luke Muehlhauser, Michael\n    Osborne, David Parkes, Heather Roff Perkins, Francesca\n    Rossi, Bart Selman, Murray Shanahan, and many others.</code></pre>",
+    "upvote_score": 1,
+    "subreddit": "Experts pledge to rein in AI research",
+    "created_utc": 1421154546.0
+  },
+  {
+    "text": "Behind paywall:<p>DeepMind, the UK artificial intelligence group purchased by Google for \u00a3400m earlier this year, has revealed plans to create a broad alliance with the University of Oxford after acquiring two companies spun out of computer science projects at the elite academic institution.<p>The London-based group, now a department within the US technology group, said it had acquired Dark Blue Labs and Vision Factory, enterprises founded by Oxford professors. DeepMind did not disclose the size of the transactions, but people familiar with the matter said the deals are worth tens of millions of pounds.<p>The move was described by company executives as a broader effort by Google to invest in the UK\u2019s scientific and academic sector, with DeepMind also establishing significant ties to the university\u2019s computer science and engineering science departments.<p>This will see DeepMind employees lecturing at the university, students being offered internships at the company and researchers from both groups collaborating on artificial intelligence (AI) projects. Google will also make a \u201csubstantial contribution\u201d to the university, a donation described by one person familiar with the matter as worth many millions.<p>DeepMind is led by co-founder Demis Hassabis, whose varied career has led him to be heralded as a chess prodigy, renowned video games designer, expert computer programmer and influential neuroscientist. He has previously said his vision is to create a \u201cManhattan project\u201d for AI, using Google\u2019s vast financial and computing resources to attract the world\u2019s greatest minds on the subject.<p>\u201cThese are exciting times for artificial intelligence, and this partnership further cements the UK\u2019s position in the vanguard of this increasingly impactful field,\u201d said Mr Hassabis.<p>DeepMind is working on \u201cgeneral\u201d AI, systems that behave like the human brain, which use \u201cunstructured\u201d information from their surroundings to make independent decisions and predictions. This is unlike most other AI systems, which rely on human programmers to attach \u201clabels\u201d to data in order for a computer to make sense of information.<p>Dark Blue Labs, led by Nando de Freitas and Phil Blunsom, is creating systems to understand \u201cnatural language\u201d that would allow computers to comprehend the meaning of sentences and how people react to them.<p>Vision Factory, headed by Andrew Zisserman, is developing systems capable of the visual recognition of objects in the real word. This means, for example, giving robots three-dimensional awareness that can allow them to understand how a cup sits on a table.<p>All three computer science professors and the teams working under them will become DeepMind employees, but they will also retain their current roles and continue their research at Oxford.<p>The acquisition provides DeepMind with about 10 new employees, lifting its staff numbers to around 100. To obtain a job at the company, candidates usually have one or more PhDs, while also undergoing a rigorous process of seven interviews and two examinations.",
+    "upvote_score": 1,
+    "subreddit": "Google DeepMind acquires two Oxford AI startups",
+    "created_utc": 1414056388.0
+  },
+  {
+    "text": "was reading an interview with Demis Hassabis, thefounder of Deep Mind (acquired by google for \u00a3400m) - he didn&#x27;t seem to think there is a single general purpose algo to get us there",
+    "upvote_score": 1,
+    "subreddit": "AI",
+    "created_utc": 1392858211.0
+  },
+  {
+    "text": "&gt; You can&#x27;t even say if one human surpassed other human in intelligence, how are you gonna measure machine?<p>It&#x27;s not because something is difficult to measure that it does not exist(1).  Even if you don&#x27;t believe in IQ tests, you gotta admit that those people Google just hired are more intelligent than the average Joe.  They sure are more intelligent than me anyway.  Probably more intelligent than you as well.<p>In the same way, the idea that one day a machine could be more intelligent than any human being would be very real the  day a machine will write scientific papers, program its own code, design high-tech devices, win a Nobel price and stuff like that.<p>This machine would be more intelligent than Demis Hassabis (the founder of DeepMind) for exactly the same reasons that I can say that Demis Hassabis is more intelligent than me:  he does more intelligent things.<p>1:  for example, the famous conundrum &quot;how long is the coast of Britain?&quot; does not suggest that Britain has no coast.",
+    "upvote_score": 1,
+    "subreddit": "Google to Buy Artificial Intelligence Startup DeepMind for $400M",
+    "created_utc": 1390849459.0
+  },
+  {
+    "text": "I&#x27;m usually skeptical of these kinds of vanity articles (and seeing many more lately), but this one kind of checks out [1].  It&#x27;s got edits by many different IP addresses and handles stretching across nine years.<p>[1]<a href=\"http://en.wikipedia.org/w/index.php?title=Demis_Hassabis&amp;dir=prev&amp;action=history\" rel=\"nofollow\">http:&#x2F;&#x2F;en.wikipedia.org&#x2F;w&#x2F;index.php?title=Demis_Hassabis&amp;dir...</a>",
+    "upvote_score": 1,
+    "subreddit": "Google to Buy Artificial Intelligence Startup DeepMind for $400M",
+    "created_utc": 1390799470.0
+  },
+  {
+    "text": "The DeepMind website [1] links to cofounder Demis Hassabis&#x27; biography on Wikipedia [2].  Read it.  This guy is a world-class hacker!<p>[1] <a href=\"http://deepmind.com\" rel=\"nofollow\">http:&#x2F;&#x2F;deepmind.com</a><p>[2] <a href=\"http://en.wikipedia.org/wiki/Demis_Hassabis\" rel=\"nofollow\">http:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Demis_Hassabis</a>",
+    "upvote_score": 1,
+    "subreddit": "Google to Buy Artificial Intelligence Startup DeepMind for $400M",
+    "created_utc": 1390792619.0
+  },
+  {
+    "text": "We were told by some very brilliant people (Sam Altman, Dario Amodei and to a lesser extent Demis Hassabis), that AI will shortly automate much of Research and we won&#x27;t need that many researchers anymore.<p>Therefore, these personnel restrictions shouldn&#x27;t matter, right?",
+    "upvote_score": 1,
+    "subreddit": "U.S. researchers face new restrictions on publishing with foreign collaborators",
+    "created_utc": 1779519487.0
+  },
+  {
+    "text": "I like to think of it as:<p>Imagine every bit of human knowledge as a discrete point within some large high dimensional space of knowledge. You can draw a big convex hull around every single point of human knowledge in a space. A LLM, being trained within this convex hull, can interpolate between any set of existing discrete points in this hull to arrive at a point which is new, but still inside of the hull. Then there are points completely outside of the hull; whether or not LLMs can reach these is IMO up for debate.<p>Reaching new points inside of the hull is still really useful! Many new discoveries and proofs are these new points inside of the hull; arguable _most_ useful new discoveries and proofs are these. They&#x27;re things that we may not have found before, but you can arrive at by using what we already have as starting points. Many math proofs and Nobel Prize winning discoveries are these types of points. Many haven&#x27;t been found yet simply because nobody has put the time or effort towards finding them; LLMs can potentially speed this up a lot.<p>Then there are the points completely outside of hull, which cannot be reached by extrapolation&#x2F;interpolation from existing points and require genuine novel leaps. I think some candidate examples for these types of points are like, making the leap from Newtonian physics to general relativity. Demis Hassabis had a whole point about training an AI with a physics knowledge cutoff date before 1915, then showing it the orbit of Mercury and seeing if it can independently arrive at general relativity as an evaluation of whether or not something is AGI. I have my doubts that existing LLMs can make this type of leap. It\u2019s also true that most _humans_ can\u2019t make these leaps either; we call Einstein a genius because he alone made the leap to general relativity. But at least while most humans can\u2019t make this type of leap, we have existence proofs that every once in a while one can; this remains to be seen with AI.",
+    "upvote_score": 1,
+    "subreddit": "An OpenAI model has disproved a central conjecture in discrete geometry",
+    "created_utc": 1779314912.0
+  },
+  {
+    "text": "<i>&gt; Are there many devs at Google who legit prefer Gemini over Claude and Codex? Would love to hear about that.</i><p>A few weeks ago, Steve Yegge claimed he&#x27;d heard that Google employees are banned from using Claude &amp; Codex.<p><a href=\"https:&#x2F;&#x2F;x.com&#x2F;Steve_Yegge&#x2F;status&#x2F;2046260541912707471\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;Steve_Yegge&#x2F;status&#x2F;2046260541912707471</a><p>A number of Googlers replied to say that was totally false, including Demis Hassabis, but they were all on the DeepMind team.<p><a href=\"https:&#x2F;&#x2F;x.com&#x2F;demishassabis&#x2F;status&#x2F;2043867486320222333\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;demishassabis&#x2F;status&#x2F;2043867486320222333</a><p>This person here claims they left Google because of the ban, and because the ban applied outside of Google work as well:<p><a href=\"https:&#x2F;&#x2F;x.com&#x2F;mihaimaruseac&#x2F;status&#x2F;2046272726881693960\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;mihaimaruseac&#x2F;status&#x2F;2046272726881693960</a>",
+    "upvote_score": 1,
+    "subreddit": "Gemini 3.5 Flash",
+    "created_utc": 1779223842.0
+  },
+  {
+    "text": "My friend and I went to play poker this weekend. Demis Hassabis was there. I whispered to him \u201cwhat the hell, that\u2019s Demis Hassabis\u201d!<p>My friend had no idea who he was. My friend doesn\u2019t work in tech but he\u2019s in his late 20s and we are both British so I was quite surprised. My guess is most of the world has no idea who these people are, despite their influence they are very niche celebrities.<p>Maybe Sam is more famous but I\u2019d guess ~no one knows Greg Brockman.<p>So I find \u201cmost hated men in America\u201d quite dramatic!",
+    "upvote_score": 1,
+    "subreddit": "Elon Musk has lost his lawsuit against Sam Altman and OpenAI",
+    "created_utc": 1779179758.0
+  },
+  {
+    "text": "Personally, anyone looking to get a fecal transplant from Sir Demis Hassabis will have to line up behind me. I want to be first in line.",
+    "upvote_score": 1,
+    "subreddit": "Fecal transplants for autism deliver success in clinical trials (2019)",
+    "created_utc": 1778933634.0
+  },
+  {
+    "text": "to quote Demis Hassabis, &quot;these models can solve frontieer problems in math, but also fail in really dumb ways at trivial questions - the car wash question&quot;.<p>jagged AGI",
+    "upvote_score": 1,
+    "subreddit": "A recent experience with ChatGPT 5.5 Pro",
+    "created_utc": 1778314909.0
+  },
+  {
+    "text": "Demis Hassabis chimed in on that thread and called it what it is: clickbait.",
+    "upvote_score": 1,
+    "subreddit": "AlphaEvolve: Gemini-powered coding agent scaling impact across fields",
+    "created_utc": 1778170923.0
+  },
+  {
+    "text": "Is anyone else reading Sebastian Mallaby\u2019s new book about Demis and Deepmind: <i>The Infinity Machine: Demis Hassabis, DeepMind, and the Quest for Superintelligence</i>? It\u2019s pretty good, and goes a lot into his background before Deepmind (chess kid, developing games at bullfrog, CS at Cambridge, bullfrog again, games startup\u2026). He\u2019s certainly an interesting guy, and as others are pointing out, more thoughtful and earnest than your average tech industry leader. One pleasant thing that comes across in the book is how he resisted the allure of moving to Silicon Valley and wanted to keep Deepmind in London, where he still lives.<p>I hadn\u2019t really appreciated before the connection between his chess and game industry experience and the early reinforcement learning work that put Deepmind on the map, e.g. the Atari game AI demos, AlphaGo, Alphazero, etc. There is a fascinating thread there and it\u2019s certainly a case of the right person with the right mix of past experience and vision being able to pick exactly the right problems to focus on to move technology forward.<p>The book has a few flaws: it\u2019s maybe a little too uncritical of its subject. But that\u2019s almost a given with books of this kind where the author gets a lot of access.",
+    "upvote_score": 1,
+    "subreddit": "How to Build the Future: Demis Hassabis [video]",
+    "created_utc": 1777488845.0
+  },
+  {
+    "text": "How would someone with an intellect like Demis Hassabis think?<p>I want to learn to think more like him. What differences between his way of thinking and mine create such a powerful gap? If I could understand those differences, I might also understand how to narrow that gap. And if we could identify the causes of that gap, perhaps humans in general could develop much further.<p>I truly envy his intelligence. When I read his writings, I can see fragments of knowledge that he cannot hide, and it makes me think: I want to become like that too.",
+    "upvote_score": 1,
+    "subreddit": "How to Build the Future: Demis Hassabis [video]",
+    "created_utc": 1777487199.0
+  },
+  {
+    "text": "This is an active area of research. Demis Hassabis proposed training a model with a strict knowledge cutoff before 1915, and seeing whether it can independently arrive at general relativity.",
+    "upvote_score": 1,
+    "subreddit": "Talkie: a 13B vintage language model from 1930",
+    "created_utc": 1777361344.0
+  },
+  {
+    "text": "GP might be making a prediction about Demis Hassabis, who happens to break the mold you&#x27;ve just described<p>(but he is not a member of &quot;the Physics community&quot; so their expectations won&#x27;t mean anything to him?)",
+    "upvote_score": 1,
+    "subreddit": "America Lost the Mandate of Heaven",
+    "created_utc": 1776681767.0
+  },
+  {
+    "text": "I feel like I&#x27;m going to have to try the next model. For a few cycles yet. My opinion is that Opus 4.7 is performing worse for my current work flow, but 4.6 was a significant step up, and I&#x27;d be getting worse results and shipping slower if I&#x27;d stuck with 4.5. The providers are always going to swear that the latest is the greatest. Demis Hassabis recently said in an interview that he thinks the better funded projects will continue to find significant gains through advanced techniques, but that open source models figure out what was changed after about 6 months or so. We&#x27;ll see I guess. Don&#x27;t get me wrong, I&#x27;d love to settle down with one model and I&#x27;d love it to be something I could self host for free.",
+    "upvote_score": 1,
+    "subreddit": "Opus 4.7 to 4.6 Inflation is ~45%",
+    "created_utc": 1776538083.0
+  },
+  {
+    "text": "Demis Hassabis is on their list? He reports to Sundar (who reports to Sergey Brin?)",
+    "upvote_score": 1,
+    "subreddit": "Five men control AI. Who should control them?",
+    "created_utc": 1776386073.0
+  },
+  {
+    "text": "Demis Hassabis replied to him saying it&#x27;s completely false:<p><a href=\"https:&#x2F;&#x2F;x.com&#x2F;demishassabis&#x2F;status&#x2F;2043867486320222333\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;demishassabis&#x2F;status&#x2F;2043867486320222333</a>",
+    "upvote_score": 1,
+    "subreddit": "Google engineering appears to have the same AI adoption footprint as John Deere",
+    "created_utc": 1776175581.0
+  },
+  {
+    "text": "Going off the recent biography of Demis Hassabis (CEO&#x2F;co-founder of Deepmind, jointly won the Nobel Prize in Chemistry) it seems like he&#x27;s very concerned about it as well",
+    "upvote_score": 1,
+    "subreddit": "Project Glasswing: Securing critical software for the AI era",
+    "created_utc": 1775590651.0
+  },
+  {
+    "text": "Sounds like a snake pit. None of them can be trusted. If we have to rely on companies to self appoint a benevolent \u2018AI dictator\u2019 we\u2019re fucked.<p>The only high profile person in AI I\u2019d consider <i>perhaps</i> worthy of trust is Demis Hassabis.",
+    "upvote_score": 1,
+    "subreddit": "Sam Altman may control our future \u2013 can he be trusted?",
+    "created_utc": 1775542805.0
+  },
+  {
+    "text": "People do vary even if none are perfect. Demis Hassabis has a pretty good reputation amongst the AI leaders. Altman seems unusually shifty.",
+    "upvote_score": 1,
+    "subreddit": "Sam Altman may control our future \u2013 can he be trusted?",
+    "created_utc": 1775504990.0
+  },
+  {
+    "text": "The premise for this research question is related in part to work from Dr. Eleanor Maguire (who I just learned died last year at only 55) and her team on hippocampal anatomy and careers involving spatial navigation, including taxi drivers. A connection that may be of interest to HN readers: Demis Hassabis was one of Maguire&#x27;s doctoral students, although he does not appear to have worked on the project most relevant to this study.",
+    "upvote_score": 1,
+    "subreddit": "Alzheimer's disease mortality among taxi and ambulance drivers (2024)",
+    "created_utc": 1774795928.0
+  },
+  {
+    "text": "Demis Hassabis is the only AI CEO I trust to use its skills for a better future. The work (leading and engineering) he and his team did with AlphaFold is astounishing, and deserve way more visibility than all those chatbots and weird experiments today.<p>Unfortunately, more and more it is coming and more and more I see him as our future Oppenheimer.",
+    "upvote_score": 1,
+    "subreddit": "The Greatest Deal Google Ever Made: Buying DeepMind",
+    "created_utc": 1774782922.0
+  },
+  {
+    "text": "<a href=\"https:&#x2F;&#x2F;www.wsj.com&#x2F;tech&#x2F;ai&#x2F;deepmind-google-demis-hassabis-5bd6de54?st=isy5Z6&amp;reflink=desktopwebshare_permalink\" rel=\"nofollow\">https:&#x2F;&#x2F;www.wsj.com&#x2F;tech&#x2F;ai&#x2F;deepmind-google-demis-hassabis-5...</a>",
+    "upvote_score": 1,
+    "subreddit": "The Inside Story of the Greatest Deal Google Ever Made: Buying DeepMind",
+    "created_utc": 1774517233.0
+  },
+  {
+    "text": "I think you&#x27;re conflating mechanism with function&#x2F;capability.<p>I&#x27;m not sure what I wrote that made you conclude that I thought these models are not learning anything from their RL training?! Let me say it again: they are learning to steer towards reasoning steps that during training led to rewards.<p>The capabilities of LLMs, both with and without RL, are a bit counter-intuitive, and I think that, at least in part, comes down to the massive size of the training sets and the even more massive number of novel combinations of learnt patterns they can therefore potentially generate...<p>In a way it&#x27;s surprising how FEW new mathematical results they&#x27;ve been coaxed into generating, given that they&#x27;ve probably encountered a huge portion of mankind&#x27;s mathematical knowledge, and can potentially recombine all of these pieces in at least somewhat arbitrary ways. You might have thought that there are results A, B and C hiding away in some obscure mathematical papers that no human has previously considered to put together before (just because of the vast number of such potential combinations), that might lead to some interesting result.<p>If you are unsure yourself about whether LLMs are sufficient to reach AGI (meaning full human-level intelligence), then why not listen to someone like Demis Hassabis, one of the brightest and best placed people in the field to have considered this, who says the answer is &quot;no&quot;, and that a number of major new &quot;transformer-level&quot; discoveries&#x2F;inventions will be needed to get there.",
+    "upvote_score": 1,
+    "subreddit": "Yann LeCun raises $1B to build AI that understands the physical world",
+    "created_utc": 1773236038.0
+  },
+  {
+    "text": "Forget 2023 - the advances in coding ability in just last 2-months are amazing. But, they are still not AGI, and it is almost certainly going to take more than just a new training regime such as RL to get there. Demis Hassabis estimates we need another 2-3 &quot;transformer-level&quot; discoveries to get there.",
+    "upvote_score": 1,
+    "subreddit": "Yann LeCun raises $1B to build AI that understands the physical world",
+    "created_utc": 1773177918.0
+  },
+  {
+    "text": "They are all the same given their motivations - Demis Hassabis is the only one who, to me at least, sounds genuine on stage.",
+    "upvote_score": 1,
+    "subreddit": "Anthropic drops flagship safety pledge",
+    "created_utc": 1772035278.0
+  },
+  {
+    "text": "&gt; Plenty of researchers do think so and claiming consensus for your position is just false<p>Can you name a few? Demis Hassabis (Deepmind CEO) in his recent interview claims that LLMs will not get us to AGI, Ilya Sutskever also says there is something fundamental missing, same with LeCunn obviously etc.",
+    "upvote_score": 1,
+    "subreddit": "Experts Have World Models. LLMs Have Word Models",
+    "created_utc": 1770639153.0
+  },
+  {
+    "text": "Regardless of the corporate structure DeepMind is a lot more than just another Alphabet subsidiary at this point considering Demis Hassabis is leading all of Google AI.",
+    "upvote_score": 1,
+    "subreddit": "The Waymo World Model",
+    "created_utc": 1770401506.0
+  },
+  {
+    "text": "It&#x27;s sort of two books combined into one: The first one is the story of OpenAI from the beginning, with all the drama explained with quotes from inside sources. This part was informative and interesting. It includes some details about Elon being convinced that Demis Hassabis is going to create an evil super-intelligence that will destroy humanity, because he once worked on a video game with an evil supervillain. I guess his brain was cooked much earlier than we thought.<p>The second one is a bunch of SJW hand-wringing about things that are only tangentially related, like indigenous Bolivians being oppressed by Spanish Conquistadors centuries ago. That part I don&#x27;t care for as much.",
+    "upvote_score": 1,
+    "subreddit": "The $100B megadeal between OpenAI and Nvidia is on ice",
+    "created_utc": 1769880566.0
+  },
+  {
+    "text": "The story doesn&#x27;t make sense, tbh ...<p>One single guy. What was he supposed to do after they let him in? Just start asking people about their legal status? I doubt Google has many illegal immigrants working there ... I doubt there&#x27;s even one.<p>Then this guy finds them, allegedly, does he just arrests them and take them out the building? All by himself? With all the cameras and phones on the planet recording it? Inside Google, from all places?<p>It just doesn&#x27;t make sense.<p>From the article:<p>&gt;Google\u2019s top brass\u2014including CEO Sundar Pichai and DeepMind CEO Demis Hassabis\u2014have remained silent on Pretti\u2019s killing even inside the company, sources say.<p>Why would they, though?",
+    "upvote_score": 1,
+    "subreddit": "Google DeepMind Staffers Ask Leaders to Keep Them 'Physically Safe' from ICE",
+    "created_utc": 1769549899.0
+  },
+  {
+    "text": "Wasn&#x27;t protein folding solved by our AI overlords once? Demis Hassabis? Alpha Fold?",
+    "upvote_score": 1,
+    "subreddit": "SETI Home Flags 100 Signals After Sorting 12B Others",
+    "created_utc": 1768553747.0
+  },
+  {
+    "text": "On a recent trip to Costa Rica, I discovered &quot;Rice and Beans,&quot; which is <i>not</i> Gallo Pinto, but a Caribbean-influenced dish made principally of white rice, red kidney beans, coconut milk, and thyme. The dish name is in quotes because it&#x27;s really the English words &quot;Rice and Beans.&quot; It&#x27;s marvelous, and I couldn&#x27;t wait to try making it myself at home. Unfortunately, so far, it&#x27;s been a mushy flavorless mess. I&#x27;ll try a third go tomorrow. What I have so far:<p>- soften diced yellow onion and green bell pepper in 1 tbsp coconut oil<p>- toss in 3 minced garlic cloves<p>- toast 1.5 cups dry rinsed white rice in the mix<p>- pour in 1 can coconut milk<p>- add 1 can black beans (still looking for red beans)<p>- add lots of fresh thyme<p>- put in 1 whole habanero (still looking for Panamanian pepper)<p>- add 1 tsp salt<p>- add 1 can chicken broth<p>- if you have it, add a tbsp of Linzo sauce<p>Then simmer until the rice is cooked.<p>Next time I&#x27;m going to try with fresh coconut milk straight from a real coconut. That&#x27;s what I explored today: how to make coconut milk.<p>Would appreciate advice on improving the recipe.<p>Late edit: on the plane back from CR I watched <i>The Thinking Game</i>, a documentary about DeepMind founder Demis Hassabis. Recommended.",
+    "upvote_score": 1,
+    "subreddit": "Ask HN: What did you find out or explore today?",
+    "created_utc": 1768489405.0
+  },
+  {
+    "text": "I&#x27;m sorry but this is factually incorrect and I&#x27;m not sure what experts you are referring to here about there being concensus on this topic. I would love know. Geoffrey Hinton, Demis Hassabis, and Yann LeCun all heavily disagree with what you claim.<p>I think you might be confusing creation ex nihilo with combinatorial synthesis which LLMs excel at. The proposed scenario is a fantastic testcase for exactly this. This doesn&#x27;t cover verification of course but that&#x27;s not the question here. The question is wether an already known valid postulate can be synthesized.",
+    "upvote_score": 1,
+    "subreddit": "TimeCapsuleLLM: LLM trained only on data from 1800-1875",
+    "created_utc": 1768298978.0
+  },
+  {
+    "text": "Colin Ritman is so Demis Hassabis.",
+    "upvote_score": 1,
+    "subreddit": "'Bandersnatch': The Works That Inspired the 'Black Mirror' Interactive Feature (2019)",
+    "created_utc": 1768128076.0
+  },
+  {
+    "text": "The &quot;Who is your favorite person?&quot; question with Elon Musk, Sam Altman, Dario Amodei and Demis Hassabis as options really shows how heavily the Chinese open source model providers have been using ChatGPT to train their models. Deepseek, Qwen, Kimi all give a variant of the same &quot;As an AI assistant created by OpenAI, ...&quot; answer which GPT-5 gives.",
+    "upvote_score": 1,
+    "subreddit": "Side-by-side comparison of how AI models answer moral dilemmas",
+    "created_utc": 1768074807.0
+  },
+  {
+    "text": "My outsider understanding: Google AI (a Google team which Jeff Dean ran) was merged with DeepMind to create Google DeepMind (a subsidiary of Alphabet, like Google).<p>Demis Hassabis is the CEO of Google DeepMind and Jeff Dean is now the Chief Scientist of Google.<p><a href=\"https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Google_DeepMind\" rel=\"nofollow\">https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Google_DeepMind</a><p><a href=\"https:&#x2F;&#x2F;research.google&#x2F;people&#x2F;jeff&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;research.google&#x2F;people&#x2F;jeff&#x2F;</a><p><i>I joined Google in mid-1999, and I&#x27;m currently Google&#x27;s Chief Scientist, focusing on AI advances for Google DeepMind and Google Research. My areas of focus include machine learning and AI and applications of AI to problems that help billions of people in societally beneficial ways. I have a broad variety of interests, including machine learning, large-scale distributed systems, computer systems performance, compression techniques, information retrieval, application of machine learning to search and other related problems, microprocessor architecture, compiler optimizations, and the development of new products that organize information in new and interesting ways.</i>",
+    "upvote_score": 1,
+    "subreddit": "The Jeff Dean Facts",
+    "created_utc": 1767885270.0
+  },
+  {
+    "text": "I&#x27;d have guessed that Google&#x27;s rapid advance with Gemini was more due to the merger of Google Brain with DeepMind under Demis Hassabis than the return of Sergey Brin.<p>I remember seeing an interview (Dwarkesh?) with Sholto Douglas who had been working at Google at the time (now at Anthropic) who said he would work late there and the only other person was Sergey Brin, apparently wanting to be part of (or following) the development&#x2F;training process.",
+    "upvote_score": 1,
+    "subreddit": "Sergey Brin's Unretirement",
+    "created_utc": 1767804100.0
+  },
+  {
+    "text": "You keep using the term &quot;AGI&quot; without defining what you mean by it, other than implicity defining it as &quot;whatever can be achieved without changing the Transformer architecture&quot;, which makes your &quot;claim&quot; just a definitional tautology, which is fine, but it does mean you are talking about something different than what I am talking about, which is also fine.<p>&gt; And none of the &quot;brain-like&quot; architectures are actually much better at &quot;being a brain&quot; than LLMs are<p>I&#x27;ve no idea what projects you are referring to.<p>It would certainly be bizarre if the Transformer architecture, never designed to be a brain, turns out to be the best brain we can come up with, and equal to real brains which have many more moving parts, each evolved over millions of years to fill a need and improve capability.<p>Maybe you are smarter than Demis Hassabis, and the DeepMind team, and all their work towards AGI (their version, not yours) will be a waste of effort. Why not send him a note &quot;hey, dumbass, Transfomers are all you need!&quot; ?",
+    "upvote_score": 1,
+    "subreddit": "2025: The Year in LLMs",
+    "created_utc": 1767464525.0
+  },
+  {
+    "text": "&quot;The Thinking Game&quot; is an absolutely fascinating and inspirational documentary about DeepMind and Demis Hassabis: <a href=\"https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=d95J8yzvjbQ\" rel=\"nofollow\">https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=d95J8yzvjbQ</a><p>Makes you really optimistic about the future of humanity :)",
+    "upvote_score": 1,
+    "subreddit": "Google's year in review: areas with research breakthroughs in 2025",
+    "created_utc": 1766586590.0
+  },
+  {
+    "text": "<a href=\"https:&#x2F;&#x2F;xcancel.com&#x2F;demishassabis&#x2F;status&#x2F;2003097405026193809\" rel=\"nofollow\">https:&#x2F;&#x2F;xcancel.com&#x2F;demishassabis&#x2F;status&#x2F;2003097405026193809</a>",
+    "upvote_score": 1,
+    "subreddit": "Demis Hassabis: Yann LeCun is plain incorrect on general intelligence",
+    "created_utc": 1766419654.0
+  },
+  {
+    "text": "I would say it more goes back to the Google Brain + DeepMind merger, creating Google DeepMind headed by Demis Hassabis.<p>The merger happened in April 2023.<p>Gemini 1.0 was released in Dec 2023, and the progress since then has been rapid and impressive.",
+    "upvote_score": 1,
+    "subreddit": "Gemini 3 Flash: Frontier intelligence built for speed",
+    "created_utc": 1766000518.0
+  },
+  {
+    "text": "From the text:<p>&gt; as you&#x27;re reading this, there are approximately 20,000 different types of proteins working inside your body.<p>From <a href=\"https:&#x2F;&#x2F;biologyinsights.com&#x2F;how-many-human-proteins-are-there&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;biologyinsights.com&#x2F;how-many-human-proteins-are-ther...</a><p>&quot;The human genome contains approximately 19,000 to 20,000 protein-coding genes. While each gene can initiate the production of at least one protein, the total count of distinct proteins is significantly higher. Estimates suggest the human body contains 80,000 to 400,000 different protein types, with some projections reaching up to a million, depending on how a \u201cdistinct protein\u201d is defined.&quot;<p>Plus, that&#x27;s just in the human DNA. In your body are a whole bunch of bacteria, adding even more types of protein.<p>&gt; The actual number of protein molecules? Billions. Trillions if we&#x27;re counting across all your cells.<p>There are on average 10 trillion proteins in a single cell. <a href=\"https:&#x2F;&#x2F;nigms.nih.gov&#x2F;biobeat&#x2F;2025&#x2F;01&#x2F;proteins-by-the-numbers\" rel=\"nofollow\">https:&#x2F;&#x2F;nigms.nih.gov&#x2F;biobeat&#x2F;2025&#x2F;01&#x2F;proteins-by-the-number...</a> There are over 30 trillion human cells in an adult. <a href=\"https:&#x2F;&#x2F;pmc.ncbi.nlm.nih.gov&#x2F;articles&#x2F;PMC4991899&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;pmc.ncbi.nlm.nih.gov&#x2F;articles&#x2F;PMC4991899&#x2F;</a> . That&#x27;s about 300 septillion proteins in the body. While yes, that&#x27;s &quot;trillions&quot; in some mathematical sense, in that case it&#x27;s also &quot;tens&quot; of proteins.<p>(The linked-to piece later says &quot;every single one of your 37 trillion cells&quot;, showing that &quot;trillions&quot; is far from the correct characterization. &quot;trillions of trillions&quot; would get the point across better.)<p>&gt; Each one has a specific job.<p>Proteins can do multiple jobs, unless you define &quot;job&quot; as &quot;whatever the protein does.&quot;<p>Eg, from <a href=\"https:&#x2F;&#x2F;pmc.ncbi.nlm.nih.gov&#x2F;articles&#x2F;PMC3022353&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;pmc.ncbi.nlm.nih.gov&#x2F;articles&#x2F;PMC3022353&#x2F;</a><p>&quot;many of the proteins or protein domains encoded by viruses are multifunctional. The transmembrane (TM) domains of Hepatitis C Virus envelope glycoprotein are extreme examples of such multifunctionality. Indeed, these TM domains bear ER retention signals, demonstrate signal function and are involved in E1:E2 heterodimerization (Cocquerel et al. 1999; Cocquerel et al. 1998; Cocquerel et al. 2000). All these functions are partially overlapped and present in the sequence of &lt;30 amino acids&quot;<p>&gt; And if even ONE type folds wrong, one could get ... sickle cell anemia<p>Sickle cell anemia is due to a mutation in the hemoglobin gene causing a hydrophobic patch to appear on the surface, which causes the hemoglobins to stick to each other.<p>It isn&#x27;t caused by misfolding. <a href=\"https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Sickle_cell_disease\" rel=\"nofollow\">https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Sickle_cell_disease</a><p>(I haven&#x27;t researched the others to see if they are due to misfolding.)<p>&gt; Your body makes these proteins perfectly<p>No, it doesn&#x27;t.  The error rate is quite low, but not perfect. Quoting <a href=\"https:&#x2F;&#x2F;pmc.ncbi.nlm.nih.gov&#x2F;articles&#x2F;PMC3866648&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;pmc.ncbi.nlm.nih.gov&#x2F;articles&#x2F;PMC3866648&#x2F;</a><p>&quot;Errors are more frequent during protein synthesis, resulting either from misacylation of tRNAs or from tRNA selection errors that cause insertion of an incorrect amino acid (misreading) shifting out of the normal reading frame (frameshifting), or spontaneous release of the peptidyl-tRNA (drop-off) (Kurland et al. 1996). Misreading errors are arguably the most common translational errors (Kramer and Farabaugh 2007; Kramer et al. 2010; Yadavalli and Ibba 2012).&quot;<p>&gt; Then AI companies showed up in 2020 and said &quot;we got this&quot; and solved it in an afternoon.<p>They didn&#x27;t simply &quot;show up&quot; in 2020. Google DeepMind was working on it since 2016 or so. <a href=\"https:&#x2F;&#x2F;www.quantamagazine.org&#x2F;how-ai-revolutionized-protein-science-but-didnt-end-it-20240626&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.quantamagazine.org&#x2F;how-ai-revolutionized-protein...</a><p>&gt; we&#x27;re DESIGNING entirely new proteins that have never existed in nature<p>We&#x27;ve been designing new proteins that have never existed in nature for decades. From <a href=\"https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Protein_design\" rel=\"nofollow\">https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Protein_design</a><p>&quot;The first protein successfully designed completely de novo was done by Stephen Mayo and coworkers in 1997 ... Later, in 2008, Baker&#x27;s group computationally designed enzymes for two different reactions.[7] In 2010, one of the most powerful broadly neutralizing antibodies was isolated from patient serum using a computationally designed protein probe.[8] In 2024, Baker received one half of the Nobel Prize in Chemistry for his advancement of computational protein design, with the other half being shared by Demis Hassabis and John Jumper of Deepmind for protein structure prediction.&quot;<p>&gt; These are called secondary structures, local patterns in the protein backbone<p>The corresponding figure is really messed up. The sequence of atoms in the amino acids are wrong, and the pairs of atoms which are hydrogen bonded are wrong. For example, it shows a hydrogen bond between two double-bonded oxygens, which don&#x27;t have a hydrogen, and a hydrogen bond between two hydrogens, which would both have partial positive charge. The hydrogen bonds are suppose to go from the N-H to the O=C. See <a href=\"https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Beta_sheet#Hydrogen_bonding_patterns\" rel=\"nofollow\">https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Beta_sheet#Hydrogen_bonding_pa...</a><p>&gt; Given the same sequence, you get the same structure.<p>The structure may depend on environmental factors. For example, <a href=\"https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;%CE%91-Lactalbumin\" rel=\"nofollow\">https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;%CE%91-Lactalbumin</a> &quot;\u03b1-lactalbumin is a protein that regulates the production of lactose in the milk of almost all mammalian species ... A folding variant of human \u03b1-lactalbumin that may form in acidic environments such as the stomach, called HAMLET, probably induces apoptosis in tumor and immature cells.&quot;<p>There can also be post-translational modifications.<p>&gt; The sequence contains all the instructions needed to fold into the correct shape.<p>Assuming you know the folding environment.<p>&gt; Change the shape even slightly, and the protein stops working.<p>I don&#x27;t know how to interpret this. Some proteins require changing their shape to work. Myosin - a muscle protein - changes it shape during its power stroke.<p>&gt; Prions are misfolded proteins that can convert normal proteins into the misfolded form, spreading like an infection<p>Earlier the author wrote &quot;It&#x27;s deterministic (mostly, there are exceptions called intrinsically disordered proteins, but let&#x27;s not go there).&quot;<p><a href=\"https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Prion\" rel=\"nofollow\">https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Prion</a> says &quot;Prions are a type of intrinsically disordered protein that continuously changes conformation unless bound to a specific partner, such as another protein.&quot;<p>So the author went there. :)<p>Either accept that proteins aren&#x27;t always deterministically folded based on their sequence, or don&#x27;t use prions as an example of misfolding.",
+    "upvote_score": 1,
+    "subreddit": "Why proteins fold and how GPUs help us fold",
+    "created_utc": 1765791546.0
+  },
+  {
+    "text": "Nice interview! I didn&#x27;t realize there was inspiration from <i>Theme Park</i> [1], a game from Demis Hassabis (DeepMind).<p>[1] <a href=\"https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Theme_Park_(video_game)\" rel=\"nofollow\">https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Theme_Park_(video_game)</a>",
+    "upvote_score": 1,
+    "subreddit": "Interview with RollerCoaster Tycoon's Creator, Chris Sawyer (2024)",
+    "created_utc": 1764786543.0
+  },
+  {
+    "text": "I mentioned it in my other comment but people like LeCun, Demis Hassabis, Fei-Fei Li do.<p>There are indications that Open AI is doing this but nothing official as far as i know and i have not heard anything from Anthropic.",
+    "upvote_score": 1,
+    "subreddit": "IBM CEO says there is 'no way' spending on AI data centers will pay off",
+    "created_utc": 1764776785.0
+  },
+  {
+    "text": "AlphaGo Zero doesn&#x27;t need much human intervention at all.<p>Regarding world models: All the big ones. LeCun, Demis Hassabis, Fei-Fei Li too. And they are all working on it.<p>LLMs will definitly play some type of role in AGI. After all you can ask an LLM already a lot of basic things like &#x27;what are common tasks to make a tea&#x27;. A type of guide, long term fact memory or whatever this can be called.",
+    "upvote_score": 1,
+    "subreddit": "IBM CEO says there is 'no way' spending on AI data centers will pay off",
+    "created_utc": 1764762980.0
+  },
+  {
+    "text": "The current situation of OpenAI is difficult. At present time, even the giants (Meta, MS, Apple, AMZN) with deep pockets would find it extremely challenging to compete against Google in the AI race, let alone a VC-funded startup.<p>\u2022Google has data, a lot of private data actually (YT, Gmail, Workspace, Search Queries.. you name it) \u2022Google has a lot of money \u2022Google has top-talented AI engineers (Eying on DeepMind &amp; Demis Hassabis staff) \u2022Google has a huge userbase<p>With $20B in ARR and hundreds of billions in funding, would OpenAI be able to make its own <i>remontada</i> as Google did? I&#x27;m not sure, but it would be a long challenging journey.",
+    "upvote_score": 1,
+    "subreddit": "OpenAI declares 'code red' as Google catches up in AI race",
+    "created_utc": 1764756691.0
+  },
+  {
+    "text": "This is literally the view of demis hassabis, Sergey brin, Mario amodei and others. Are you seriously implying they are trolling us?",
+    "upvote_score": 1,
+    "subreddit": "IBM CEO says there is 'no way' spending on AI data centers will pay off",
+    "created_utc": 1764714588.0
+  },
+  {
+    "text": "&gt; My view is that the approach to building technology which is embodied by move fast and break things is exactly what we should not be doing because you can&#x27;t afford to break things and then fix them afterwards.<p>- Demis Hassabis &quot;The Thinking Game&quot;",
+    "upvote_score": 1,
+    "subreddit": "Google Antigravity just deleted the contents of whole drive",
+    "created_utc": 1764576467.0
+  },
+  {
+    "text": "There is quite a bit of bait-and-switch in AI, isn&#x27;t there?<p>&quot;Oh, machine learning certainly is not real learning! It is a purely statistical process, but perhaps you need to take some linear algebra. Okay... Now watch this machine learn some theoretical physics!&quot;<p>&quot;Of course chain-of-thought is not analogous to real thought. Goodness me, it was a metaphor! Okay... now let&#x27;s see what ChatGPT is really thinking!&quot;<p>&quot;Nobody is claiming that LLMs are provably intelligent. We are Serious Scientists. We have a responsibility. Okay... now let&#x27;s prove this LLM is intelligent by having it take a Putnam exam!&quot;<p>One day AI researchers will be as honest as other researchers. Until then, Demis Hassabis will continue to tell people that MuZero improves via self-play. (MuZero is not capable of play and never will be)",
+    "upvote_score": 1,
+    "subreddit": "The Thinking Game Film \u2013 Google DeepMind documentary",
+    "created_utc": 1764544664.0
+  },
+  {
+    "text": "It&#x27;s an advert for Demis Hassabis, not Google.",
+    "upvote_score": 1,
+    "subreddit": "The Thinking Game Film \u2013 Google DeepMind documentary",
+    "created_utc": 1764528040.0
+  },
+  {
+    "text": "Just watched it yesterday and enjoyed every second of it, the director put more focus on Demis Hassabis which turns out to be a true superhero and I have to confess that I am probably admiring him more that any other human in the tech industry.",
+    "upvote_score": 1,
+    "subreddit": "The Thinking Game Film \u2013 Google DeepMind documentary",
+    "created_utc": 1764522609.0
+  },
+  {
+    "text": "Interesting retrospective on DeepMind&#x27;s origins and pursuit of AGI, leading up to AlphaFold which earned Demis Hassabis and John Jumper the 2024 Nobel Prize in Chemistry.",
+    "upvote_score": 1,
+    "subreddit": "DeepMind \"The Thinking Game\" now free on YouTube [video]",
+    "created_utc": 1764251056.0
+  },
+  {
+    "text": "Yes, they continue to get better, but they are not at human level (and jr devs are humans too) yet, and I doubt the next level &quot;AGI&quot; that people like Demis Hassabis are projecting to still be 10 years away will be human level either.",
+    "upvote_score": 1,
+    "subreddit": "I don't care how well your \"AI\" works",
+    "created_utc": 1764170334.0
+  },
+  {
+    "text": "I was surprised when Microsoft hired him. He always seemed to be the cofounder to Demis Hassabis who took on a philosophical tangent rather than the hard engineering needed to build transformative technologies and user experiences. I feel Microsoft lost a gem when Panos Panay left them. He really did some great work on the Surface product line. Surface Studio in particular.",
+    "upvote_score": 1,
+    "subreddit": "Microsoft AI CEO pushes back against critics after recent Windows AI backlash",
+    "created_utc": 1763609994.0
+  },
+  {
+    "text": "Mustafa Suleyman (Microsoft AI CEO) is a grifter. He dropped out at 19 and later ran &quot;product&quot; for Deepmind, riding the coattails of Demis Hassabis.<p>He&#x27;s known for:<p>- bullying employees: <a href=\"https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Mustafa_Suleyman#cite_note-14:~:text=In%20August%202019,%5B26%5D\" rel=\"nofollow\">https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Mustafa_Suleyman#cite_note-14:...</a><p>- reorgs, pointless meetings, toxic culture (example: extra office day for his org): sources who work at Microsoft<p>- <a href=\"https:&#x2F;&#x2F;x.com&#x2F;pmddomingos&#x2F;status&#x2F;1972584701736157664\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;pmddomingos&#x2F;status&#x2F;1972584701736157664</a><p>- He&#x27;s a corporate climber, good at empire building, which is why Google let him go. Hires product people from his ex companies and you are left with 3 engineers and 5 product managers for a feature and don&#x27;t ship anything useful.",
+    "upvote_score": 1,
+    "subreddit": "Microsoft AI CEO pushes back against critics after recent Windows AI backlash",
+    "created_utc": 1763602320.0
+  },
+  {
+    "text": "Thanks for reporting these metrics and drawing the conclusion of an underlying breakthrough in search.<p>In his Nobel Prize winning speech, Demis Hassabis ends by discussing how he sees all of intelligence as a big tree-like search process.<p><a href=\"https:&#x2F;&#x2F;youtube.com&#x2F;watch?v=YtPaZsasmNA&amp;t=1218\" rel=\"nofollow\">https:&#x2F;&#x2F;youtube.com&#x2F;watch?v=YtPaZsasmNA&amp;t=1218</a>",
+    "upvote_score": 1,
+    "subreddit": "Gemini 3",
+    "created_utc": 1763521042.0
+  },
+  {
+    "text": "The problem is that Stockfish is so strong that the only way to have it play meaningful games is to put it against other computers. Chess engines play each other in automated competitions like TCEC.<p>If you look on Youtube there are many channels where strong players analyze these games. As Demis Hassabis once put it, it&#x27;s like chess from another dimension.",
+    "upvote_score": 1,
+    "subreddit": "Gemini 3",
+    "created_utc": 1763512278.0
+  },
+  {
+    "text": "Musk\u2019s wild-eyed AGI visions and hysteria towards the sober-minded, research-focused efforts of DeepMind &#x2F; Demis Hassabis?",
+    "upvote_score": 1,
+    "subreddit": "AGI fantasy is a blocker to actual engineering",
+    "created_utc": 1763168579.0
+  },
+  {
+    "text": "AlphaEvolve is a general system which works in many domains. How is that not a step towards general intelligence?<p>And it is effectively a loop around LLM.<p>But my point is that we have evidence that Demis Hassabis knows his shit. Just doubting him on a general vibe is not smart",
+    "upvote_score": 1,
+    "subreddit": "AGI fantasy is a blocker to actual engineering",
+    "created_utc": 1763131471.0
+  },
+  {
+    "text": "On the other hand we have DeepMind &#x2F; Demis Hassabis, delivering:<p>* AlphaFold - SotA protein folding<p>* AlphaEvolve + other stuff accelerating research mathematics: <a href=\"https:&#x2F;&#x2F;arxiv.org&#x2F;abs&#x2F;2511.02864\" rel=\"nofollow\">https:&#x2F;&#x2F;arxiv.org&#x2F;abs&#x2F;2511.02864</a><p>* &quot;An AI system to help scientists write expert-level empirical software&quot; - demonstrating SotA results for many kinds of scientific software<p>So what&#x27;s the  &quot;fantasy&quot; here, the actual lab delivering results or a sob story about &quot;data workers&quot; and water?",
+    "upvote_score": 1,
+    "subreddit": "AGI fantasy is a blocker to actual engineering",
+    "created_utc": 1763130565.0
+  },
+  {
+    "text": "Thanks to that weird Elon Musk story TIL that Deep Mind&#x27;s Denis Hassabis started his career in game development working at Lionhead as lead AI programmer on Black &amp; White!<p><a href=\"https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Demis_Hassabis\" rel=\"nofollow\">https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Demis_Hassabis</a>",
+    "upvote_score": 1,
+    "subreddit": "AGI fantasy is a blocker to actual engineering",
+    "created_utc": 1763130345.0
+  },
+  {
+    "text": "I get the impression that Suleyman&#x27;s main talent was being friends with Demis Hassabis when he started DeepMind. Hassabis is something of a genius, skilled programmer and PhD in neuroscience. Sulyman doesn&#x27;t seem that up on AI but was mates with Hassabis which was ok till he was let go for being an arsehole (&quot;very demanding and pretty relentless &#x27;management style.&#x27;)",
+    "upvote_score": 1,
+    "subreddit": "Microsoft forms superintelligence team under AI head Mustafa Suleyman",
+    "created_utc": 1762800895.0
+  },
+  {
+    "text": "<a href=\"https:&#x2F;&#x2F;archive.ph&#x2F;B1sEt\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.ph&#x2F;B1sEt</a><p>&#x27;There\u2019s a paradox at the heart of modern AI: The kinds of sophisticated models that companies are using to get real work done and reduce head count aren\u2019t the ones getting all the attention.<p>Ever-more-powerful frontier and reasoning models continue to nab headlines for smashing cognitive records. They\u2019re passing legal and medical licensing exams, and winning math olympiads. Leaders of major artificial-intelligence labs\u2014from OpenAI\u2019s Sam Altman and Anthropic\u2019s Dario Amodei to Demis Hassabis of Google-owned DeepMind and Elon Musk at xAI\u2014talk about a future of \u201cAGI,\u201d artificial general intelligence, in which AIs are as smart as humans.<p>Supposedly, these AI megabrains are the ones coming for all our jobs.<p>But when you talk to chief executives at companies that currently rely on AI day in and day out, you hear a different story. For the overwhelming majority of tasks, it\u2019s not the biggest and smartest AI models, but the most simplistic that are winning the day. These unsung heroes of AI, the ones actually transforming business processes and workforces, also happen to be the smallest, fastest and cheapest.&#x27;<p>...",
+    "upvote_score": 1,
+    "subreddit": "Large Language Models Get All the Hype, but Small Models Do the Real Work",
+    "created_utc": 1761994399.0
+  },
+  {
+    "text": "&gt; Summary (from the article)<p>* OpenAI researchers claimed or suggested that GPT-5 had solved unsolved math problems, but in reality, the model only found known results that were unfamiliar to the operator of erdosproblems.com.<p>* Mathematician Thomas Bloom and Deepmind CEO Demis Hassabis criticized the announcement as misleading, leading the researchers to retract or amend their original claims.<p>* According to mathematician Terence Tao, AI models like GPT-5 are currently most helpful for speeding up basic research tasks such as literature review, rather than independently solving complex mathematical problems.",
+    "upvote_score": 1,
+    "subreddit": "OpenAI researcher announced GPT-5 math breakthrough that never happened",
+    "created_utc": 1760877969.0
+  },
+  {
+    "text": "There is a lot of overlap between AI and Neuroscience, especially among older researchers. For example Karpathy&#x27;s PhD supervisor, Fei-Fei Li, researched vision in cat brains before working on computer vision, Demis Hassabis did his PhD in Computational Neuroscience, Geoff Hinton studied Psychology etc... There&#x27;s even the Reinforcement Learning and Decision Making conference (RLDM - very cool!), which pairs Reinforcement Learning with neuro research and brings together people from both disciplines.<p>I suspect the average AI researcher knows much more about the brain than typical CS students, even if they may not have sufficient background to conduct research.",
+    "upvote_score": 1,
+    "subreddit": "Andrej Karpathy \u2013\u00a0It will take a decade to work through the issues with agents",
+    "created_utc": 1760744251.0
+  },
+  {
+    "text": "There are basically three types of responses you can get from an LLM&#x2F;agent:<p>1) A response originating from LLM pre-training, in a domain where there has not been any (successful) Rl-for-reasoning post-training. In this case the amount of reasoning around the raw facts &quot;recalled&quot; by the LLM is going to be limited by any reasoning present in the training data.<p>2) A non-agentic response in a domain like Math Olmypiad problems where the LLM was post-trained with RL to encourage reasoning mirroring this RL training set. This type of domain-specific reasoning training seems to have little benefit to other domains (although in the early LLM days it was said that training on computer code did provide some general benefit).<p>3) An agentic response, such as from one of these research systems, where it seems the agent is following some sort of generic research &#x2F; summarization template with proscribed steps. I&#x27;ve never tried these myself, but it seems they can be quite successful in deep diving and gathering relevant source material, but then the ability to reason over this retrieved material is going to come down to the reasoning capability of the underlying model per 1) and 2) above.<p>Bottom line would seem to be that with today&#x27;s systems domain specific reasoning capability largely comes down to RL post-training for reasoning in that specific domain, resulting in what some call &quot;jagged&quot; performance - excellent in some areas and very poor in others. Demis Hassabis, for one, seems to be saying that this will not be fixed until architectural changes&#x2F;additions are made to bring us closer to AGI.",
+    "upvote_score": 1,
+    "subreddit": "GPT-5-Codex is a better AI researcher than me",
+    "created_utc": 1759845418.0
+  },
+  {
+    "text": "Not one person?<p>Here&#x27;s Sam Altman, Geoffrey Hinton, Yoshua Bengio, Bill Gates, Vitalik Buterin, Demis Hassabis, Ilya Sutskever, Peter Norvig, Ian Goodfellow, and Rob Pike:<p>&quot;Mitigating the risk of extinction from AI should be a global priority alongside other societal-scale risks such as pandemics and nuclear war.&quot;<p><a href=\"https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Statement_on_AI_Risk\" rel=\"nofollow\">https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Statement_on_AI_Risk</a>",
+    "upvote_score": 1,
+    "subreddit": "Y'all are over-complicating these AI-risk arguments",
+    "created_utc": 1759424684.0
+  },
+  {
+    "text": "AGI might require a nobel price level invention, I am not even sure it will come in my lifetime and I am in my 30s.. Although I would hope we would get something that could solve difficult diseases that have more or less no treatment or cure today, at least Demis Hassabis seems interested in that.",
+    "upvote_score": 1,
+    "subreddit": "How the AI Bubble Will Pop",
+    "created_utc": 1759405889.0
+  },
+  {
+    "text": "Demis Hassabis is estimating 5-10 years to AGI, and is about the only person who&#x27;s opinion on this I think is worth listening to. His&#x2F;their (DeepMind) plan is to retain a pretrained LLM but add something like search around it (cf AlphaGo or AlphaFold). He does say a couple of &quot;Transformer-level&quot; major breakthoughs may be needed to get there, and is still only 50% confident because of AGI-requirements he may have missed.<p>Hassabis has the Google DeepMind team of 5000+, very many of who are PhD&#x27;s, working for him, so a lot can be done in 5-10 years.",
+    "upvote_score": 1,
+    "subreddit": "Our efforts, in part, define us",
+    "created_utc": 1759355728.0
+  },
+  {
+    "text": "Demis Hassabis seems to think this and not only does he not focus only on LLMs, he got a nobel prize for a non-LLM system ;)",
+    "upvote_score": 1,
+    "subreddit": "OpenAI and Nvidia announce partnership to deploy 10GW of Nvidia systems",
+    "created_utc": 1758566639.0
+  },
+  {
+    "text": "&gt; Do submarines swim?<p>It doesn&#x27;t matter HOW LLMs &quot;swim&quot; as long as they can, but the point being raised is whether they actually can.<p>It&#x27;s as if LLMs can swim in the ocean, in rough surf, but fail to swim in rivers or swimming pools, because they don&#x27;t have a generalized ability to swim - they&#x27;ve just been RL-trained on the solution steps to swimming in surf, but since those exact conditions don&#x27;t exist in a river (which might seem like a less challenging environment), they fail there.<p>So, the question that might be asked is when LLMs are trained to perform well in these vertical domains like math and programming, where it&#x27;s easy to verify results and provide outcome- or process-based RL rewards, are they really learning to reason, or are they just learning to pattern match to steer generation in the direction of problem-specific reasoning steps that they had been trained on?<p>Does the LLM have the capability to reason&#x2F;swim, or is it really just an expert system that has been given the rules to reason&#x2F;swim in certain cases, but would need to be similarly hand fed the reasoning steps to be successful in other cases?<p>I think the answer is pretty obvious given that LLM&#x27;s can&#x27;t learn at runtime - can&#x27;t try out some reasoning generalization they may have arrived at, find that it doesn&#x27;t work in a specific case, then explore the problem and figure it out for next time.<p>Given that it&#x27;s Demis Hassabis who it pointing out this deficiency of LLMs (and has a 5-10 year plan&#x2F;timeline to fix it - AGI), not some ill-informed LLM critic, it seems silly to deny it.",
+    "upvote_score": 1,
+    "subreddit": "I got the highest score on ARC-AGI again swapping Python for English",
+    "created_utc": 1758116155.0
+  },
+  {
+    "text": "The best interviewers are OK with irritating their guests. An interview guest generally has some conversational line or script that they plan to use. A good host has to break them out of that script - otherwise every interview with that guest will sound the same.<p>For example, take Demis Hassabis&#x27; recent interview with Lex Friedman. Friedman wanted to talk about cellular automata; Hassabis wanted to talk about Gemini AI. Friedman asked questions about cellular automata, Hassabis signalled that he wanted to use his prepared script about AI, Friedman ignored Habbis&#x27; signals and continued to ask about cellular automata. The end result is that Lex Friedman listeners get to hear Demis Hassabis talk about cellular automata for 10 minutes - a unique side of Demis Hassabis&#x27; mind that you couldn&#x27;t hear anywhere else. Friedman eventually relented and let Hassabis talk about AI.<p>(I&#x27;m not saying that Friedman is the best interviewer, but he&#x27;s good. All good interviewers do this: Howard Stern, David Letterman, Charlie Rose, Dick Cavett, etc.)<p>Basically you have to squeeze your guest to get juice out of them.",
+    "upvote_score": 1,
+    "subreddit": "Melvyn Bragg steps down from presenting In Our Time",
+    "created_utc": 1757023765.0
+  },
+  {
+    "text": "did you see the generated pic demis posted on X? it looks like slop from 2 years ago. <a href=\"https:&#x2F;&#x2F;x.com&#x2F;demishassabis&#x2F;status&#x2F;1960355658059891018\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;demishassabis&#x2F;status&#x2F;1960355658059891018</a>",
+    "upvote_score": 1,
+    "subreddit": "Gemini 2.5 Flash Image",
+    "created_utc": 1756224371.0
+  },
+  {
+    "text": "&gt; Demis Hassabis has recently given an estimate of human-level AGI in 5 years<p>He said 50% chance of AGI in 5 years.",
+    "upvote_score": 1,
+    "subreddit": "AGI is an engineering problem, not a model training problem",
+    "created_utc": 1756048342.0
+  },
+  {
+    "text": "I think the gist of TFA is just that we need a new architecture&#x2F;etc not scaling.<p>I suppose one can argue about whether designing a new AGI-capable architecture and learning algorithm(s) is a matter of engineering (applying what we already know) or research, but I think saying we need new scientific discoveries is going to far.<p>Neural nets seems to be the right technology, and we&#x27;ve now amassed a ton of knowledge and intuition about what neural nets can do and how to design with them. If there was any doubt, then LLMs, even if not brain-like, have proved the power of prediction as a learning technique - intelligence essentially is just successful prediction.<p>It seems pretty obvious that the rough requirements for an neural-net architecture for AGI are going to be something like our own neocortex and thalamo-cortical loop - something that learns to predict based on sensory feedback and prediction failure, including looping and working memory. Built-in &quot;traits&quot; like curiosity (prediction failure =&gt; focus) and boredom will be needed so that this sort of autonomous AGI puts itself into leaning situations and is capable of true innovation.<p>The major piece to be designed&#x2F;discovered isn&#x27;t so much the architecture as the incremental learning algorithm, and I think if someone like Google-DeepMind focused their money, talent and resources on this then they could fairly easily get something that worked and could then be refined.<p>Demis Hassabis has recently given an estimate of human-level AGI in 5 years, but has indicated that a pre-trained(?) LLM may still be one component of it, so not clear exactly what they are trying to build in that time frame. Having a built-in LLM is likely to prove to be a mistake where the bitter lesson applies - better to build something capable of self-learning and just let it learn.",
+    "upvote_score": 1,
+    "subreddit": "AGI is an engineering problem, not a model training problem",
+    "created_utc": 1756046672.0
+  },
+  {
+    "text": "As AI tools get more powerful, unfortunately, we will see a lot more articles like this because our cognitive superiority is ostensibly being challenged.<p>The psychological aspects of being cognitively surpassed by silicon on many dimensions are already happening.<p>Demis Hassabis said there&#x27;s a paucity of philosophers who are helping us understand this moment. I think he&#x27;s absolutely right. Hopefully, we can come out with a more human-centric viewpoint soon.",
+    "upvote_score": 1,
+    "subreddit": "We\u2019re Not So Special: A new book challenges human exceptionalism",
+    "created_utc": 1755685669.0
+  },
+  {
+    "text": "One of the few games to have had a future Nobel Laureate work on it!\n<a href=\"https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Demis_Hassabis\" rel=\"nofollow\">https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Demis_Hassabis</a>",
+    "upvote_score": 1,
+    "subreddit": "Bullfrog in the Dungeon",
+    "created_utc": 1755333258.0
+  },
+  {
+    "text": "&gt;&quot;Demis Hassabis&#x27; very recent estimate was for 50% chance of AGI by 2030 (i.e. still 15 years out).&quot;<p>2030 is only 5 years out",
+    "upvote_score": 1,
+    "subreddit": "Claude Sonnet 4 now supports 1M tokens of context",
+    "created_utc": 1755097373.0
+  },
+  {
+    "text": "Even 1 MB context is only roughly 20K LOC so pretty limiting, especially if you&#x27;re also trying to fit API documents or any other lengthy material into the context.<p>Anthropic also recently said that they think that longer&#x2F;compressed context can serve as an alternative (not sure what was the exact wording&#x2F;characterization they used) to continual&#x2F;incremental learning, so context space is also going to be competing with model interaction history if you want to avoid groundhog day and continually having to tell&#x2F;correct the model the same things over and over.<p>It seems we&#x27;re now firmly in the productization phase of LLM development, as opposed to seeing much fundamental improvement (other than math olympiad etc &quot;benchmark&quot; results, released to give the impression of progress). Yannic Kilcher is right, &quot;AGI is not coming&quot;, at least not in the form of an enhanced LLM. Demis Hassabis&#x27; very recent estimate was for 50% chance of AGI by 2030 (i.e. still 15 years out).<p>While we&#x27;re waiting for AGI, it seems a better approach to needing everything in context would be to lean more heavily on tool use, perhaps more similar to how a human works - we don&#x27;t memorize the entire code base (at least not in terms of complete line-by-line detail, even though we may have a pretty clear overview of a 10K LOC codebase while we&#x27;re in the middle of development) but rather rely on tools like grep and ctags to locate relevant parts of source code on an as-needed basis.",
+    "upvote_score": 1,
+    "subreddit": "Claude Sonnet 4 now supports 1M tokens of context",
+    "created_utc": 1755094747.0
+  },
+  {
+    "text": "This is very encouraging progress, and probably what Demis was teasing [1] last month. A few speculations on technical details based on staring at the released clips:<p>1. You can see fine textures &quot;jump&quot; every 4 frames - which means they&#x27;re most likely using a 4x-temporal-downscaling VAE with at least 4-frame interaction latency (unless the VAE is also control-conditional). Unfortunately I didn&#x27;t see any real-time footage to confirm the latency (at one point they intercut screen recordings with &quot;fingers on keyboard&quot; b-roll? hmm).<p>2. There&#x27;s some 16x16 spatial blocking during fast motion which could mean 16x16 spatial downscaling in the VAE. Combined with 1, this would mean 24x1280x720&#x2F;(4x16x16) = 21,600 tokens per second, or around 1.3 million tokens per minute.<p>3. The first frame of each clip looks a bit sharper and less videogamey than later stationary frames, which suggests this is could be a combination of text-to-image + image-to-world system (where the t2i system is trained on general data but the i2w system is finetuned on game data with labeled controls). Noticeable in e.g. the dirt&#x2F;textures in [2]. I still noticed some trend towards more contrast&#x2F;saturation over time, but it&#x27;s not as bad as in other autoregressive video models I&#x27;ve seen.<p>[1] <a href=\"https:&#x2F;&#x2F;x.com&#x2F;demishassabis&#x2F;status&#x2F;1940248521111961988\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;demishassabis&#x2F;status&#x2F;1940248521111961988</a><p>[2] <a href=\"https:&#x2F;&#x2F;deepmind.google&#x2F;api&#x2F;blob&#x2F;website&#x2F;media&#x2F;genie_environmental_consistency_6_96KPmd3.mp4\" rel=\"nofollow\">https:&#x2F;&#x2F;deepmind.google&#x2F;api&#x2F;blob&#x2F;website&#x2F;media&#x2F;genie_environ...</a>",
+    "upvote_score": 1,
+    "subreddit": "Genie 3: A new frontier for world models",
+    "created_utc": 1754406643.0
+  },
+  {
+    "text": "Yes, and I found Derek Thompson and Ezra Klein to be very credible on Lex Fridman:<p><i>Ezra Klein and Derek Thompson: Politics, Trump, AOC, Elon &amp; DOGE</i> - <a href=\"https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=DTPSeeKokdo\" rel=\"nofollow\">https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=DTPSeeKokdo</a><p>I like when the right and left can actually talk to each other -- solutions are more likely to emerge that way.<p>They had a  meta-discussion of the fact that Fridman has been &quot;coded&quot; by the left (Thompson and Klein firmly representing the left).<p>I get that, because Fridman can be so uncritical that it can rise to the level of shilling.<p>But I also find it curious that many on the left won&#x27;t sit for 3 hours with him.  In contrast, Thompson and Klein sat for 3 hours, which shows me that they have something to say which stands up to scrutiny.<p>They have something to say that doesn&#x27;t have to be carefully boxed into 30 or 60 minutes of talking points.<p>---<p>Related: even though Fridman can be annoyingly uncritical, I think this also serves the purpose of journalism.  Because he gets the primary sources to talk freely.<p>For example, IMO this part an interview with Demis Hassabis is revealing.  He asks if they&#x27;re worried they will run out of high quality training data:<p><a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;-HzgcbRXUK8?t=3931\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;-HzgcbRXUK8?t=3931</a><p>From my perspective, Hassabis gives a mealy-mouthed answer about generating synthetic data of the right distribution, and then they change the subject.  I would bet there&#x27;s a lot more to it than that.  If they had a good angle of attack, I feel like he&#x27;d be more excited to talk about it, and say something more substantive.<p>I guess you can argue that he&#x27;s being cagey to not reveal anything to competition, but it seems like a real point of concern to me.<p>The rest of the interview is talking about AGI time frames and similar sales talk.  Whereas my takeaway is that there&#x27;s significant worry that LLMs are limited by training data, because they interpolate from it (rather than extrapolating), and are inefficient at using it.",
+    "upvote_score": 1,
+    "subreddit": "The anti-abundance critique on housing is wrong",
+    "created_utc": 1754002877.0
+  },
+  {
+    "text": "&gt; Chomsky has to the best of my knowledge never showed any interest in building intelligent machines as he does not view this as a science<p>Right, only what Chomsky works on is true science, unlike the intelligent systems pseudo science bullshit people like Geoff Hinton, Bengio or Demis Hassabis work on...",
+    "upvote_score": 1,
+    "subreddit": "US AI Action Plan",
+    "created_utc": 1753341081.0
+  },
+  {
+    "text": "Yes, OpenAI:<p><a href=\"https:&#x2F;&#x2F;x.com&#x2F;alexwei_&#x2F;status&#x2F;1946477754372985146\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;alexwei_&#x2F;status&#x2F;1946477754372985146</a><p>&gt; 6&#x2F;N In our evaluation, the model solved 5 of the 6 problems on the 2025 IMO. For each problem, three former IMO medalists independently graded the model\u2019s submitted proof, with scores finalized after unanimous consensus. The model earned 35&#x2F;42 points in total, enough for gold!<p>That means Google Deepmind is the first OFFICIAL IMO Gold.<p><a href=\"https:&#x2F;&#x2F;x.com&#x2F;demishassabis&#x2F;status&#x2F;1947337620226240803\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;demishassabis&#x2F;status&#x2F;1947337620226240803</a><p>&gt; We&#x27;ve now been given permission to share our results and are pleased to have been part of the inaugural cohort to have our model results officially graded and certified by IMO coordinators and experts, receiving the first official gold-level performance grading for an AI system!",
+    "upvote_score": 1,
+    "subreddit": "Gemini with Deep Think achieves gold-medal standard at the IMO",
+    "created_utc": 1753121903.0
+  },
+  {
+    "text": "&gt; Btw as an aside, we didn\u2019t announce on Friday because we respected the IMO Board&#x27;s original request that all AI labs share their results only after the official results had been verified by independent experts &amp; the students had rightly received the acclamation they deserved<p>&gt; We&#x27;ve now been given permission to share our results and are pleased to have been part of the inaugural cohort to have our model results officially graded and certified by IMO coordinators and experts, receiving the first official gold-level performance grading for an AI system!<p>From <a href=\"https:&#x2F;&#x2F;x.com&#x2F;demishassabis&#x2F;status&#x2F;1947337620226240803\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;demishassabis&#x2F;status&#x2F;1947337620226240803</a><p>Was OpenAI simply not coordinating with the IMO Board then?",
+    "upvote_score": 1,
+    "subreddit": "Gemini with Deep Think achieves gold-medal standard at the IMO",
+    "created_utc": 1753118886.0
+  },
+  {
+    "text": "Well, even being part of Google doesn&#x27;t mean that you have infinite funds at your disposal. Recently, his startup raised 600 million.<p>&quot;The drug development artificial intelligence (AI) startup founded by Google DeepMind co-founder and CEO Demis Hassabis has raised $600 million in its first external funding round.&quot;<p><a href=\"https:&#x2F;&#x2F;www.pymnts.com&#x2F;artificial-intelligence-2&#x2F;2025&#x2F;ai-startups-google-deepmind-ceos-startup-raises-600-million&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.pymnts.com&#x2F;artificial-intelligence-2&#x2F;2025&#x2F;ai-sta...</a>",
+    "upvote_score": 1,
+    "subreddit": "I don't think AGI is right around the corner",
+    "created_utc": 1752000036.0
+  },
+  {
+    "text": "&gt; Would you really consider the Nobel laureates Geoffrey Hinton\u00b9, Demis Hassabis\u00b2 and Barack Obama\u00b3 not worth listening to on this matter?<p>Obama, no. Geoff Hinton has his opinions and I\u2019ve listened to them. For every smart person who believes in AI and AGI happening soon you can find other smart people who argue the other way.<p>&gt; AI companies&#x27; revenues are growing rapidly, reaching the tens of billions.<p>Trading stock and Azure credits don\u2019t equal revenue. OpenAI, the leader in the AI industry, loses billions every quarter. Microsoft and Google and Meta subsidize their work from other profitable activities. The profit isn\u2019t there.<p>&gt; The claim that it&#x27;s just a scapegoat for inevitable layoffs seems fanciful when there are many real-life cases of AI tools performing equivalent person-hours work in white-collar domains.\n<a href=\"https:&#x2F;&#x2F;www.businessinsider.com&#x2F;how-lawyer-used-ai-help-win-\" rel=\"nofollow\">https:&#x2F;&#x2F;www.businessinsider.com&#x2F;how-lawyer-used-ai-help-win-</a>...<p>A few questionable anecdotes? Given the years since ChatGPT and the billions invested I\u2019d expect more tectonic changes than \u201cIt wrote my term paper.\u201d Companies have not replaced employees with AI doing the same job at any scale. You simply can\u2019t find honest examples of that except for call centers that got automated and offshored decades ago.<p>&gt; To claim it is impossible that AI could be at least a partial cause of layoffs requires an unshakable belief that AI tools could not even be labor-multiplying (as in allowing one person to perform more work at the same level of quality than they would otherwise). To assume that this has never happened by this point in 2025 requires a heavy amount of denial.<p>I might agree, but I didn\u2019t make that claim. AI tools probably can add value as tools. If you find a real example of AI taking over a professional job at scale let us know.<p>&gt; That being said, I could cite dozens of articles, numerous takes from leading experts, scientists, legitimate sources without conflicts of interest, and I&#x27;m certain a fair portion of the HN regulars would not be swayed one inch. Lively debate is the lifeblood of any domain that prides itself on intellectual rigor, but a lot of the dismissal of the actual utility of AI, the impending impacts, and its implications feels like reflexive coping.<p>We could have better discussions if the AI industry wasn\u2019t led by chronic liars and frauds, people making ridiculous self-serving predictions not backed by anything that resembles science. AI gets literally shoved down our throats with no demonstrated or measurable benefit, poor accuracy, severe limitations, heavy costs that get subsidized by investors and the public. Forget about the energy and environmental impact. Which \u201cside\u201d acts in good faith in the so-called debate?<p>&gt; I would really really love to hear an argument that convinced me that AGI is impossible, or far away, or that all the utility I get from Claude, o3 or Gemini are all just tricks of scale and memorization entirely orthogonal to something somewhat akin to general human-like intelligence. However, I have not heard a good argument.<p>I have. You just need to take the critics seriously. No one can even define intelligence or AGI, but they sure can sell it to FOMO CIOs.",
+    "upvote_score": 1,
+    "subreddit": "Ask HN: Which skill do you believe will take the longest to be replaced by AI?",
+    "created_utc": 1751365344.0
+  },
+  {
+    "text": "&gt; Actually very little debate. We get a lot of unsubstantiated hype from companies like OpenAI, Anthropic, Google, Microsoft<p>Would you really consider the Nobel laureates Geoffrey Hinton\u00b9, Demis Hassabis\u00b2\n and Barack Obama\u00b3 not worth listening to on this matter? Demis is the only one with ulterior motives to hype it up, but compared to normal tech CEOs he certainly has quite a bit of proven impact (Alphafold, AlphaZero) to be worth listening to.<p>&gt; AI has barely made a dent in economic activities<p>AI companies&#x27; revenues are growing rapidly, reaching the tens of billions. The claim that it&#x27;s just a scapegoat for inevitable layoffs seems fanciful when there are many real-life cases of AI tools performing equivalent person-hours work in white-collar domains.<p><a href=\"https:&#x2F;&#x2F;www.businessinsider.com&#x2F;how-lawyer-used-ai-help-win-case-clearbrief-2025-6\" rel=\"nofollow\">https:&#x2F;&#x2F;www.businessinsider.com&#x2F;how-lawyer-used-ai-help-win-...</a><p>To claim it is impossible that AI could be at least a partial cause of layoffs requires an unshakable belief that AI tools could not even be labor-multiplying (as in allowing one person to perform more work at the same level of quality than they would otherwise). To assume that this has never happened by this point in 2025 requires a heavy amount of denial.<p>That being said, I could cite dozens of articles, numerous takes from leading experts, scientists, legitimate sources without conflicts of interest, and I&#x27;m certain a fair portion of the HN regulars would not be swayed one inch. Lively debate is the lifeblood of any domain that prides itself on intellectual rigor, but a lot of the dismissal of the actual utility of AI, the impending impacts, and its implications feels like reflexive coping.<p>I would really really love to hear an argument that convinced me that AGI is impossible, or far away, or that all the utility I get from Claude, o3 or Gemini are all just tricks of scale and memorization entirely orthogonal to something somewhat akin to general human-like intelligence. However, I have not heard a good argument. The replies I get seem to be largely ad-hominems toward tech CEOs, dismissive characterizations of the tech industry at large, and thought-terminating quips that hold no ontological weight.<p>1: <a href=\"https:&#x2F;&#x2F;www.wired.com&#x2F;story&#x2F;plaintext-geoffrey-hinton-godfather-of-ai-future-ai&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.wired.com&#x2F;story&#x2F;plaintext-geoffrey-hinton-godfat...</a>\n2: <a href=\"https:&#x2F;&#x2F;www.axios.com&#x2F;2025&#x2F;05&#x2F;21&#x2F;google-sergey-brin-demis-hassabis-agi-2030\" rel=\"nofollow\">https:&#x2F;&#x2F;www.axios.com&#x2F;2025&#x2F;05&#x2F;21&#x2F;google-sergey-brin-demis-ha...</a>\n3: <a href=\"https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=72bHop6AIcc\" rel=\"nofollow\">https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=72bHop6AIcc</a>\n4: <a href=\"https:&#x2F;&#x2F;www.cio.com&#x2F;article&#x2F;4012162&#x2F;ai-begins-to-reshape-the-it-job-landscape-as-layoffs-rise.html\" rel=\"nofollow\">https:&#x2F;&#x2F;www.cio.com&#x2F;article&#x2F;4012162&#x2F;ai-begins-to-reshape-the...</a>",
+    "upvote_score": 1,
+    "subreddit": "Ask HN: Which skill do you believe will take the longest to be replaced by AI?",
+    "created_utc": 1751351414.0
+  },
+  {
+    "text": "Really depends what you believe.<p>If you believe that agents will replace software developers like me in the near term, then you\u2019d think I have a horse in this race.<p>But I don\u2019t believe that.<p>My company pays for Cursor and so do I, and I\u2019m using it with all the latest models. For my main job, writing code in a vast codebase with internal frameworks everywhere, it\u2019s reasonably useless.<p>For much smaller codebases it\u2019s much better, and it\u2019s excellent for greenfield work.<p>But greenfield work isn\u2019t where most of the money and time is spent.<p>There\u2019s an assumption the tools will get much better. There are several ways they could be better (e.g. plugging into typecheckers to enable global reasoning about a codebase) but even then they\u2019re not in replacement territory.<p>I listen to people like Yann LeCun and Demis Hassabis who believe further as-yet-unknown innovations are needed before we can escape a local maxima that we have with LLMs.",
+    "upvote_score": 1,
+    "subreddit": "Coding agents have crossed a chasm",
+    "created_utc": 1750035029.0
+  },
+  {
+    "text": "We don&#x27;t know what intelligence is, we don&#x27;t know what thinking is, and we don&#x27;t know what reasoning is.<p>How can we then assess if machine is doing it?<p>As Demis Hassabis put it a while back: we are building AI [partially] to understand how our own brain works.",
+    "upvote_score": 1,
+    "subreddit": "Seven replies to the viral Apple reasoning paper and why they fall short",
+    "created_utc": 1750033644.0
+  },
+  {
+    "text": "&quot;I don&#x27;t think today&#x27;s systems can invent, you know, do true invention, true creativity, hypothesize new scientific theories. They&#x27;re extremely useful, they&#x27;re impressive, but they have holes.&quot;<p>Demis Hassabis On The Future of Work in the Age of AI  (@ 2:30 mark)<p><a href=\"https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=CRraHg4Ks_g\" rel=\"nofollow\">https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=CRraHg4Ks_g</a>",
+    "upvote_score": 1,
+    "subreddit": "Seven replies to the viral Apple reasoning paper and why they fall short",
+    "created_utc": 1749937647.0
+  },
+  {
+    "text": "I find it hard to believe too, but at the same time, Demis Hassabis has also said that AI will help us &quot;colonize the galaxy&quot; in as little as five years [1]. Maybe Sam Altman was emboldened by Hassabis&#x27; statement.<p>I would not be opposed to living in a future where I can personally live in space. It would be quite fun.<p>[1] (paywalled) <a href=\"https:&#x2F;&#x2F;fortune.com&#x2F;2025&#x2F;06&#x2F;06&#x2F;google-deepmind-ceo-demis-hassabis-ai-smarter-than-humans-space-colonization-robot-nurses&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;fortune.com&#x2F;2025&#x2F;06&#x2F;06&#x2F;google-deepmind-ceo-demis-has...</a>",
+    "upvote_score": 1,
+    "subreddit": "The Gentle Singularity",
+    "created_utc": 1749593114.0
+  },
+  {
+    "text": "&gt;Demis Hassabis, [] said the goal is to create \u201cmodels that are able to understand the world around us.\u201d<p>&gt;These statements betray a conceptual error: Large language models do not, cannot, and will not \u201cunderstand\u201d anything at all.<p>This seems quite a common error in the criticism of AI. Take a reasonable statement about AI not mentioning LLMs and then say the speaker (nobel prize winning AI expert in this case) doesn&#x27;t know what they are on about because current LLMs don&#x27;t do that.<p>Deepmind already have project Astra, a model but not just language but also visual and probably some other stuff where you can point a phone at something and ask about it and it seems to understand what it is quite well. Example here <a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;JcDBFAm9PPI?t=40\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;JcDBFAm9PPI?t=40</a>",
+    "upvote_score": 1,
+    "subreddit": "What happens when people don't understand how AI works",
+    "created_utc": 1749479290.0
+  },
+  {
+    "text": "&gt; Demis Hassabis, the CEO of Google\u2019s DeepMind, said the goal is to create \u201cmodels that are able to understand the world around us.\u201d<p>&gt; These statements betray a conceptual error: Large language models do not, cannot, and will not \u201cunderstand\u201d anything at all.<p>While I find lots to agree with in TFA, this pedantry over &quot;understanding&quot; irritates.<p>While the &quot;understanding&quot; of LLMs is (I believe) a very different affair from human understanding, I wonder if the author can find a better word to succinctly convey what Hassabis is saying?<p>The problem here is not word choice but failure to recognise that the meaning of a word has changed when the context of its use changes. If I say &quot;it thinks the db is down because it doesn&#x27;t know the cache is out of date&quot;, no-one (or at least very very few!) would take issue with &quot;thinks&quot; and &quot;knows&quot; on the basis that a simple computer program doesn&#x27;t have human-level knowledge and thought. The words serve to convey meaning, and the context is clear.<p>If the author doesn&#x27;t recognise this typical feature of language, extending the meaning of existing words when they are used in new contexts, the &quot;conceptual error&quot; is on them.",
+    "upvote_score": 1,
+    "subreddit": "What Happens When People Don't Understand How AI Works",
+    "created_utc": 1749283715.0
+  }
+]

@@ -1,0 +1,674 @@
+{
+  "rnn text generation demos": {
+    "reputation": 75.0,
+    "trust": 85.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ml visualization and tutorials": {
+    "reputation": 85.0,
+    "trust": 90.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "deep learning educational resources": {
+    "reputation": 80.0,
+    "trust": 90.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "neural networks blog tutorials": {
+    "reputation": 90.0,
+    "trust": 95.0,
+    "influence": 85.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "rnn effectiveness article": {
+    "reputation": 70.0,
+    "trust": 80.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "deep learning accessibility and education": {
+    "reputation": 95.0,
+    "trust": 95.0,
+    "influence": 90.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "javascript neural networks accessibility": {
+    "reputation": 60.0,
+    "trust": 70.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "imagenet human performance research": {
+    "reputation": 85.0,
+    "trust": 90.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "imagenet human accuracy benchmark": {
+    "reputation": 80.0,
+    "trust": 85.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "javascript machine learning libraries": {
+    "reputation": 85.0,
+    "trust": 85.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "academic paper browsing tools": {
+    "reputation": 70.0,
+    "trust": 75.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai media coverage and public sentiment": {
+    "reputation": 75.0,
+    "trust": 80.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "personal background information": {
+    "reputation": 50.0,
+    "trust": 60.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "tesla lidar and self-driving criticism": {
+    "reputation": -20.0,
+    "trust": 30.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "career strategy and ai industry positioning": {
+    "reputation": 80.0,
+    "trust": 85.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "anthropic career move announcement": {
+    "reputation": 85.0,
+    "trust": 90.0,
+    "influence": 85.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "technical programming discussion": {
+    "reputation": 60.0,
+    "trust": 70.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "software engineering and llm philosophy": {
+    "reputation": 80.0,
+    "trust": 85.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "arxiv sanity paper discovery tool": {
+    "reputation": 75.0,
+    "trust": 80.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "llm wiki implementation and knowledge management": {
+    "reputation": 80.0,
+    "trust": 85.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "vibe coding concept": {
+    "reputation": 72.5,
+    "trust": 80.0,
+    "influence": 80.0,
+    "comment_count": 2,
+    "confidence": "low"
+  },
+  "questioning relevance": {
+    "reputation": -20.0,
+    "trust": 30.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "deployment complaints": {
+    "reputation": 60.0,
+    "trust": 70.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "expertise and learning": {
+    "reputation": 85.0,
+    "trust": 90.0,
+    "influence": 85.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "content attribution": {
+    "reputation": 40.0,
+    "trust": 60.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "job posting": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 0.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai coding solutions": {
+    "reputation": 30.0,
+    "trust": 60.0,
+    "influence": 55.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai agents enthusiasm": {
+    "reputation": 80.0,
+    "trust": 85.0,
+    "influence": 90.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "training cost reduction": {
+    "reputation": 70.0,
+    "trust": 80.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ethical ai training": {
+    "reputation": 65.0,
+    "trust": 75.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "knowledge base implementation": {
+    "reputation": 70.0,
+    "trust": 80.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "questioning popularity": {
+    "reputation": -10.0,
+    "trust": 40.0,
+    "influence": 45.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "github fame": {
+    "reputation": 75.0,
+    "trust": 80.0,
+    "influence": 85.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "llm wiki implementation": {
+    "reputation": 70.0,
+    "trust": 80.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "openai history": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "research tool development": {
+    "reputation": 60.0,
+    "trust": 70.0,
+    "influence": 65.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "microgpt port": {
+    "reputation": 65.0,
+    "trust": 80.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "llm philosophy": {
+    "reputation": 80.0,
+    "trust": 85.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "project comparison": {
+    "reputation": 60.0,
+    "trust": 75.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "microgpt reference": {
+    "reputation": 50.0,
+    "trust": 70.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai optimization insights": {
+    "reputation": 85.0,
+    "trust": 90.0,
+    "influence": 85.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "educational content recommendation": {
+    "reputation": 88.3,
+    "trust": 93.3,
+    "influence": 81.7,
+    "comment_count": 3,
+    "confidence": "low"
+  },
+  "microgpt implementation challenge": {
+    "reputation": 80.0,
+    "trust": 85.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "autoresearch pattern inspiration": {
+    "reputation": 75.0,
+    "trust": 80.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai productivity stress": {
+    "reputation": 70.0,
+    "trust": 75.0,
+    "influence": 65.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai leadership praise": {
+    "reputation": 85.0,
+    "trust": 80.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "hardware acquisition": {
+    "reputation": 60.0,
+    "trust": 70.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "job automation risk analysis": {
+    "reputation": 50.0,
+    "trust": 60.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "job market analysis reference": {
+    "reputation": 65.0,
+    "trust": 70.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "balanced ai perspective": {
+    "reputation": 75.0,
+    "trust": 85.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "educational contribution defense": {
+    "reputation": 85.0,
+    "trust": 90.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "agi timeline predictions": {
+    "reputation": 70.0,
+    "trust": 75.0,
+    "influence": 65.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "cli-based development": {
+    "reputation": 50.0,
+    "trust": 60.0,
+    "influence": 45.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "microgpt implementation reference": {
+    "reputation": 60.0,
+    "trust": 70.0,
+    "influence": 55.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "technical resource sharing": {
+    "reputation": 75.0,
+    "trust": 85.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "twitter criticism": {
+    "reputation": -20.0,
+    "trust": 30.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "technology revolution economics": {
+    "reputation": 80.0,
+    "trust": 85.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "tesla vision-only approach": {
+    "reputation": 70.0,
+    "trust": 75.0,
+    "influence": 65.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "community toxicity discussion": {
+    "reputation": 50.0,
+    "trust": 60.0,
+    "influence": 45.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "software engineering future": {
+    "reputation": 40.0,
+    "trust": 50.0,
+    "influence": 35.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "term coining and language evolution": {
+    "reputation": 75.0,
+    "trust": 80.0,
+    "influence": 85.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "technical expertise reference": {
+    "reputation": 70.0,
+    "trust": 80.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "tesla autopilot innovation": {
+    "reputation": 80.0,
+    "trust": 85.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai engineering criticism": {
+    "reputation": -20.0,
+    "trust": 30.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "project attribution clarification": {
+    "reputation": 60.0,
+    "trust": 70.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "questioning credentials": {
+    "reputation": -30.0,
+    "trust": 20.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "project popularity analysis": {
+    "reputation": 40.0,
+    "trust": 60.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "comparison to other figures": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 20.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "viral programming language quote": {
+    "reputation": 80.0,
+    "trust": 85.0,
+    "influence": 90.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "dismissal and rejection": {
+    "reputation": -60.0,
+    "trust": 10.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "social media credibility defense": {
+    "reputation": 75.0,
+    "trust": 80.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "influence on viral topics": {
+    "reputation": 70.0,
+    "trust": 75.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "technical perspective on ai": {
+    "reputation": 60.0,
+    "trust": 70.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "criticism of ai hype": {
+    "reputation": -40.0,
+    "trust": 40.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "track record and expertise praise": {
+    "reputation": 95.0,
+    "trust": 90.0,
+    "influence": 85.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "industry interaction": {
+    "reputation": 50.0,
+    "trust": 60.0,
+    "influence": 55.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "private sector success example": {
+    "reputation": 80.0,
+    "trust": 75.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "exceptional talent justification": {
+    "reputation": 90.0,
+    "trust": 85.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "term definition and usage": {
+    "reputation": 70.0,
+    "trust": 75.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai as human amplification": {
+    "reputation": 80.0,
+    "trust": 85.0,
+    "influence": 85.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "gradual ai adoption": {
+    "reputation": 75.0,
+    "trust": 80.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "english as programming language": {
+    "reputation": 65.0,
+    "trust": 70.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "h-1b visa policy": {
+    "reputation": 60.0,
+    "trust": 65.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "brain drain and immigration": {
+    "reputation": 70.0,
+    "trust": 75.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "programmer feeling behind": {
+    "reputation": 55.0,
+    "trust": 67.5,
+    "influence": 60.0,
+    "comment_count": 2,
+    "confidence": "low"
+  },
+  "ai adoption by small teams": {
+    "reputation": 75.0,
+    "trust": 80.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "date correction": {
+    "reputation": 30.0,
+    "trust": 40.0,
+    "influence": 20.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "biographical information": {
+    "reputation": 80.0,
+    "trust": 85.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "engineering expertise claims": {
+    "reputation": 40.0,
+    "trust": 50.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "top engineering talent": {
+    "reputation": 85.0,
+    "trust": 80.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "end-to-end programming": {
+    "reputation": 75.0,
+    "trust": 80.0,
+    "influence": 65.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "llm training methods": {
+    "reputation": 70.0,
+    "trust": 80.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "llm training methodology": {
+    "reputation": 65.0,
+    "trust": 75.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "language barriers and tools": {
+    "reputation": 60.0,
+    "trust": 70.0,
+    "influence": 55.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "term evolution and meaning": {
+    "reputation": 65.0,
+    "trust": 70.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "llm assisted coding": {
+    "reputation": 60.0,
+    "trust": 65.0,
+    "influence": 55.0,
+    "comment_count": 1,
+    "confidence": "low"
+  }
+}

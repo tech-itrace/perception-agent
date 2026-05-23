@@ -1,0 +1,702 @@
+{
+  "entrepreneurial philosophy and uncertainty": {
+    "reputation": 75.0,
+    "trust": 80.0,
+    "influence": 85.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "stanford speaking engagement": {
+    "reputation": 70.0,
+    "trust": 75.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "graduation speech wisdom": {
+    "reputation": 80.0,
+    "trust": 85.0,
+    "influence": 90.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "marketing criticism": {
+    "reputation": -20.0,
+    "trust": 30.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "self-serving business motives": {
+    "reputation": -40.0,
+    "trust": 20.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai necessity skepticism": {
+    "reputation": -50.0,
+    "trust": 15.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "corporate innovation strategy": {
+    "reputation": 30.0,
+    "trust": 60.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "future energy predictions": {
+    "reputation": 20.0,
+    "trust": 50.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "moore's law observations": {
+    "reputation": 40.0,
+    "trust": 70.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "diplomatic delegation context": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "diplomatic business delegation": {
+    "reputation": 60.0,
+    "trust": 70.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "orbital datacenter discussion": {
+    "reputation": 10.0,
+    "trust": 40.0,
+    "influence": 20.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "competitive threats and export restrictions": {
+    "reputation": 30.0,
+    "trust": 60.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "reference link sharing": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai token pricing strategy": {
+    "reputation": -10.0,
+    "trust": 40.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "tpu market analysis": {
+    "reputation": 40.0,
+    "trust": 70.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "software bloat criticism": {
+    "reputation": -30.0,
+    "trust": 25.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai investment analysis": {
+    "reputation": 20.0,
+    "trust": 60.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "china engineering capabilities": {
+    "reputation": 50.0,
+    "trust": 70.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai industrial revolution potential": {
+    "reputation": 60.0,
+    "trust": 75.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "manipulation of developer spending expectations": {
+    "reputation": -15.0,
+    "trust": 25.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "questioning extreme comparisons": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "job displacement concerns": {
+    "reputation": -40.0,
+    "trust": 20.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "productivity enhancement through ai": {
+    "reputation": 5.0,
+    "trust": 65.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "leadership value in ai era": {
+    "reputation": 20.0,
+    "trust": 70.0,
+    "influence": 65.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "market pressures and token generation metrics": {
+    "reputation": -10.0,
+    "trust": 40.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "market bubble and hype correction": {
+    "reputation": -25.0,
+    "trust": 30.0,
+    "influence": 55.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "management structure and leadership style": {
+    "reputation": 10.0,
+    "trust": 60.0,
+    "influence": 45.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "business discipline critique": {
+    "reputation": -5.0,
+    "trust": 55.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "engineering philosophy and problem solving": {
+    "reputation": 25.0,
+    "trust": 75.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "government advisory appointment": {
+    "reputation": 15.0,
+    "trust": 70.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "environmental safeguards vs data center needs": {
+    "reputation": -5.0,
+    "trust": 45.0,
+    "influence": 35.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "technical competence defense": {
+    "reputation": 30.0,
+    "trust": 80.0,
+    "influence": 55.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "post-truth claims and agi assertions": {
+    "reputation": -30.0,
+    "trust": 25.0,
+    "influence": 65.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "technical expertise acknowledgment": {
+    "reputation": 35.0,
+    "trust": 85.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "competence defense question": {
+    "reputation": 20.0,
+    "trust": 65.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "strategic business acumen": {
+    "reputation": 25.0,
+    "trust": 75.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "agi capabilities questioning": {
+    "reputation": -20.0,
+    "trust": 35.0,
+    "influence": 45.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "skepticism of token cost claims": {
+    "reputation": -15.0,
+    "trust": 30.0,
+    "influence": 55.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai agent capabilities assessment": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 25.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai agent autonomy": {
+    "reputation": 0.0,
+    "trust": 0.0,
+    "influence": 0.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "product endorsement": {
+    "reputation": 15.0,
+    "trust": 60.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "agi claims skepticism": {
+    "reputation": -30.0,
+    "trust": 25.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "technical competence observation": {
+    "reputation": -20.0,
+    "trust": 40.0,
+    "influence": 25.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai vision criticism": {
+    "reputation": -60.0,
+    "trust": 20.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "credibility and bias concerns": {
+    "reputation": -70.0,
+    "trust": 10.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "token consumption strategy": {
+    "reputation": -40.0,
+    "trust": 30.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "gaming reference quote": {
+    "reputation": 5.0,
+    "trust": 50.0,
+    "influence": 10.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "industry predictions": {
+    "reputation": 25.0,
+    "trust": 70.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "enterprise ai validation": {
+    "reputation": 20.0,
+    "trust": 65.0,
+    "influence": 45.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "dlss5 technical claims": {
+    "reputation": -50.0,
+    "trust": 25.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "hardware allocation": {
+    "reputation": 10.0,
+    "trust": 60.0,
+    "influence": 20.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai democratization critique": {
+    "reputation": -45.0,
+    "trust": 20.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "competitive threat assessment": {
+    "reputation": -15.0,
+    "trust": 50.0,
+    "influence": 35.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "personal character assessment": {
+    "reputation": 30.0,
+    "trust": 60.0,
+    "influence": 15.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "gpu obsolescence prediction": {
+    "reputation": 10.0,
+    "trust": 70.0,
+    "influence": 65.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "openai investment clarification": {
+    "reputation": -5.0,
+    "trust": 65.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "gpu architecture strategy": {
+    "reputation": 15.0,
+    "trust": 75.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "investment strategy reporting": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 25.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "political alignment criticism": {
+    "reputation": -40.0,
+    "trust": 30.0,
+    "influence": 45.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "political donations": {
+    "reputation": -25.0,
+    "trust": 40.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "technology innovation": {
+    "reputation": 75.0,
+    "trust": 80.0,
+    "influence": 90.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "business strategy": {
+    "reputation": 60.0,
+    "trust": 70.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "political positioning": {
+    "reputation": -10.0,
+    "trust": 50.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "leadership criticism": {
+    "reputation": -40.0,
+    "trust": 30.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai predictions": {
+    "reputation": 20.0,
+    "trust": 60.0,
+    "influence": 85.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "company history": {
+    "reputation": 30.0,
+    "trust": 75.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "business partnerships": {
+    "reputation": -15.0,
+    "trust": 45.0,
+    "influence": 65.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "industry expertise": {
+    "reputation": 50.0,
+    "trust": 80.0,
+    "influence": 85.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "corporate transformation": {
+    "reputation": 40.0,
+    "trust": 70.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "market speculation": {
+    "reputation": -35.0,
+    "trust": 25.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai capabilities": {
+    "reputation": 35.0,
+    "trust": 75.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "market commentary": {
+    "reputation": 10.0,
+    "trust": 60.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "energy efficiency": {
+    "reputation": 45.0,
+    "trust": 80.0,
+    "influence": 85.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "technology comparison": {
+    "reputation": 25.0,
+    "trust": 65.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "investment strategy": {
+    "reputation": 40.0,
+    "trust": 80.0,
+    "influence": 85.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "business criticism": {
+    "reputation": -20.0,
+    "trust": 60.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "technology adoption": {
+    "reputation": 15.0,
+    "trust": 55.0,
+    "influence": 65.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "corporate nepotism": {
+    "reputation": -30.0,
+    "trust": 40.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "industry collaboration": {
+    "reputation": 5.0,
+    "trust": 60.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "political corruption and donations": {
+    "reputation": -30.0,
+    "trust": 25.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "political evolution comparison": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai market manipulation": {
+    "reputation": -25.0,
+    "trust": 30.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "technology pricing comparison": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 0.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "silicon valley political corruption": {
+    "reputation": -35.0,
+    "trust": 25.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "corporate bribery allegations": {
+    "reputation": -40.0,
+    "trust": 20.0,
+    "influence": 65.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "wealth tax support": {
+    "reputation": 25.0,
+    "trust": 70.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "founder leadership success": {
+    "reputation": 15.0,
+    "trust": 65.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "manufacturing automation": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "patriotism skepticism": {
+    "reputation": -20.0,
+    "trust": 25.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "pre-ai recognition": {
+    "reputation": -10.0,
+    "trust": 60.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "self-serving manufacturing policy": {
+    "reputation": -15.0,
+    "trust": 40.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "trade policy analysis": {
+    "reputation": 5.0,
+    "trust": 60.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai manufacturing strategy critique": {
+    "reputation": -5.0,
+    "trust": 45.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai industry greed": {
+    "reputation": -30.0,
+    "trust": 35.0,
+    "influence": 65.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "competitive business advantage": {
+    "reputation": 20.0,
+    "trust": 70.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "china ai regulation": {
+    "reputation": 10.0,
+    "trust": 65.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "hypothetical foreign influence": {
+    "reputation": -10.0,
+    "trust": 40.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "china meeting speculation": {
+    "reputation": -5.0,
+    "trust": 45.0,
+    "influence": 45.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai analysis and expertise": {
+    "reputation": 5.0,
+    "trust": 60.0,
+    "influence": 65.0,
+    "comment_count": 1,
+    "confidence": "low"
+  }
+}

@@ -1,0 +1,695 @@
+{
+  "neuroscience-ai integration": {
+    "reputation": 75.0,
+    "trust": 80.0,
+    "influence": 85.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai thought leaders list": {
+    "reputation": 85.0,
+    "trust": 90.0,
+    "influence": 90.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "prominent ai researchers": {
+    "reputation": 80.0,
+    "trust": 85.0,
+    "influence": 85.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai safety concerns": {
+    "reputation": 70.0,
+    "trust": 75.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "expert consultation": {
+    "reputation": 75.0,
+    "trust": 80.0,
+    "influence": 85.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "google acquisition success": {
+    "reputation": 80.0,
+    "trust": 85.0,
+    "influence": 90.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "agi development views": {
+    "reputation": 75.0,
+    "trust": 80.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "intelligence measurement": {
+    "reputation": 85.0,
+    "trust": 90.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "wikipedia credibility": {
+    "reputation": 70.0,
+    "trust": 75.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "technical expertise praise": {
+    "reputation": 90.0,
+    "trust": 95.0,
+    "influence": 85.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai automation predictions": {
+    "reputation": 60.0,
+    "trust": 70.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "llm knowledge boundaries": {
+    "reputation": 50.0,
+    "trust": 60.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "google ai tools policy": {
+    "reputation": 70.0,
+    "trust": 75.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "celebrity recognition": {
+    "reputation": 75.0,
+    "trust": 80.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "humorous admiration": {
+    "reputation": 80.0,
+    "trust": 85.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai limitations": {
+    "reputation": 65.0,
+    "trust": 80.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "media criticism": {
+    "reputation": 75.0,
+    "trust": 85.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "biography book review": {
+    "reputation": 85.0,
+    "trust": 90.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "intellectual admiration": {
+    "reputation": 95.0,
+    "trust": 95.0,
+    "influence": 85.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai research methodology": {
+    "reputation": 80.0,
+    "trust": 85.0,
+    "influence": 85.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "breaking conventional molds": {
+    "reputation": 15.0,
+    "trust": 10.0,
+    "influence": 20.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai model development insights": {
+    "reputation": 25.0,
+    "trust": 30.0,
+    "influence": 35.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "corporate hierarchy": {
+    "reputation": 5.0,
+    "trust": 5.0,
+    "influence": 10.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "fact-checking and corrections": {
+    "reputation": 20.0,
+    "trust": 40.0,
+    "influence": 25.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "nobel prize and ai concerns": {
+    "reputation": 40.0,
+    "trust": 35.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "trustworthiness in ai leadership": {
+    "reputation": 60.0,
+    "trust": 75.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "reputation among ai leaders": {
+    "reputation": 45.0,
+    "trust": 60.0,
+    "influence": 35.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "academic background": {
+    "reputation": 25.0,
+    "trust": 20.0,
+    "influence": 15.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "alphafold achievement and future concerns": {
+    "reputation": 70.0,
+    "trust": 80.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "article link": {
+    "reputation": 0.0,
+    "trust": 0.0,
+    "influence": 0.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "llm mechanisms discussion": {
+    "reputation": 0.0,
+    "trust": 0.0,
+    "influence": 0.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "agi development timeline": {
+    "reputation": 30.0,
+    "trust": 35.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "authenticity in public appearances": {
+    "reputation": 50.0,
+    "trust": 70.0,
+    "influence": 35.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "llm limitations for agi": {
+    "reputation": 25.0,
+    "trust": 30.0,
+    "influence": 35.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "google ai leadership role": {
+    "reputation": 35.0,
+    "trust": 25.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "elon musk's concerns about ai": {
+    "reputation": -10.0,
+    "trust": 10.0,
+    "influence": 15.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "google incident response": {
+    "reputation": 10.0,
+    "trust": 5.0,
+    "influence": 5.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "alphafold protein folding": {
+    "reputation": 40.0,
+    "trust": 30.0,
+    "influence": 25.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "cooking recipe": {
+    "reputation": 0.0,
+    "trust": 0.0,
+    "influence": 0.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai expert opinions on creativity": {
+    "reputation": 20.0,
+    "trust": 25.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "character comparison": {
+    "reputation": 5.0,
+    "trust": 30.0,
+    "influence": 15.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai industry leadership": {
+    "reputation": 60.0,
+    "trust": 70.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "google deepmind merger": {
+    "reputation": 70.0,
+    "trust": 85.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "google ai advancement": {
+    "reputation": 75.0,
+    "trust": 80.0,
+    "influence": 85.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "agi architecture debate": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 20.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "documentary praise": {
+    "reputation": 85.0,
+    "trust": 90.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "social media reference": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "deepmind merger impact": {
+    "reputation": 70.0,
+    "trust": 80.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "protein research context": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 20.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "gaming background": {
+    "reputation": 40.0,
+    "trust": 75.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai research leadership": {
+    "reputation": 60.0,
+    "trust": 75.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "world models research": {
+    "reputation": 65.0,
+    "trust": 80.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "google ai competition": {
+    "reputation": 70.0,
+    "trust": 75.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "industry expert credibility": {
+    "reputation": 60.0,
+    "trust": 70.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "responsible ai development": {
+    "reputation": 75.0,
+    "trust": 85.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai terminology critique": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "personal branding": {
+    "reputation": 50.0,
+    "trust": 60.0,
+    "influence": 65.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "personal admiration": {
+    "reputation": 90.0,
+    "trust": 95.0,
+    "influence": 85.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "nobel prize recognition": {
+    "reputation": 85.0,
+    "trust": 90.0,
+    "influence": 85.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "agi timeline skepticism": {
+    "reputation": 30.0,
+    "trust": 60.0,
+    "influence": 65.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "deepmind leadership comparison": {
+    "reputation": 70.0,
+    "trust": 75.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "suleyman criticism vs hassabis praise": {
+    "reputation": 85.0,
+    "trust": 80.0,
+    "influence": 85.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "nobel prize achievement": {
+    "reputation": 65.0,
+    "trust": 85.0,
+    "influence": 67.5,
+    "comment_count": 2,
+    "confidence": "low"
+  },
+  "chess ai innovation": {
+    "reputation": 75.0,
+    "trust": 80.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "research approach comparison": {
+    "reputation": 80.0,
+    "trust": 85.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "technical credibility defense": {
+    "reputation": 85.0,
+    "trust": 90.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "scientific achievements showcase": {
+    "reputation": 90.0,
+    "trust": 95.0,
+    "influence": 90.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "career background discovery": {
+    "reputation": 70.0,
+    "trust": 75.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "founder comparison and credentials": {
+    "reputation": 85.0,
+    "trust": 85.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai industry analysis": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 20.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai claims verification": {
+    "reputation": 80.0,
+    "trust": 85.0,
+    "influence": 85.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "neuroscience-ai connection": {
+    "reputation": 75.0,
+    "trust": 80.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "llm response analysis": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 20.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai safety advocacy": {
+    "reputation": 70.0,
+    "trust": 75.0,
+    "influence": 80.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "medical ai applications": {
+    "reputation": 75.0,
+    "trust": 80.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "agi timeline expertise": {
+    "reputation": 90.0,
+    "trust": 95.0,
+    "influence": 95.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "non-llm ai success": {
+    "reputation": 80.0,
+    "trust": 85.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai capability discussion": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 20.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "interview dynamics": {
+    "reputation": 60.0,
+    "trust": 70.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai output quality criticism": {
+    "reputation": -20.0,
+    "trust": 40.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "agi timeline predictions": {
+    "reputation": 15.0,
+    "trust": 70.0,
+    "influence": 75.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai architecture discussion": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 20.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "philosophical implications of ai": {
+    "reputation": 25.0,
+    "trust": 75.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "agi timeline correction": {
+    "reputation": 5.0,
+    "trust": 60.0,
+    "influence": 30.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "technical ai limitations": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 10.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "technical ai progress analysis": {
+    "reputation": 20.0,
+    "trust": 70.0,
+    "influence": 40.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "podcast discussion": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 10.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai research legitimacy": {
+    "reputation": 30.0,
+    "trust": 75.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "imo competition achievement": {
+    "reputation": 35.0,
+    "trust": 85.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "official ai competition results": {
+    "reputation": 30.0,
+    "trust": 80.0,
+    "influence": 60.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "startup funding success": {
+    "reputation": 25.0,
+    "trust": 75.0,
+    "influence": 55.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "expert credibility debate": {
+    "reputation": 20.0,
+    "trust": 65.0,
+    "influence": 45.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "nobel laureate expertise": {
+    "reputation": 35.0,
+    "trust": 80.0,
+    "influence": 70.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai development tools": {
+    "reputation": 0.0,
+    "trust": 50.0,
+    "influence": 15.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "understanding intelligence": {
+    "reputation": 20.0,
+    "trust": 70.0,
+    "influence": 45.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai creativity limitations": {
+    "reputation": 15.0,
+    "trust": 75.0,
+    "influence": 50.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "space colonization claims": {
+    "reputation": -5.0,
+    "trust": 55.0,
+    "influence": 35.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai understanding debate": {
+    "reputation": 25.0,
+    "trust": 70.0,
+    "influence": 55.0,
+    "comment_count": 1,
+    "confidence": "low"
+  },
+  "ai understanding semantics": {
+    "reputation": 20.0,
+    "trust": 65.0,
+    "influence": 45.0,
+    "comment_count": 1,
+    "confidence": "low"
+  }
+}
