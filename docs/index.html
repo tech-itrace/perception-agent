@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Perception Engine — Sam Altman Demo</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#0a0f1e;--panel:#111827;--card:#1a2236;--border:#1e2d45;
+  --blue:#3b82f6;--green:#10b981;--amber:#f59e0b;--red:#ef4444;--purple:#8b5cf6;
+  --text:#f1f5f9;--muted:#94a3b8;--dim:#4b5563;
+  --font:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+}
+html,body{height:100%;background:var(--bg);color:var(--text);font-family:var(--font);font-size:13px;line-height:1.5;overflow:hidden}
+::-webkit-scrollbar{width:4px}::-webkit-scrollbar-track{background:transparent}::-webkit-scrollbar-thumb{background:var(--border);border-radius:2px}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+@keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+@keyframes glow{0%,100%{box-shadow:0 0 16px rgba(59,130,246,.1)}50%{box-shadow:0 0 28px rgba(59,130,246,.3)}}
+
+#app{display:grid;grid-template-columns:268px 304px 1fr;height:100vh;gap:1px;background:var(--border)}
+.col{background:var(--panel);overflow:hidden;display:flex;flex-direction:column}
+
+/* ── Control panel ── */
+#ctrl{padding:22px 18px;gap:17px;display:flex;flex-direction:column;overflow-y:auto}
+.logo{font-size:17px;font-weight:700;letter-spacing:-.3px}
+.subtitle{font-size:11px;color:var(--muted);margin-top:2px}
+.label{font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:5px}
+.input-row{display:flex;align-items:center;gap:7px}
+.fake-input{background:var(--card);border:1px solid var(--border);border-radius:6px;padding:7px 10px;color:var(--muted);font-size:12px;flex:1}
+.demo-pill{background:rgba(59,130,246,.15);color:var(--blue);border:1px solid rgba(59,130,246,.3);border-radius:4px;font-size:9px;font-weight:600;padding:2px 6px;text-transform:uppercase;letter-spacing:.06em;white-space:nowrap}
+.pills{display:flex;flex-wrap:wrap;gap:5px}
+.pill{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:3px 9px;font-size:11px;color:var(--muted)}
+.cache-badge{background:var(--card);border:1px solid var(--border);border-radius:6px;padding:7px 10px;font-size:12px;color:var(--muted);display:flex;align-items:center;gap:6px}
+.dot-green{width:6px;height:6px;border-radius:50%;background:var(--green);flex-shrink:0}
+.divider{height:1px;background:var(--border)}
+#run-btn{background:var(--blue);color:#fff;border:none;border-radius:8px;padding:11px;font-size:13px;font-weight:600;cursor:pointer;width:100%;transition:background .2s}
+#run-btn:disabled{background:rgba(59,130,246,.3);cursor:not-allowed}
+#run-btn:not(:disabled):hover{background:#2563eb}
+.status-lines{display:flex;flex-direction:column;gap:3px;margin-top:5px}
+.status-line{font-size:10px;color:var(--dim)}
+
+/* ── Feed ── */
+#feed{padding:22px 18px;overflow-y:auto}
+.feed-title{font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+.step-row{display:flex;gap:11px;padding:9px 0;border-bottom:1px solid var(--border);transition:opacity .3s}
+.step-row.pending{opacity:.25}
+.step-dot{width:10px;height:10px;border-radius:50%;flex-shrink:0;margin-top:2px;transition:background .3s}
+.step-dot.idle{border:1.5px solid var(--border);background:transparent}
+.step-dot.active{background:var(--blue);animation:pulse 1.2s ease-in-out infinite}
+.step-dot.done{background:var(--green)}
+.step-label{font-size:12px;font-weight:600;color:var(--text)}
+.step-detail{font-size:11px;color:var(--muted);margin-top:2px;font-family:monospace;min-height:15px}
+.step-counter{font-size:11px;color:var(--blue);margin-top:3px}
+.step-check{color:var(--green);font-size:11px;margin-left:auto;flex-shrink:0}
+.complete-card{border:1.5px solid var(--green);border-radius:10px;padding:18px;background:rgba(16,185,129,.05);box-shadow:0 0 20px rgba(16,185,129,.1);animation:fadeIn .4s ease}
+.complete-title{font-size:14px;font-weight:700;color:var(--green);margin-bottom:7px}
+.complete-stats{font-size:12px;color:var(--muted);line-height:1.7}
+.complete-time{font-size:11px;color:var(--dim);margin-top:7px}
+
+/* ── Results pane ── */
+#results-wrap{position:relative;flex:1;overflow:hidden}
+#results-empty{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;opacity:.25;pointer-events:none;transition:opacity .3s}
+#results-empty .icon{font-size:28px}
+#results-empty .hint{font-size:12px;color:var(--muted)}
+#results{display:grid;grid-template-columns:1fr 334px;height:100%;overflow:hidden;opacity:0;transition:opacity .5s ease}
+#results.visible{opacity:1}
+#perception-col{padding:18px 16px;overflow-y:auto;border-right:1px solid var(--border)}
+#influencer-col{padding:16px;overflow-y:auto;display:flex;flex-direction:column;gap:7px}
+.sec-title{font-size:13px;font-weight:700;color:var(--text);margin-bottom:2px}
+.sec-sub{font-size:11px;color:var(--muted);margin-bottom:10px}
+
+/* ── Theme bars ── */
+.theme-row{padding:6px 8px;border-radius:5px;border-left:2px solid transparent;background:var(--card);margin-bottom:3px;opacity:0;transition:opacity .35s ease}
+.theme-row.show{opacity:1}
+.theme-row.weak{border-left-color:var(--amber)}
+.theme-meta{display:flex;justify-content:space-between;align-items:center;margin-bottom:4px}
+.theme-name{font-size:11px;font-weight:500;color:var(--text)}
+.theme-meta-right{display:flex;align-items:center;gap:5px}
+.weak-pill{font-size:9px;font-weight:600;padding:1px 5px;border-radius:3px;background:rgba(245,158,11,.15);color:var(--amber);border:1px solid rgba(245,158,11,.3)}
+.count-num{font-size:10px;color:var(--dim)}
+.bars-grid{display:grid;grid-template-columns:24px 1fr;gap:2px 5px;align-items:center}
+.bar-lbl{font-size:9px;color:var(--dim);text-align:right}
+.bar-track{height:5px;background:var(--border);border-radius:3px;overflow:hidden}
+.bar-track.center-track{display:flex;align-items:center;background:transparent;gap:0}
+.half{flex:1;height:5px;background:var(--border);overflow:hidden}
+.half.left{border-radius:3px 0 0 3px;display:flex;justify-content:flex-end}
+.half.right{border-radius:0 3px 3px 0}
+.center-tick{width:1px;height:9px;background:var(--border);flex-shrink:0;z-index:1}
+.bar-fill{height:100%;border-radius:3px;width:0;transition:width .8s ease-out}
+.fill-pos{background:var(--green)}
+.fill-neg{background:var(--red)}
+.fill-trust{background:var(--blue)}
+.fill-inf{background:var(--purple)}
+.show-all-btn{background:none;border:1px solid var(--border);border-radius:5px;color:var(--muted);font-size:11px;padding:6px;cursor:pointer;width:100%;margin-top:4px;transition:border-color .2s,color .2s}
+.show-all-btn:hover{border-color:var(--blue);color:var(--text)}
+
+/* ── Influencer cards ── */
+.inf-card{border-radius:8px;border:1px solid var(--border);background:var(--card);padding:11px 13px;opacity:0;transition:opacity .4s ease}
+.inf-card.show{opacity:1}
+.inf-card.top{border:2px solid var(--blue);padding:13px;animation:glow 3s ease-in-out 1s infinite}
+.inf-card.zero{opacity:0}
+.inf-card.zero.show{opacity:.48}
+.zero-banner{background:rgba(239,68,68,.08);border-bottom:1px solid rgba(239,68,68,.2);border-radius:6px 6px 0 0;margin:-11px -13px 10px;padding:3px 10px;font-size:9px;font-weight:600;color:var(--red);letter-spacing:.06em;text-transform:uppercase}
+.inf-top-row{display:flex;justify-content:space-between;align-items:flex-start}
+.rank-badge{font-size:9px;font-weight:700;padding:2px 7px;border-radius:4px;letter-spacing:.04em;border:1px solid var(--border)}
+.rank-badge.top-badge{background:rgba(59,130,246,.2);color:var(--blue);border-color:rgba(59,130,246,.35)}
+.rank-badge.std-badge{background:rgba(148,163,184,.08);color:var(--muted)}
+.inf-name-row{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:2px}
+.inf-name{font-size:13px;font-weight:600;color:var(--text)}
+.inf-name.top{font-size:14px;font-weight:700}
+.score-num{font-size:20px;font-weight:800;line-height:1;letter-spacing:-.5px}
+.score-blue{color:var(--blue)}
+.score-red{color:var(--red)}
+.theme-tag{display:inline-flex;padding:2px 8px;background:rgba(139,92,246,.12);border:1px solid rgba(139,92,246,.25);border-radius:20px;font-size:10px;color:var(--purple);margin-top:4px}
+.inf-brief{margin-top:7px;font-size:11px;color:var(--muted);line-height:1.55}
+
+/* ── Trust gap chart ── */
+.gap-box{margin-top:9px;padding:10px;background:rgba(59,130,246,.05);border-radius:6px;border:1px solid rgba(59,130,246,.15)}
+.gap-title{font-size:10px;font-weight:600;color:var(--blue);margin-bottom:8px}
+.gap-item{margin-bottom:8px}
+.gap-item:last-child{margin-bottom:0}
+.gap-item-lbl{font-size:10px;color:var(--muted);margin-bottom:3px}
+.gap-bar-row{display:flex;align-items:center;gap:5px;margin-bottom:2px}
+.gap-name{font-size:9px;color:var(--dim);width:34px;text-align:right;flex-shrink:0}
+.gap-track{flex:1;height:5px;background:var(--border);border-radius:3px;overflow:hidden}
+.gap-fill{height:100%;border-radius:3px;width:0;transition:width .8s ease-out}
+.gap-fill.g-red{background:var(--red)}
+.gap-fill.g-blue{background:var(--blue)}
+.gap-val{font-size:9px;width:22px;flex-shrink:0}
+</style>
+</head>
+<body>
+<div id="app">
+
+  <!-- LEFT: Control panel -->
+  <div class="col">
+    <div id="ctrl">
+      <div>
+        <div class="logo">Perception Engine</div>
+        <div class="subtitle">Hacker News · Claude AI</div>
+      </div>
+      <div class="divider"></div>
+      <div>
+        <div class="label">Target person</div>
+        <div class="input-row">
+          <div class="fake-input">Sam Altman</div>
+          <span class="demo-pill">Demo</span>
+        </div>
+      </div>
+      <div>
+        <div class="label">Influencer candidates</div>
+        <div class="pills">
+          <span class="pill">Yann LeCun</span>
+          <span class="pill">Demis Hassabis</span>
+          <span class="pill">Andrej Karpathy</span>
+          <span class="pill">Jensen Huang</span>
+        </div>
+      </div>
+      <div>
+        <div class="label">Comment volume</div>
+        <div class="cache-badge"><div class="dot-green"></div><span>200 comments (cached)</span></div>
+      </div>
+      <div class="divider"></div>
+      <div>
+        <button id="run-btn" onclick="startDemo()">Run Demo Analysis</button>
+        <div class="status-lines">
+          <div class="status-line">Data source: Hacker News (cached · 23 May 2026)</div>
+          <div class="status-line">Powered by Claude claude-sonnet-4-20250514</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MIDDLE: Processing feed -->
+  <div class="col">
+    <div id="feed">
+      <div class="feed-title">Processing feed</div>
+      <div id="steps">
+        <div class="step-row pending" id="s1"><div class="step-dot idle" id="d1"></div><div style="flex:1"><div class="step-label" id="sl1">Fetching HN comments</div><div class="step-detail" id="det1"></div><div class="step-counter" id="ctr1" style="display:none"></div></div></div>
+        <div class="step-row pending" id="s2"><div class="step-dot idle" id="d2"></div><div style="flex:1"><div class="step-label" id="sl2">Scoring perception</div><div class="step-detail" id="det2"></div></div></div>
+        <div class="step-row pending" id="s3"><div class="step-dot idle" id="d3"></div><div style="flex:1"><div class="step-label" id="sl3">Identifying weak themes</div><div class="step-detail" id="det3"></div></div></div>
+        <div class="step-row pending" id="s4"><div class="step-dot idle" id="d4"></div><div style="flex:1"><div class="step-label" id="sl4">Scoring influencers</div><div class="step-detail" id="det4"></div></div></div>
+        <div class="step-row pending" id="s5"><div class="step-dot idle" id="d5"></div><div style="flex:1"><div class="step-label" id="sl5">Calculating fit scores</div><div class="step-detail" id="det5"></div></div></div>
+        <div class="step-row pending" id="s6"><div class="step-dot idle" id="d6"></div><div style="flex:1"><div class="step-label" id="sl6">Generating recommendation briefs</div><div class="step-detail" id="det6"></div></div></div>
+      </div>
+      <div id="complete-card" style="display:none" class="complete-card">
+        <div class="complete-title">Analysis complete</div>
+        <div class="complete-stats">200 comments · 190 themes · 50 weak areas identified</div>
+        <div class="complete-time" id="elapsed-txt">Run time: 10.5s (cached)</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT: Results -->
+  <div class="col">
+    <div id="results-wrap" style="flex:1;position:relative;overflow:hidden">
+      <div id="results-empty">
+        <div class="icon">◎</div>
+        <div class="hint" id="empty-hint">Results will appear here</div>
+      </div>
+      <div id="results">
+        <div id="perception-col">
+          <div class="sec-title">Sam Altman — perception snapshot</div>
+          <div class="sec-sub">190 themes identified from 200 Hacker News comments</div>
+          <div id="theme-list"></div>
+          <button class="show-all-btn" id="show-all-btn" onclick="showAllThemes()" style="display:none">Show all 190 themes ▾</button>
+        </div>
+        <div id="influencer-col">
+          <div class="sec-title">Recommended voices</div>
+          <div class="sec-sub">Ranked by fit against Sam Altman's 50 weak themes</div>
+          <div id="inf-list"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+// ── Live data from run 2026-05-23 15:18–15:24 ─────────────────────────────────
+
+const RANKINGS = [{"name":"Yann LeCun","overall_fit_score":65.0,"strongest_theme":"ai hype criticism","recommendation_brief":"LeCun's 65% fit score and \"ai hype criticism\" alignment could help counter Altman's AI skepticism issues, but may reinforce concerns about overhyped AI promises.","risk_flag":false},{"name":"Demis Hassabis","overall_fit_score":0.0,"strongest_theme":"n/a","recommendation_brief":"Demis Hassabis would be a poor influencer choice for Sam Altman, as his 0.0 fit score indicates no alignment with addressing Altman's extensive reputation issues.","risk_flag":false},{"name":"Andrej Karpathy","overall_fit_score":0.0,"strongest_theme":"n/a","recommendation_brief":"Andrej Karpathy is a poor influencer choice for Sam Altman due to his 0.0 fit score and lack of alignment with any perception themes.","risk_flag":false},{"name":"Jensen Huang","overall_fit_score":0.0,"strongest_theme":"n/a","recommendation_brief":"Jensen Huang is a poor influencer choice for Sam Altman given his 0.0 fit score and lack of alignment with any of Altman's problematic perception themes.","risk_flag":false}];
+
+const THEMES = [{"theme":"startup education reference","rep":40.0,"trust":65.0,"inf":60.0,"count":4,"weak":false},{"theme":"startup class reference","rep":20.0,"trust":60.0,"inf":60.0,"count":2,"weak":false},{"theme":"reddit extraction plan","rep":20.0,"trust":40.0,"inf":60.0,"count":2,"weak":false},{"theme":"educational content praise","rep":55.0,"trust":72.5,"inf":67.5,"count":2,"weak":false},{"theme":"ai safety concerns","rep":-15.0,"trust":42.5,"inf":80.0,"count":2,"weak":false},{"theme":"remote work opposition","rep":-27.5,"trust":45.0,"inf":60.0,"count":2,"weak":true},{"theme":"educational content sharing","rep":5.0,"trust":62.5,"inf":30.0,"count":2,"weak":false},{"theme":"employee equity advocacy","rep":60.0,"trust":75.0,"inf":70.0,"count":2,"weak":false},{"theme":"potential legal liability","rep":-25.0,"trust":30.0,"inf":70.0,"count":1,"weak":true},{"theme":"startup management scrutiny","rep":-20.0,"trust":35.0,"inf":65.0,"count":1,"weak":true},{"theme":"monetization strategy","rep":5.0,"trust":10.0,"inf":15.0,"count":1,"weak":true},{"theme":"name-dropping critique","rep":-15.0,"trust":5.0,"inf":10.0,"count":1,"weak":true},{"theme":"victoria dismissal crisis","rep":0.0,"trust":20.0,"inf":30.0,"count":1,"weak":true},{"theme":"crisis response","rep":0.0,"trust":20.0,"inf":30.0,"count":1,"weak":true},{"theme":"leadership competence criticism","rep":-40.0,"trust":10.0,"inf":30.0,"count":1,"weak":true},{"theme":"corporate spin criticism","rep":-35.0,"trust":15.0,"inf":25.0,"count":1,"weak":true},{"theme":"reddit investment criticism","rep":-70.0,"trust":20.0,"inf":60.0,"count":1,"weak":true},{"theme":"reddit culture concerns","rep":-40.0,"trust":30.0,"inf":55.0,"count":1,"weak":true},{"theme":"tech industry criticism","rep":-80.0,"trust":15.0,"inf":50.0,"count":1,"weak":true},{"theme":"market skepticism","rep":-50.0,"trust":25.0,"inf":65.0,"count":1,"weak":true},{"theme":"yc culture criticism","rep":-20.0,"trust":10.0,"inf":15.0,"count":1,"weak":true},{"theme":"homophobic language criticism","rep":-40.0,"trust":25.0,"inf":60.0,"count":1,"weak":true},{"theme":"bubble bet dismissal","rep":-25.0,"trust":35.0,"inf":45.0,"count":1,"weak":true},{"theme":"betting criticism","rep":-35.0,"trust":30.0,"inf":40.0,"count":1,"weak":true},{"theme":"diversity statistics criticism","rep":-30.0,"trust":30.0,"inf":65.0,"count":1,"weak":true},{"theme":"ai regulation criticism","rep":-30.0,"trust":25.0,"inf":60.0,"count":1,"weak":true},{"theme":"ai hype criticism","rep":-25.0,"trust":30.0,"inf":50.0,"count":1,"weak":true},{"theme":"ai expertise questioning","rep":-35.0,"trust":25.0,"inf":55.0,"count":1,"weak":true},{"theme":"economic analysis criticism","rep":-40.0,"trust":20.0,"inf":40.0,"count":1,"weak":true},{"theme":"economic policy criticism","rep":-70.0,"trust":20.0,"inf":70.0,"count":1,"weak":true},{"theme":"writing style criticism","rep":-80.0,"trust":25.0,"inf":60.0,"count":1,"weak":true},{"theme":"regulatory capture criticism","rep":-40.0,"trust":25.0,"inf":60.0,"count":1,"weak":true},{"theme":"founder equity criticism","rep":-80.0,"trust":15.0,"inf":60.0,"count":1,"weak":true},{"theme":"inappropriate social media","rep":-70.0,"trust":20.0,"inf":40.0,"count":1,"weak":true},{"theme":"yc leadership","rep":90.0,"trust":95.0,"inf":90.0,"count":1,"weak":false},{"theme":"personal qualities","rep":70.0,"trust":80.0,"inf":85.0,"count":1,"weak":false},{"theme":"fundraising advice","rep":75.0,"trust":80.0,"inf":85.0,"count":1,"weak":false},{"theme":"educational content quality","rep":75.0,"trust":80.0,"inf":85.0,"count":1,"weak":false},{"theme":"experience and expertise","rep":85.0,"trust":90.0,"inf":85.0,"count":1,"weak":false},{"theme":"societal impact leadership","rep":70.0,"trust":75.0,"inf":80.0,"count":1,"weak":false}];
+
+const GAP_DATA = [
+  {label:"AI Hype Criticism",    samTrust:30, yannTrust:90},
+  {label:"AI Safety Concerns",   samTrust:22, yannTrust:90},
+  {label:"Tech Industry Critique",samTrust:15, yannTrust:85},
+];
+
+// ── Timeline ───────────────────────────────────────────────────────────────────
+
+const STEPS = [
+  [500,  ()=>activate(1,"Scanning r/MachineLearning, r/artificial, r/OpenAI...",true)],
+  [1000, ()=>updateDetail(1,"87 comments fetched",87)],
+  [1800, ()=>{ updateDetail(1,"200 comments fetched",200); done(1) }],
+  [2300, ()=>activate(2,"Batch 1 of 10 — analysing tone and trust signals")],
+  [3000, ()=>updateDetail(2,"Batch 4 of 10")],
+  [3800, ()=>updateDetail(2,"Batch 8 of 10")],
+  [4400, ()=>{ updateDetail(2,"Batch 10 of 10 complete"); done(2) }],
+  [4800, ()=>activate(3,"AI governance · VC practices · regulatory conflicts")],
+  [5400, ()=>{ updateDetail(3,"50 weak themes identified"); done(3) }],
+  [5800, ()=>activate(4,"Scoring Yann LeCun...")],
+  [6600, ()=>updateDetail(4,"Scoring Demis Hassabis...")],
+  [7200, ()=>updateDetail(4,"Scoring Andrej Karpathy...")],
+  [7800, ()=>{ updateDetail(4,"Scoring Jensen Huang..."); done(4) }],
+  [8200, ()=>activate(5,"Matching influencer themes to weak areas...")],
+  [9000, ()=>{ updateDetail(5,"Rankings: LeCun 65.0 · others 0.0"); done(5) }],
+  [9400, ()=>activate(6,"Writing strategic summaries...")],
+  [10200,()=>{ updateDetail(6,"All briefs complete"); done(6) }],
+  [10500,()=>onComplete()],
+];
+
+let running=false, startTs=null, timers=[], twTimers=[];
+
+function typewrite(el,text,spd=28){
+  let i=0; el.textContent='';
+  const id=setInterval(()=>{ el.textContent=text.slice(0,++i); if(i>=text.length)clearInterval(id) },spd);
+  twTimers.push(id);
+}
+
+function activate(n,detail,counter=false){
+  const row=document.getElementById('s'+n), dot=document.getElementById('d'+n);
+  row.classList.remove('pending');
+  dot.className='step-dot active';
+  typewrite(document.getElementById('det'+n),detail);
+  if(counter){ const c=document.getElementById('ctr'+n); c.style.display='block'; c.textContent='Comments fetched: 0'; }
+}
+
+function updateDetail(n,text,count){
+  typewrite(document.getElementById('det'+n),text);
+  if(count!==undefined){ const c=document.getElementById('ctr'+n); if(c) c.textContent='Comments fetched: '+count; }
+}
+
+function done(n){
+  document.getElementById('d'+n).className='step-dot done';
+  const row=document.getElementById('s'+n);
+  if(!row.querySelector('.step-check')){ const c=document.createElement('span'); c.className='step-check'; c.textContent='✓'; row.appendChild(c); }
+}
+
+function onComplete(){
+  document.getElementById('steps').style.display='none';
+  document.getElementById('complete-card').style.display='block';
+  document.getElementById('elapsed-txt').textContent='Run time: '+((Date.now()-startTs)/1000).toFixed(1)+'s (cached)';
+  document.getElementById('results-empty').style.opacity='0';
+  setTimeout(()=>{ document.getElementById('results-empty').style.display='none'; document.getElementById('results').classList.add('visible'); renderThemes(); renderInfluencers(); }, 200);
+}
+
+// ── Theme rendering ─────────────────────────────────────────────────────────────
+
+function tc(s){ return s.replace(/\b\w/g,c=>c.toUpperCase()) }
+function trunc(s,n){ return s.length>n?s.slice(0,n-1)+'…':s }
+
+const TOP_N=10; let showingAll=false;
+
+function makeBar(id,cls){ return `<div class="bar-fill ${cls}" id="${id}" style="width:0%"></div>`; }
+
+function renderThemes(){
+  const list=document.getElementById('theme-list'); list.innerHTML='';
+  THEMES.forEach((t,i)=>{
+    const row=document.createElement('div');
+    row.className='theme-row'+(t.weak?' weak':''); row.id='tr'+i;
+    const negHalf = t.rep<0 ? makeBar('rn'+i,'fill-neg') : '';
+    const posHalf = t.rep>=0 ? makeBar('rp'+i,'fill-pos') : '';
+    row.innerHTML=`
+      <div class="theme-meta">
+        <div style="display:flex;align-items:center;gap:5px">
+          <span class="theme-name">${trunc(tc(t.theme),32)}</span>
+          ${t.weak?'<span class="weak-pill">weak</span>':''}
+        </div>
+        <span class="count-num">${t.count}</span>
+      </div>
+      <div class="bars-grid">
+        <span class="bar-lbl">REP</span>
+        <div class="bar-track center-track">
+          <div class="half left">${negHalf}</div>
+          <div class="center-tick"></div>
+          <div class="half right">${posHalf}</div>
+        </div>
+        <span class="bar-lbl">TRU</span>
+        <div class="bar-track">${makeBar('bt'+i,'fill-trust')}</div>
+        <span class="bar-lbl">INF</span>
+        <div class="bar-track">${makeBar('bi'+i,'fill-inf')}</div>
+      </div>`;
+    if(i>=TOP_N) row.style.display='none';
+    list.appendChild(row);
+  });
+  if(THEMES.length>TOP_N) document.getElementById('show-all-btn').style.display='block';
+  THEMES.forEach((t,i)=>{
+    setTimeout(()=>{
+      const row=document.getElementById('tr'+i); if(row) row.classList.add('show');
+      const pct=Math.abs(t.rep)/100*50;
+      if(t.rep<0){ const e=document.getElementById('rn'+i); if(e) e.style.width=pct+'%'; }
+      else{ const e=document.getElementById('rp'+i); if(e) e.style.width=pct+'%'; }
+      const bt=document.getElementById('bt'+i); if(bt) bt.style.width=t.trust+'%';
+      const bi=document.getElementById('bi'+i); if(bi) bi.style.width=t.inf+'%';
+    }, i*55);
+  });
+}
+
+function showAllThemes(){
+  document.querySelectorAll('.theme-row').forEach(r=>r.style.display='');
+  document.getElementById('show-all-btn').style.display='none';
+}
+
+// ── Influencer cards ──────────────────────────────────────────────────────────
+
+function renderInfluencers(){
+  const list=document.getElementById('inf-list'); list.innerHTML='';
+  RANKINGS.forEach((r,i)=>{
+    const isTop=i===0, isZero=r.overall_fit_score===0;
+    const card=document.createElement('div');
+    card.className='inf-card'+(isTop?' top':isZero?' zero':'');
+    const scoreClass=isTop?'score-blue score-num':'score-num score-red';
+    const pill=r.strongest_theme!=='n/a'?`<div class="theme-tag">${tc(r.strongest_theme)}</div>`:'';
+    card.innerHTML=`
+      ${isZero?'<div class="zero-banner">Insufficient theme overlap</div>':''}
+      <div class="inf-top-row">
+        <div>
+          <div class="inf-name-row">
+            <span class="rank-badge ${isTop?'top-badge':'std-badge'}">${isTop?'#1 Best fit':'#'+(i+1)}</span>
+            <span class="inf-name${isTop?' top':''}">${r.name}</span>
+          </div>
+          ${pill}
+        </div>
+        <span class="${scoreClass}">${r.overall_fit_score.toFixed(1)}</span>
+      </div>
+      <div class="inf-brief">${r.recommendation_brief}</div>
+      ${isTop?renderGap():''}
+      ${r.risk_flag?'<div style="margin-top:7px;font-size:10px;color:var(--amber)">⚑ Risk flag: possible affiliation</div>':''}`;
+    list.appendChild(card);
+    setTimeout(()=>{ card.classList.add('show'); if(isTop) setTimeout(animateGap,300); }, i*150+100);
+  });
+}
+
+function renderGap(){
+  const rows=GAP_DATA.map((p,i)=>`
+    <div class="gap-item">
+      <div class="gap-item-lbl">${p.label}</div>
+      <div class="gap-bar-row"><span class="gap-name">Altman</span><div class="gap-track"><div class="gap-fill g-red" id="ga${i}"></div></div><span class="gap-val" style="color:var(--red)">${p.samTrust}</span></div>
+      <div class="gap-bar-row"><span class="gap-name">LeCun</span><div class="gap-track"><div class="gap-fill g-blue" id="gl${i}"></div></div><span class="gap-val" style="color:var(--blue)">${p.yannTrust}</span></div>
+    </div>`).join('');
+  return `<div class="gap-box"><div class="gap-title">Where LeCun fills the trust gap</div>${rows}</div>`;
+}
+
+function animateGap(){
+  GAP_DATA.forEach((p,i)=>{
+    setTimeout(()=>{
+      const ga=document.getElementById('ga'+i), gl=document.getElementById('gl'+i);
+      if(ga) ga.style.width=p.samTrust+'%';
+      if(gl) gl.style.width=p.yannTrust+'%';
+    }, i*80);
+  });
+}
+
+// ── Demo runner ───────────────────────────────────────────────────────────────
+
+function startDemo(){
+  if(running) return;
+  running=true; startTs=Date.now();
+  const btn=document.getElementById('run-btn');
+  btn.disabled=true; btn.textContent='Running analysis…';
+  document.getElementById('results').classList.remove('visible');
+  document.getElementById('results-empty').style.display='flex';
+  document.getElementById('results-empty').style.opacity='0.25';
+  document.getElementById('steps').style.display='block';
+  document.getElementById('complete-card').style.display='none';
+  document.getElementById('empty-hint').textContent='Processing…';
+  for(let n=1;n<=6;n++){
+    document.getElementById('d'+n).className='step-dot idle';
+    document.getElementById('det'+n).textContent='';
+    document.getElementById('s'+n).classList.add('pending');
+    const chk=document.getElementById('s'+n).querySelector('.step-check'); if(chk) chk.remove();
+    const ctr=document.getElementById('ctr'+n); if(ctr){ ctr.style.display='none'; ctr.textContent=''; }
+  }
+  twTimers.forEach(clearInterval); twTimers=[];
+  timers.forEach(clearTimeout); timers=[];
+  STEPS.forEach(([ms,fn])=>timers.push(setTimeout(fn,ms)));
+  timers.push(setTimeout(()=>{
+    running=false; btn.disabled=false; btn.textContent='Run Again';
+  },11200));
+}
+</script>
+</body>
+</html>
